@@ -9,16 +9,16 @@
       "keystone": "Conqueror",
       "runes": "Conqueror · Triumph · Legend: Alacrity · Last Stand · Second Wind · Overgrowth",
       "core": [
-        6692,
+        3161,
         6610,
         2517,
         6694,
         3026
       ],
-      "boots": 3111,
-      "starting": "Doran's Shield + Health Potion",
+      "boots": 3047,
+      "starting": "Doran's Blade + Health Potion",
       "startingIds": [
-        1054,
+        1055,
         2003
       ],
       "skill": "Q > E > W",
@@ -29,16 +29,16 @@
           "keystone": "Conqueror",
           "runes": "Conqueror · Triumph · Legend: Alacrity · Last Stand · Second Wind · Overgrowth",
           "core": [
-            6692,
+            3161,
             6610,
             2517,
             6694,
             3026
           ],
-          "boots": 3111,
-          "starting": "Doran's Shield + Health Potion",
+          "boots": 3047,
+          "starting": "Doran's Blade + Health Potion",
           "startingIds": [
-            1054,
+            1055,
             2003
           ],
           "skill": "Q > E > W",
@@ -94,19 +94,19 @@
     "Ahri": {
       "summoners": "Flash + Ignite",
       "keystone": "Deathfire Touch",
-      "runes": "Deathfire Touch · Manaflow Band · Transcendence · Scorch · Bone Plating · Unflinching",
+      "runes": "Deathfire Touch · Manaflow Band · Transcendence · Scorch · Taste of Blood · Ultimate Hunter",
       "core": [
         2503,
         3100,
         3041
       ],
-      "boots": 3020,
+      "boots": 3158,
       "starting": "Doran's Ring + Health Potion",
       "startingIds": [
         1056,
         2003
       ],
-      "skill": "Q > E > W",
+      "skill": "Q > W > E",
       "shards": "Attack Speed · Move Speed · Health",
       "counters": [
         {
@@ -145,9 +145,9 @@
         3041
       ],
       "boots": 3020,
-      "starting": "Doran's Shield + Health Potion",
+      "starting": "Doran's Ring + Health Potion",
       "startingIds": [
-        1054,
+        1056,
         2003
       ],
       "skill": "Q > E > W",
@@ -163,9 +163,9 @@
             3041
           ],
           "boots": 3020,
-          "starting": "Doran's Shield + Health Potion",
+          "starting": "Doran's Ring + Health Potion",
           "startingIds": [
-            1054,
+            1056,
             2003
           ],
           "skill": "Q > E > W",
@@ -181,13 +181,13 @@
             3041
           ],
           "boots": 3020,
-          "starting": "Doran's Shield + Health Potion",
+          "starting": "Dark Seal + Refillable Potion",
           "startingIds": [
-            1054,
-            2003
+            1082,
+            2031
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Move Speed · Health"
+          "shards": "Adaptive · Adaptive · Tenacity"
         }
       },
       "counters": [
@@ -220,12 +220,12 @@
     "Akshan": {
       "summoners": "Flash + Exhaust",
       "keystone": "Press the Attack",
-      "runes": "Press the Attack · Presence of Mind · Legend: Alacrity · Coup de Grace · Bone Plating · Overgrowth",
+      "runes": "Press the Attack · Presence of Mind · Legend: Alacrity · Coup de Grace · Shield Bash · Bone Plating",
       "core": [
         6676,
         3031,
-        3094,
         6673,
+        2523,
         3026
       ],
       "boots": 3006,
@@ -240,12 +240,12 @@
         "middle": {
           "summoners": "Flash + Exhaust",
           "keystone": "Press the Attack",
-          "runes": "Press the Attack · Presence of Mind · Legend: Alacrity · Coup de Grace · Bone Plating · Overgrowth",
+          "runes": "Press the Attack · Presence of Mind · Legend: Alacrity · Coup de Grace · Shield Bash · Bone Plating",
           "core": [
             6676,
             3031,
-            3094,
             6673,
+            2523,
             3026
           ],
           "boots": 3006,
@@ -268,7 +268,7 @@
             3302,
             6673
           ],
-          "boots": 3006,
+          "boots": 3047,
           "starting": "Doran's Blade + Health Potion",
           "startingIds": [
             1055,
@@ -314,7 +314,7 @@
         3050,
         2525,
         2524,
-        3075
+        3190
       ],
       "boots": 3009,
       "starting": "World Atlas + Health Potion",
@@ -353,13 +353,12 @@
     },
     "Ambessa": {
       "summoners": "Flash + Ignite",
-      "keystone": "Conqueror",
-      "runes": "Conqueror · Triumph · Legend: Haste · Last Stand · Shield Bash · Overgrowth",
+      "keystone": "Stormraider's Surge",
+      "runes": "Stormraider's Surge · Nimbus Cloak · Transcendence · Scorch · Shield Bash · Overgrowth",
       "core": [
         6692,
         3161,
         2517,
-        3026,
         6695
       ],
       "boots": 3111,
@@ -373,13 +372,12 @@
       "lanes": {
         "top": {
           "summoners": "Flash + Ignite",
-          "keystone": "Conqueror",
-          "runes": "Conqueror · Triumph · Legend: Haste · Last Stand · Shield Bash · Overgrowth",
+          "keystone": "Stormraider's Surge",
+          "runes": "Stormraider's Surge · Nimbus Cloak · Transcendence · Scorch · Shield Bash · Overgrowth",
           "core": [
             6692,
             3161,
             2517,
-            3026,
             6695
           ],
           "boots": 3111,
@@ -396,12 +394,12 @@
           "keystone": "Conqueror",
           "runes": "Conqueror · Triumph · Legend: Haste · Coup de Grace · Cash Back · Cosmic Insight",
           "core": [
-            6698,
-            6333,
+            6697,
             6699,
+            6333,
+            6696,
             3026
           ],
-          "boots": 3111,
           "starting": "Scorchclaw Pup",
           "startingIds": [
             1101
@@ -445,7 +443,6 @@
         6653,
         3068,
         8020,
-        3110,
         6665
       ],
       "boots": 3047,
@@ -464,7 +461,6 @@
             6653,
             3068,
             8020,
-            3110,
             6665
           ],
           "boots": 3047,
@@ -486,13 +482,13 @@
             4005,
             2525
           ],
-          "boots": 3047,
+          "boots": 3111,
           "starting": "World Atlas + Health Potion",
           "startingIds": [
             3865,
             2003
           ],
-          "skill": "Q > W > E",
+          "skill": "E > Q > W",
           "shards": "Attack Speed · Adaptive · Health Scaling"
         }
       },
@@ -514,7 +510,7 @@
     "Anivia": {
       "summoners": "Flash + Ignite",
       "keystone": "Electrocute",
-      "runes": "Electrocute · Cheap Shot · Grisly Mementos · Relentless Hunter · Presence of Mind · Coup de Grace",
+      "runes": "Electrocute · Cheap Shot · Grisly Mementos · Relentless Hunter · Manaflow Band · Scorch",
       "core": [
         6657,
         3118,
@@ -528,12 +524,12 @@
         2003
       ],
       "skill": "E > Q > W",
-      "shards": "Attack Speed · Move Speed · Tenacity",
+      "shards": "Attack Speed · Adaptive · Health Scaling",
       "lanes": {
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Electrocute",
-          "runes": "Electrocute · Cheap Shot · Grisly Mementos · Relentless Hunter · Presence of Mind · Coup de Grace",
+          "runes": "Electrocute · Cheap Shot · Grisly Mementos · Relentless Hunter · Manaflow Band · Scorch",
           "core": [
             6657,
             3118,
@@ -547,18 +543,18 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Attack Speed · Move Speed · Tenacity"
+          "shards": "Attack Speed · Adaptive · Health Scaling"
         },
         "top": {
           "summoners": "Flash + Exhaust",
-          "keystone": "Deathfire Touch",
-          "runes": "Deathfire Touch · Manaflow Band · Transcendence · Scorch · Legend: Haste · Cut Down",
+          "keystone": "Electrocute",
+          "runes": "Electrocute · Cheap Shot · Sixth Sense · Relentless Hunter · Legend: Haste · Cut Down",
           "core": [
             6657,
             3118,
             3003,
             3157,
-            3165
+            3102
           ],
           "boots": 3020,
           "starting": "Tear of the Goddess + Health Potion",
@@ -567,18 +563,17 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Ability Haste · Adaptive · Tenacity"
+          "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "support": {
           "summoners": "Flash + Ignite",
           "keystone": "Electrocute",
           "runes": "Electrocute · Taste of Blood · Sixth Sense · Relentless Hunter · Presence of Mind · Cut Down",
           "core": [
-            3876,
+            3869,
             6657,
             4005,
-            3003,
-            3116
+            3003
           ],
           "boots": 3009,
           "starting": "World Atlas + Health Potion",
@@ -586,7 +581,7 @@
             3865,
             2003
           ],
-          "skill": "Q > W > E",
+          "skill": "E > Q > W",
           "shards": "Attack Speed · Move Speed · Health"
         }
       },
@@ -624,7 +619,6 @@
       "core": [
         3118,
         4646,
-        3116,
         3041
       ],
       "boots": 3020,
@@ -634,7 +628,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Ability Haste · Move Speed · Health Scaling",
+      "shards": "Ability Haste · Move Speed · Health",
       "lanes": {
         "middle": {
           "summoners": "Flash + Ignite",
@@ -643,7 +637,6 @@
           "core": [
             3118,
             4646,
-            3116,
             3041
           ],
           "boots": 3020,
@@ -653,7 +646,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Move Speed · Health Scaling"
+          "shards": "Ability Haste · Move Speed · Health"
         },
         "support": {
           "summoners": "Flash + Exhaust",
@@ -662,9 +655,9 @@
           "core": [
             3871,
             3118,
-            2065,
-            3116,
-            6653
+            6653,
+            3157,
+            3116
           ],
           "boots": 3158,
           "starting": "World Atlas + Health Potion",
@@ -747,11 +740,13 @@
     "Ashe": {
       "summoners": "Flash + Barrier",
       "keystone": "Lethal Tempo",
-      "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Cash Back · Approach Velocity",
+      "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Magical Footwear · Approach Velocity",
       "core": [
         2523,
         3046,
-        3072
+        3072,
+        6673,
+        3026
       ],
       "boots": 3008,
       "starting": "Doran's Bow + Health Potion",
@@ -914,7 +909,7 @@
           "runes": "Electrocute · Sudden Impact · Sixth Sense · Ultimate Hunter · Manaflow Band · Scorch",
           "core": [
             6655,
-            4645,
+            4646,
             3041
           ],
           "boots": 3020,
@@ -924,7 +919,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health"
+          "shards": "Adaptive · Adaptive · Health Scaling"
         }
       },
       "counters": [
@@ -999,9 +994,8 @@
           "core": [
             3115,
             4645,
-            3089,
-            8010,
-            3157
+            3102,
+            3041
           ],
           "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
@@ -1041,13 +1035,14 @@
       ]
     },
     "Bard": {
-      "summoners": "Flash + Ignite",
+      "summoners": "Flash + Exhaust",
       "keystone": "Electrocute",
-      "runes": "Electrocute · Cheap Shot · Deep Ward · Treasure Hunter · Magical Footwear · Jack Of All Trades",
+      "runes": "Electrocute · Cheap Shot · Deep Ward · Treasure Hunter · Celerity · Scorch",
       "core": [
         3876,
         3190,
         6653,
+        3109,
         3222
       ],
       "boots": 3009,
@@ -1096,12 +1091,13 @@
         6631,
         3026
       ],
-      "starting": "Mosstomper Seedling",
+      "starting": "Gustwalker Hatchling + Health Potion",
       "startingIds": [
-        1103
+        1102,
+        2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Tenacity",
+      "shards": "Adaptive · Adaptive · Health",
       "counters": [
         {
           "c": "Hecarim",
@@ -1137,8 +1133,7 @@
         3876,
         3190,
         2065,
-        3109,
-        3110
+        3109
       ],
       "boots": 3009,
       "starting": "World Atlas + Health Potion",
@@ -1192,7 +1187,7 @@
         2003
       ],
       "skill": "W > E > Q",
-      "shards": "Ability Haste · Move Speed · Health Scaling",
+      "shards": "Ability Haste · Move Speed · Tenacity",
       "lanes": {
         "support": {
           "summoners": "Flash + Heal",
@@ -1211,17 +1206,17 @@
             2003
           ],
           "skill": "W > E > Q",
-          "shards": "Ability Haste · Move Speed · Health Scaling"
+          "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "middle": {
-          "summoners": "Flash + Exhaust",
+          "summoners": "Flash + Ignite",
           "keystone": "Deathfire Touch",
           "runes": "Deathfire Touch · Manaflow Band · Celerity · Scorch · Bone Plating · Unflinching",
           "core": [
             3116,
             2503,
             6653,
-            3165,
+            8010,
             3135
           ],
           "boots": 3020,
@@ -1230,7 +1225,7 @@
             1056,
             2003
           ],
-          "skill": "E > W > Q",
+          "skill": "W > E > Q",
           "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "bottom": {
@@ -1238,19 +1233,20 @@
           "keystone": "Deathfire Touch",
           "runes": "Deathfire Touch · Manaflow Band · Transcendence · Scorch · Presence of Mind · Cut Down",
           "core": [
-            2503,
             3116,
             6653,
             4645,
-            3157
+            3157,
+            3165
           ],
+          "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
             1056,
             2003
           ],
           "skill": "E > W > Q",
-          "shards": "Ability Haste · Adaptive · Health Scaling"
+          "shards": "Adaptive · Adaptive · Health Scaling"
         }
       },
       "counters": [
@@ -1271,7 +1267,7 @@
     "Braum": {
       "summoners": "Flash + Heal",
       "keystone": "Guardian",
-      "runes": "Guardian · Font of Life · Second Wind · Unflinching · Biscuit Delivery · Cosmic Insight",
+      "runes": "Guardian · Font of Life · Second Wind · Unflinching · Biscuit Delivery · Approach Velocity",
       "core": [
         3876,
         3109,
@@ -1357,7 +1353,7 @@
       ]
     },
     "Caitlyn": {
-      "summoners": "Flash + Ghost",
+      "summoners": "Flash + Exhaust",
       "keystone": "Lethal Tempo",
       "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Cash Back · Triple Tonic",
       "core": [
@@ -1409,6 +1405,7 @@
         3078,
         3074,
         3026,
+        3161,
         3156
       ],
       "boots": 3111,
@@ -1418,7 +1415,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health",
+      "shards": "Adaptive · Adaptive · Tenacity",
       "lanes": {
         "top": {
           "summoners": "Flash + Ignite",
@@ -1428,6 +1425,7 @@
             3078,
             3074,
             3026,
+            3161,
             3156
           ],
           "boots": 3111,
@@ -1437,7 +1435,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health"
+          "shards": "Adaptive · Adaptive · Tenacity"
         },
         "support": {
           "summoners": "Flash + Exhaust",
@@ -1448,7 +1446,7 @@
             6692,
             6610,
             3073,
-            3179
+            3026
           ],
           "starting": "World Atlas + Health Potion",
           "startingIds": [
@@ -1456,7 +1454,7 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Attack Speed · Adaptive · Health"
+          "shards": "Attack Speed · Adaptive · Health Scaling"
         }
       },
       "counters": [
@@ -1487,14 +1485,14 @@
       ]
     },
     "Cassiopeia": {
-      "summoners": "Flash + Ignite",
+      "summoners": "Flash + Exhaust",
       "keystone": "Conqueror",
       "runes": "Conqueror · Presence of Mind · Legend: Haste · Last Stand · Bone Plating · Unflinching",
       "core": [
         6657,
         3116,
         3152,
-        3157,
+        8010,
         3089
       ],
       "boots": 3158,
@@ -1503,18 +1501,18 @@
         1056,
         2003
       ],
-      "skill": "E > Q > W",
+      "skill": "Q > E > W",
       "shards": "Ability Haste · Move Speed · Tenacity",
       "lanes": {
         "middle": {
-          "summoners": "Flash + Ignite",
+          "summoners": "Flash + Exhaust",
           "keystone": "Conqueror",
           "runes": "Conqueror · Presence of Mind · Legend: Haste · Last Stand · Bone Plating · Unflinching",
           "core": [
             6657,
             3116,
             3152,
-            3157,
+            8010,
             3089
           ],
           "boots": 3158,
@@ -1523,7 +1521,7 @@
             1056,
             2003
           ],
-          "skill": "E > Q > W",
+          "skill": "Q > E > W",
           "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "top": {
@@ -1533,9 +1531,8 @@
           "core": [
             3116,
             3003,
-            4629,
-            3157,
-            8010
+            3089,
+            3135
           ],
           "boots": 3009,
           "starting": "Tear of the Goddess + Health Potion",
@@ -1547,14 +1544,14 @@
           "shards": "Adaptive · Move Speed · Health Scaling"
         },
         "bottom": {
-          "summoners": "Flash + Teleport",
-          "keystone": "Deathfire Touch",
-          "runes": "Deathfire Touch · Manaflow Band · Celerity · Gathering Storm · Legend: Haste · Last Stand",
+          "summoners": "Flash + Ghost",
+          "keystone": "Conqueror",
+          "runes": "Conqueror · Presence of Mind · Legend: Haste · Last Stand · Manaflow Band · Transcendence",
           "core": [
             6657,
             3003,
             3116,
-            3041
+            3135
           ],
           "boots": 3009,
           "starting": "Tear of the Goddess + Health Potion",
@@ -1593,7 +1590,7 @@
         1101
       ],
       "skill": "E > W > Q",
-      "shards": "Attack Speed · Adaptive · Health Scaling",
+      "shards": "Attack Speed · Move Speed · Health Scaling",
       "lanes": {
         "jungle": {
           "summoners": "Flash + Smite",
@@ -1611,7 +1608,7 @@
             1101
           ],
           "skill": "E > W > Q",
-          "shards": "Attack Speed · Adaptive · Health Scaling"
+          "shards": "Attack Speed · Move Speed · Health Scaling"
         },
         "top": {
           "summoners": "Flash + Ghost",
@@ -1622,7 +1619,7 @@
             4633,
             3742,
             4401,
-            2504
+            3075
           ],
           "boots": 3009,
           "starting": "Doran's Ring + Health Potion",
@@ -1668,6 +1665,7 @@
       "core": [
         3508,
         3031,
+        6676,
         6673,
         3026
       ],
@@ -1714,7 +1712,7 @@
         3142,
         3742,
         3053,
-        4401
+        6665
       ],
       "boots": 3111,
       "starting": "Doran's Blade + Health Potion",
@@ -1733,7 +1731,7 @@
             3142,
             3742,
             3053,
-            4401
+            6665
           ],
           "boots": 3111,
           "starting": "Doran's Blade + Health Potion",
@@ -1745,7 +1743,7 @@
           "shards": "Adaptive · Move Speed · Health"
         },
         "jungle": {
-          "summoners": "Flash + Smite",
+          "summoners": "Ghost + Smite",
           "keystone": "Stormraider's Surge",
           "runes": "Stormraider's Surge · Nimbus Cloak · Celerity · Waterwalking · Triumph · Legend: Alacrity",
           "core": [
@@ -1837,9 +1835,9 @@
             3041
           ],
           "boots": 3111,
-          "starting": "Gustwalker Hatchling",
+          "starting": "Scorchclaw Pup",
           "startingIds": [
-            1102
+            1101
           ],
           "skill": "Q > W > E",
           "shards": "Attack Speed · Adaptive · Health"
@@ -1917,11 +1915,10 @@
           "core": [
             3084,
             3742,
-            4401,
-            3748,
-            6665
+            3065,
+            2501,
+            3748
           ],
-          "boots": 3009,
           "starting": "Scorchclaw Pup",
           "startingIds": [
             1101
@@ -1966,7 +1963,7 @@
         2523,
         3031,
         6673,
-        3094
+        3046
       ],
       "starting": "Doran's Blade + Health Potion",
       "startingIds": [
@@ -2005,7 +2002,7 @@
     "Ekko": {
       "summoners": "Flash + Ignite",
       "keystone": "Hail of Blades",
-      "runes": "Hail of Blades · Sudden Impact · Grisly Mementos · Relentless Hunter · Triumph · Legend: Haste",
+      "runes": "Hail of Blades · Sudden Impact · Grisly Mementos · Relentless Hunter · Triumph · Cut Down",
       "core": [
         2510,
         4646,
@@ -2023,7 +2020,7 @@
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Hail of Blades",
-          "runes": "Hail of Blades · Sudden Impact · Grisly Mementos · Relentless Hunter · Triumph · Legend: Haste",
+          "runes": "Hail of Blades · Sudden Impact · Grisly Mementos · Relentless Hunter · Triumph · Cut Down",
           "core": [
             2510,
             4646,
@@ -2173,9 +2170,10 @@
       "core": [
         3100,
         3041,
-        3089
+        3089,
+        4646,
+        4645
       ],
-      "boots": 3020,
       "starting": "Scorchclaw Pup",
       "startingIds": [
         1101
@@ -2212,13 +2210,12 @@
     "Ezreal": {
       "summoners": "Flash + Exhaust",
       "keystone": "Press the Attack",
-      "runes": "Press the Attack · Triumph · Legend: Bloodline · Coup de Grace · Magical Footwear · Biscuit Delivery",
+      "runes": "Press the Attack · Triumph · Legend: Bloodline · Coup de Grace · Magical Footwear · Jack Of All Trades",
       "core": [
         3078,
         3004,
         3146,
-        2517,
-        6694
+        2517
       ],
       "boots": 3008,
       "starting": "Doran's Blade + Health Potion",
@@ -2232,13 +2229,12 @@
         "bottom": {
           "summoners": "Flash + Exhaust",
           "keystone": "Press the Attack",
-          "runes": "Press the Attack · Triumph · Legend: Bloodline · Coup de Grace · Magical Footwear · Biscuit Delivery",
+          "runes": "Press the Attack · Triumph · Legend: Bloodline · Coup de Grace · Magical Footwear · Jack Of All Trades",
           "core": [
             3078,
             3004,
             3146,
-            2517,
-            6694
+            2517
           ],
           "boots": 3008,
           "starting": "Doran's Blade + Health Potion",
@@ -2257,7 +2253,7 @@
             3146,
             3100,
             3041,
-            4645
+            4646
           ],
           "boots": 3020,
           "starting": "Doran's Blade + Health Potion",
@@ -2301,7 +2297,7 @@
       "keystone": "Dark Harvest",
       "runes": "Dark Harvest · Sudden Impact · Sixth Sense · Ultimate Hunter · Cash Back · Triple Tonic",
       "core": [
-        3152,
+        3118,
         4645,
         3089,
         3041
@@ -2319,7 +2315,7 @@
           "keystone": "Dark Harvest",
           "runes": "Dark Harvest · Sudden Impact · Sixth Sense · Ultimate Hunter · Cash Back · Triple Tonic",
           "core": [
-            3152,
+            3118,
             4645,
             3089,
             3041
@@ -2334,14 +2330,14 @@
         },
         "top": {
           "summoners": "Flash + Exhaust",
-          "keystone": "Summon Aery",
-          "runes": "Summon Aery · Axiom Arcanist · Absolute Focus · Scorch · Legend: Haste · Cut Down",
+          "keystone": "Arcane Comet",
+          "runes": "Arcane Comet · Axiom Arcanist · Absolute Focus · Scorch · Legend: Haste · Cut Down",
           "core": [
             6653,
             3118,
             8010,
-            3135,
-            3157
+            3089,
+            3102
           ],
           "boots": 3020,
           "starting": "Doran's Helm + Health Potion",
@@ -2350,18 +2346,17 @@
             2003
           ],
           "skill": "W > Q > E",
-          "shards": "Attack Speed · Move Speed · Tenacity"
+          "shards": "Adaptive · Move Speed · Tenacity"
         },
         "support": {
           "summoners": "Flash + Ignite",
-          "keystone": "Dark Harvest",
-          "runes": "Dark Harvest · Sudden Impact · Grisly Mementos · Ultimate Hunter · Magical Footwear · Cosmic Insight",
+          "keystone": "Arcane Comet",
+          "runes": "Arcane Comet · Axiom Arcanist · Celerity · Scorch · Grisly Mementos · Relentless Hunter",
           "core": [
             3876,
             3742,
-            3118,
-            3165,
-            4645
+            4645,
+            3152
           ],
           "boots": 3009,
           "starting": "World Atlas + Health Potion",
@@ -2400,7 +2395,8 @@
         3074,
         6692,
         2517,
-        6333
+        6333,
+        3156
       ],
       "boots": 3047,
       "starting": "Doran's Blade + Health Potion",
@@ -2453,7 +2449,7 @@
         2003
       ],
       "skill": "E > W > Q",
-      "shards": "Ability Haste · Adaptive · Tenacity",
+      "shards": "Ability Haste · Adaptive · Health Scaling",
       "lanes": {
         "middle": {
           "summoners": "Flash + Ignite",
@@ -2471,7 +2467,7 @@
             2003
           ],
           "skill": "E > W > Q",
-          "shards": "Ability Haste · Adaptive · Tenacity"
+          "shards": "Ability Haste · Adaptive · Health Scaling"
         },
         "jungle": {
           "summoners": "Flash + Smite",
@@ -2656,7 +2652,6 @@
         6631,
         3142,
         3036,
-        3031,
         3053
       ],
       "boots": 3006,
@@ -2748,7 +2743,8 @@
         3100,
         4645,
         4646,
-        3137
+        3137,
+        3041
       ],
       "boots": 3020,
       "starting": "Sapphire Crystal + Refillable Potion",
@@ -2757,7 +2753,7 @@
         2031
       ],
       "skill": "Q > W > E",
-      "shards": "Ability Haste · Adaptive · Tenacity",
+      "shards": "Adaptive · Adaptive · Tenacity",
       "lanes": {
         "top": {
           "summoners": "Flash + Ignite",
@@ -2767,7 +2763,8 @@
             3100,
             4645,
             4646,
-            3137
+            3137,
+            3041
           ],
           "boots": 3020,
           "starting": "Sapphire Crystal + Refillable Potion",
@@ -2776,7 +2773,7 @@
             2031
           ],
           "skill": "Q > W > E",
-          "shards": "Ability Haste · Adaptive · Tenacity"
+          "shards": "Adaptive · Adaptive · Tenacity"
         },
         "jungle": {
           "summoners": "Flash + Smite",
@@ -2798,23 +2795,24 @@
           "shards": "Adaptive · Adaptive · Tenacity"
         },
         "middle": {
-          "summoners": "Flash + Ignite",
+          "summoners": "Flash + Teleport",
           "keystone": "Stormraider's Surge",
           "runes": "Stormraider's Surge · Manaflow Band · Transcendence · Gathering Storm · Sudden Impact · Relentless Hunter",
           "core": [
             6655,
             3100,
-            3137,
+            4646,
             3157,
             3041
           ],
           "boots": 3020,
-          "starting": "Doran's Ring",
+          "starting": "Doran's Ring + Health Potion",
           "startingIds": [
-            1056
+            1056,
+            2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Adaptive · Health Scaling"
+          "shards": "Ability Haste · Move Speed · Tenacity"
         }
       },
       "counters": [
@@ -2847,7 +2845,7 @@
     "Graves": {
       "summoners": "Flash + Smite",
       "keystone": "Fleet Footwork",
-      "runes": "Fleet Footwork · Triumph · Legend: Alacrity · Coup de Grace · Cash Back · Triple Tonic",
+      "runes": "Fleet Footwork · Triumph · Legend: Alacrity · Cut Down · Cash Back · Triple Tonic",
       "core": [
         6697,
         6676,
@@ -2906,7 +2904,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health",
+      "shards": "Adaptive · Adaptive · Tenacity",
       "lanes": {
         "top": {
           "summoners": "Ghost + Ignite",
@@ -2925,12 +2923,12 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health"
+          "shards": "Adaptive · Adaptive · Tenacity"
         },
         "jungle": {
           "summoners": "Ghost + Smite",
           "keystone": "Conqueror",
-          "runes": "Conqueror · Triumph · Legend: Alacrity · Cut Down · Triple Tonic · Jack Of All Trades",
+          "runes": "Conqueror · Triumph · Legend: Alacrity · Cut Down · Magical Footwear · Triple Tonic",
           "core": [
             2510,
             4645,
@@ -2948,7 +2946,7 @@
         "middle": {
           "summoners": "Ghost + Teleport",
           "keystone": "Stormraider's Surge",
-          "runes": "Stormraider's Surge · Manaflow Band · Absolute Focus · Gathering Storm · Cash Back · Jack Of All Trades",
+          "runes": "Stormraider's Surge · Manaflow Band · Absolute Focus · Gathering Storm · Triple Tonic · Jack Of All Trades",
           "core": [
             2510,
             4645,
@@ -3042,8 +3040,7 @@
       "core": [
         2503,
         3089,
-        4645,
-        3116
+        4645
       ],
       "boots": 3020,
       "starting": "Doran's Ring + Health Potion",
@@ -3052,7 +3049,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Ability Haste · Adaptive · Health Scaling",
+      "shards": "Attack Speed · Adaptive · Tenacity",
       "lanes": {
         "top": {
           "summoners": "Flash + Barrier",
@@ -3061,8 +3058,7 @@
           "core": [
             2503,
             3089,
-            4645,
-            3116
+            4645
           ],
           "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
@@ -3071,18 +3067,18 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Adaptive · Health Scaling"
+          "shards": "Attack Speed · Adaptive · Tenacity"
         },
         "middle": {
           "summoners": "Flash + Barrier",
           "keystone": "Arcane Comet",
-          "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Scorch · Triumph · Legend: Haste",
+          "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Scorch · Legend: Haste · Cut Down",
           "core": [
             2503,
-            4645,
+            3157,
             3135,
             3089,
-            3102
+            3041
           ],
           "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
@@ -3091,7 +3087,7 @@
             2003
           ],
           "skill": "W > Q > E",
-          "shards": "Ability Haste · Adaptive · Health Scaling"
+          "shards": "Attack Speed · Adaptive · Health Scaling"
         },
         "bottom": {
           "summoners": "Flash + Ignite",
@@ -3101,24 +3097,24 @@
             2503,
             6653,
             4645,
-            3157
+            3089
           ],
           "boots": 3020,
-          "starting": "Dark Seal + Refillable Potion",
+          "starting": "Doran's Ring + Health Potion",
           "startingIds": [
-            1082,
-            2031
+            1056,
+            2003
           ],
           "skill": "Q > E > W",
           "shards": "Ability Haste · Adaptive · Tenacity"
         },
         "support": {
-          "summoners": "Flash + Ignite",
+          "summoners": "Exhaust + Heal",
           "keystone": "Conqueror",
           "runes": "Conqueror · Presence of Mind · Legend: Haste · Cut Down · Bone Plating · Overgrowth",
           "core": [
-            3869,
-            2503,
+            3871,
+            6655,
             3089,
             3116,
             3165
@@ -3129,47 +3125,47 @@
             3865,
             2003
           ],
-          "skill": "W > Q > E",
-          "shards": "Adaptive · Adaptive · Health"
+          "skill": "Q > W > E",
+          "shards": "Adaptive · Adaptive · Health Scaling"
         }
       }
     },
     "Hwei": {
-      "summoners": "Flash + Exhaust",
+      "summoners": "Flash + Ghost",
       "keystone": "Arcane Comet",
       "runes": "Arcane Comet · Manaflow Band · Celerity · Gathering Storm · Presence of Mind · Cut Down",
       "core": [
         2503,
-        4646,
+        3152,
         3157,
         3041
       ],
-      "boots": 3020,
+      "boots": 3158,
       "starting": "Doran's Ring + Health Potion",
       "startingIds": [
         1056,
         2003
       ],
-      "skill": "Q > W > E",
+      "skill": "Q > E > W",
       "shards": "Ability Haste · Move Speed · Health Scaling",
       "lanes": {
         "middle": {
-          "summoners": "Flash + Exhaust",
+          "summoners": "Flash + Ghost",
           "keystone": "Arcane Comet",
           "runes": "Arcane Comet · Manaflow Band · Celerity · Gathering Storm · Presence of Mind · Cut Down",
           "core": [
             2503,
-            4646,
+            3152,
             3157,
             3041
           ],
-          "boots": 3020,
+          "boots": 3158,
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
             1056,
             2003
           ],
-          "skill": "Q > W > E",
+          "skill": "Q > E > W",
           "shards": "Ability Haste · Move Speed · Health Scaling"
         },
         "bottom": {
@@ -3189,17 +3185,18 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Ability Haste · Move Speed · Health Scaling"
+          "shards": "Ability Haste · Adaptive · Health Scaling"
         },
         "support": {
           "summoners": "Flash + Heal",
           "keystone": "Summon Aery",
-          "runes": "Summon Aery · Manaflow Band · Celerity · Gathering Storm · Cash Back · Cosmic Insight",
+          "runes": "Summon Aery · Manaflow Band · Celerity · Gathering Storm · Presence of Mind · Cut Down",
           "core": [
             3871,
             6655,
             4645,
-            3157
+            3157,
+            3041
           ],
           "boots": 3020,
           "starting": "World Atlas + Health Potion",
@@ -3241,18 +3238,18 @@
     "Illaoi": {
       "summoners": "Flash + Exhaust",
       "keystone": "Grasp of the Undying",
-      "runes": "Grasp of the Undying · Demolish · Second Wind · Revitalize · Presence of Mind · Last Stand",
+      "runes": "Grasp of the Undying · Demolish · Bone Plating · Overgrowth · Presence of Mind · Last Stand",
       "core": [
         3071,
         6662,
         6333,
-        3143,
+        3065,
         3075
       ],
       "boots": 3111,
-      "starting": "Tear of the Goddess + Health Potion",
+      "starting": "Doran's Blade + Health Potion",
       "startingIds": [
-        3070,
+        1055,
         2003
       ],
       "skill": "Q > E > W",
@@ -3328,12 +3325,13 @@
             3153,
             6672,
             2517,
-            3026
+            3026,
+            6333
           ],
           "boots": 3008,
-          "starting": "Doran's Blade + Health Potion",
+          "starting": "Doran's Shield + Health Potion",
           "startingIds": [
-            1055,
+            1054,
             2003
           ],
           "skill": "Q > W > E",
@@ -3369,34 +3367,34 @@
     },
     "Ivern": {
       "summoners": "Flash + Smite",
-      "keystone": "Glacial Augment",
-      "runes": "Glacial Augment · Cash Back · Triple Tonic · Cosmic Insight · Grisly Mementos · Relentless Hunter",
+      "keystone": "Summon Aery",
+      "runes": "Summon Aery · Axiom Arcanist · Transcendence · Gathering Storm · Grisly Mementos · Relentless Hunter",
       "core": [
         3107,
         3504,
         3041
       ],
       "boots": 3158,
-      "starting": "Gustwalker Hatchling",
+      "starting": "Mosstomper Seedling",
       "startingIds": [
-        1102
+        1103
       ],
       "skill": "E > Q > W",
       "shards": "Attack Speed · Move Speed · Health Scaling",
       "lanes": {
         "jungle": {
           "summoners": "Flash + Smite",
-          "keystone": "Glacial Augment",
-          "runes": "Glacial Augment · Cash Back · Triple Tonic · Cosmic Insight · Grisly Mementos · Relentless Hunter",
+          "keystone": "Summon Aery",
+          "runes": "Summon Aery · Axiom Arcanist · Transcendence · Gathering Storm · Grisly Mementos · Relentless Hunter",
           "core": [
             3107,
             3504,
             3041
           ],
           "boots": 3158,
-          "starting": "Gustwalker Hatchling",
+          "starting": "Mosstomper Seedling",
           "startingIds": [
-            1102
+            1103
           ],
           "skill": "E > Q > W",
           "shards": "Attack Speed · Move Speed · Health Scaling"
@@ -3404,7 +3402,7 @@
         "top": {
           "summoners": "Flash + Ignite",
           "keystone": "Summon Aery",
-          "runes": "Summon Aery · Nimbus Cloak · Transcendence · Scorch · Shield Bash · Revitalize",
+          "runes": "Summon Aery · Nimbus Cloak · Transcendence · Waterwalking · Shield Bash · Revitalize",
           "core": [
             3118,
             6617,
@@ -3413,9 +3411,9 @@
             3135
           ],
           "boots": 3158,
-          "starting": "Doran's Ring + Health Potion",
+          "starting": "Doran's Bow + Health Potion",
           "startingIds": [
-            1056,
+            1086,
             2003
           ],
           "skill": "E > W > Q",
@@ -3458,7 +3456,7 @@
       "keystone": "Summon Aery",
       "runes": "Summon Aery · Manaflow Band · Celerity · Scorch · Cheap Shot · Deep Ward",
       "core": [
-        3870,
+        3876,
         2065,
         3041
       ],
@@ -3469,7 +3467,7 @@
         2003
       ],
       "skill": "E > W > Q",
-      "shards": "Adaptive · Move Speed · Tenacity",
+      "shards": "Ability Haste · Move Speed · Tenacity",
       "counters": [
         {
           "c": "Renata Glasc",
@@ -3500,7 +3498,7 @@
     "Jarvan IV": {
       "summoners": "Flash + Smite",
       "keystone": "Conqueror",
-      "runes": "Conqueror · Triumph · Legend: Alacrity · Cut Down · Magical Footwear · Cosmic Insight",
+      "runes": "Conqueror · Triumph · Legend: Haste · Cut Down · Magical Footwear · Cosmic Insight",
       "core": [
         6698,
         6699,
@@ -3513,7 +3511,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health Scaling",
+      "shards": "Adaptive · Adaptive · Tenacity",
       "counters": [
         {
           "c": "Zaahen",
@@ -3675,7 +3673,7 @@
     "Jhin": {
       "summoners": "Flash + Barrier",
       "keystone": "Deathfire Touch",
-      "runes": "Deathfire Touch · Manaflow Band · Absolute Focus · Gathering Storm · Cash Back · Jack Of All Trades",
+      "runes": "Deathfire Touch · Manaflow Band · Celerity · Gathering Storm · Cash Back · Jack Of All Trades",
       "core": [
         6697,
         3046,
@@ -3720,13 +3718,13 @@
     "Jinx": {
       "summoners": "Flash + Barrier",
       "keystone": "Lethal Tempo",
-      "runes": "Lethal Tempo · Presence of Mind · Legend: Bloodline · Cut Down · Biscuit Delivery · Cosmic Insight",
+      "runes": "Lethal Tempo · Presence of Mind · Legend: Alacrity · Coup de Grace · Biscuit Delivery · Cosmic Insight",
       "core": [
         2523,
         3085,
         3046,
         3026,
-        3031
+        3139
       ],
       "boots": 3006,
       "starting": "Doran's Blade + Health Potion",
@@ -3765,8 +3763,8 @@
     },
     "K'Sante": {
       "summoners": "Flash + Ignite",
-      "keystone": "Aftershock",
-      "runes": "Aftershock · Demolish · Second Wind · Unflinching · Legend: Haste · Last Stand",
+      "keystone": "Grasp of the Undying",
+      "runes": "Grasp of the Undying · Demolish · Second Wind · Revitalize · Legend: Haste · Last Stand",
       "core": [
         6662,
         6665,
@@ -3856,7 +3854,7 @@
     "Kalista": {
       "summoners": "Flash + Barrier",
       "keystone": "Lethal Tempo",
-      "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Coup de Grace · Conditioning · Overgrowth",
+      "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Coup de Grace · Sudden Impact · Treasure Hunter",
       "core": [
         3087,
         3124,
@@ -3906,8 +3904,9 @@
       "core": [
         3870,
         6620,
+        3504,
         2065,
-        3165
+        6621
       ],
       "boots": 3158,
       "starting": "World Atlas + Health Potion",
@@ -3988,9 +3987,10 @@
           "runes": "Deathfire Touch · Axiom Arcanist · Transcendence · Gathering Storm · Triumph · Cut Down",
           "core": [
             2503,
-            4645,
             4646,
-            3041
+            4645,
+            3041,
+            6653
           ],
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
@@ -3998,7 +3998,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Adaptive · Health"
+          "shards": "Adaptive · Adaptive · Health"
         }
       },
       "counters": [
@@ -4028,7 +4028,7 @@
         2031
       ],
       "skill": "Q > E > W",
-      "shards": "Ability Haste · Adaptive · Health Scaling",
+      "shards": "Ability Haste · Adaptive · Health",
       "counters": [
         {
           "c": "Diana",
@@ -4059,7 +4059,7 @@
     "Katarina": {
       "summoners": "Flash + Ignite",
       "keystone": "Electrocute",
-      "runes": "Electrocute · Sudden Impact · Sixth Sense · Relentless Hunter · Triumph · Coup de Grace",
+      "runes": "Electrocute · Sudden Impact · Grisly Mementos · Relentless Hunter · Triumph · Coup de Grace",
       "core": [
         3100,
         3041,
@@ -4079,7 +4079,7 @@
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Electrocute",
-          "runes": "Electrocute · Sudden Impact · Sixth Sense · Relentless Hunter · Triumph · Coup de Grace",
+          "runes": "Electrocute · Sudden Impact · Grisly Mementos · Relentless Hunter · Triumph · Coup de Grace",
           "core": [
             3100,
             3041,
@@ -4099,13 +4099,13 @@
         "bottom": {
           "summoners": "Ignite + Barrier",
           "keystone": "Conqueror",
-          "runes": "Conqueror · Triumph · Legend: Alacrity · Last Stand · Triple Tonic · Jack Of All Trades",
+          "runes": "Conqueror · Triumph · Legend: Alacrity · Last Stand · Cash Back · Triple Tonic",
           "core": [
             6672,
             3302,
-            3073,
+            3091,
             3748,
-            3153
+            3073
           ],
           "boots": 3008,
           "starting": "Doran's Shield + Health Potion",
@@ -4113,8 +4113,8 @@
             1054,
             2003
           ],
-          "skill": "Q > E > W",
-          "shards": "Attack Speed · Adaptive · Health"
+          "skill": "E > Q > W",
+          "shards": "Attack Speed · Adaptive · Tenacity"
         }
       },
       "counters": [
@@ -4155,9 +4155,9 @@
         4645
       ],
       "boots": 3009,
-      "starting": "Doran's Blade + Health Potion",
+      "starting": "Doran's Ring + Health Potion",
       "startingIds": [
-        1055,
+        1056,
         2003
       ],
       "skill": "Q > E > W",
@@ -4174,9 +4174,9 @@
             4645
           ],
           "boots": 3009,
-          "starting": "Doran's Blade + Health Potion",
+          "starting": "Doran's Ring + Health Potion",
           "startingIds": [
-            1055,
+            1056,
             2003
           ],
           "skill": "Q > E > W",
@@ -4190,8 +4190,8 @@
             3115,
             2510,
             4645,
-            3041,
-            3157
+            3089,
+            3046
           ],
           "boots": 3009,
           "starting": "Doran's Ring + Health Potion",
@@ -4277,13 +4277,13 @@
     },
     "Kennen": {
       "summoners": "Flash + Ignite",
-      "keystone": "Electrocute",
-      "runes": "Electrocute · Taste of Blood · Grisly Mementos · Ultimate Hunter · Nimbus Cloak · Celerity",
+      "keystone": "First Strike",
+      "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Nimbus Cloak · Celerity",
       "core": [
-        3152,
+        3146,
         4645,
-        3089,
-        3036,
+        4646,
+        3135,
         3102
       ],
       "boots": 3020,
@@ -4297,13 +4297,13 @@
       "lanes": {
         "top": {
           "summoners": "Flash + Ignite",
-          "keystone": "Electrocute",
-          "runes": "Electrocute · Taste of Blood · Grisly Mementos · Ultimate Hunter · Nimbus Cloak · Celerity",
+          "keystone": "First Strike",
+          "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Nimbus Cloak · Celerity",
           "core": [
-            3152,
+            3146,
             4645,
-            3089,
-            3036,
+            4646,
+            3135,
             3102
           ],
           "boots": 3020,
@@ -4323,8 +4323,7 @@
             3152,
             4645,
             3102,
-            3041,
-            3135
+            3041
           ],
           "boots": 3020,
           "starting": "Doran's Blade + Health Potion",
@@ -4333,18 +4332,18 @@
             2003
           ],
           "skill": "W > Q > E",
-          "shards": "Attack Speed · Adaptive · Tenacity"
+          "shards": "Ability Haste · Adaptive · Tenacity"
         },
         "bottom": {
           "summoners": "Flash + Ghost",
           "keystone": "Lethal Tempo",
-          "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Coup de Grace · Cash Back · Cosmic Insight",
+          "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Coup de Grace · Cash Back · Cosmic Insight",
           "core": [
             3032,
             3031,
             2523,
             6673,
-            3026
+            3072
           ],
           "boots": 3008,
           "starting": "Doran's Blade + Health Potion",
@@ -4352,7 +4351,7 @@
             1055,
             2003
           ],
-          "skill": "E > W > Q",
+          "skill": "E > Q > W",
           "shards": "Attack Speed · Adaptive · Health"
         }
       },
@@ -4431,7 +4430,7 @@
     "Kindred": {
       "summoners": "Flash + Smite",
       "keystone": "Lethal Tempo",
-      "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Last Stand · Cash Back · Cosmic Insight",
+      "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Last Stand · Sudden Impact · Relentless Hunter",
       "core": [
         3078,
         6676,
@@ -4481,8 +4480,7 @@
         3748,
         3181,
         3053,
-        2501,
-        3143
+        3026
       ],
       "boots": 3047,
       "starting": "Doran's Helm + Health Potion",
@@ -4490,7 +4488,7 @@
         1120,
         2003
       ],
-      "skill": "Q > E > W",
+      "skill": "Q > W > E",
       "shards": "Adaptive · Adaptive · Tenacity",
       "counters": [
         {
@@ -4521,16 +4519,15 @@
     },
     "Kog'Maw": {
       "summoners": "Flash + Cleanse",
-      "keystone": "Stormraider's Surge",
-      "runes": "Stormraider's Surge · Manaflow Band · Absolute Focus · Gathering Storm · Conditioning · Overgrowth",
+      "keystone": "Lethal Tempo",
+      "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Last Stand · Conditioning · Overgrowth",
       "core": [
         3124,
-        3153,
         6675,
-        3302,
-        3085
+        3085,
+        3302
       ],
-      "boots": 3006,
+      "boots": 3008,
       "starting": "Doran's Bow + Health Potion",
       "startingIds": [
         1086,
@@ -4541,16 +4538,15 @@
       "lanes": {
         "bottom": {
           "summoners": "Flash + Cleanse",
-          "keystone": "Stormraider's Surge",
-          "runes": "Stormraider's Surge · Manaflow Band · Absolute Focus · Gathering Storm · Conditioning · Overgrowth",
+          "keystone": "Lethal Tempo",
+          "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Last Stand · Conditioning · Overgrowth",
           "core": [
             3124,
-            3153,
             6675,
-            3302,
-            3085
+            3085,
+            3302
           ],
-          "boots": 3006,
+          "boots": 3008,
           "starting": "Doran's Bow + Health Potion",
           "startingIds": [
             1086,
@@ -4596,7 +4592,7 @@
     "LeBlanc": {
       "summoners": "Flash + Ignite",
       "keystone": "Electrocute",
-      "runes": "Electrocute · Sudden Impact · Grisly Mementos · Treasure Hunter · Transcendence · Scorch",
+      "runes": "Electrocute · Sudden Impact · Sixth Sense · Treasure Hunter · Transcendence · Scorch",
       "core": [
         6655,
         3041,
@@ -4615,7 +4611,7 @@
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Electrocute",
-          "runes": "Electrocute · Sudden Impact · Grisly Mementos · Treasure Hunter · Transcendence · Scorch",
+          "runes": "Electrocute · Sudden Impact · Sixth Sense · Treasure Hunter · Transcendence · Scorch",
           "core": [
             6655,
             3041,
@@ -4648,7 +4644,7 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Ability Haste · Move Speed · Health"
+          "shards": "Ability Haste · Adaptive · Health"
         }
       },
       "counters": [
@@ -4681,7 +4677,7 @@
     "Lee Sin": {
       "summoners": "Flash + Smite",
       "keystone": "Conqueror",
-      "runes": "Conqueror · Triumph · Legend: Alacrity · Coup de Grace · Magical Footwear · Cosmic Insight",
+      "runes": "Conqueror · Triumph · Legend: Alacrity · Cut Down · Magical Footwear · Cosmic Insight",
       "core": [
         6692,
         3071,
@@ -4689,9 +4685,10 @@
         3026,
         3053
       ],
-      "starting": "Mosstomper Seedling",
+      "starting": "Scorchclaw Pup + Health Potion",
       "startingIds": [
-        1103
+        1101,
+        2003
       ],
       "skill": "Q > W > E",
       "shards": "Adaptive · Adaptive · Health",
@@ -4771,20 +4768,19 @@
     "Lillia": {
       "summoners": "Flash + Smite",
       "keystone": "Conqueror",
-      "runes": "Conqueror · Triumph · Legend: Haste · Coup de Grace · Cash Back · Cosmic Insight",
+      "runes": "Conqueror · Triumph · Legend: Haste · Cut Down · Cash Back · Cosmic Insight",
       "core": [
         6653,
         4633,
         3041
       ],
       "boots": 3008,
-      "starting": "Scorchclaw Pup + Health Potion",
+      "starting": "Scorchclaw Pup",
       "startingIds": [
-        1101,
-        2003
+        1101
       ],
       "skill": "Q > W > E",
-      "shards": "Adaptive · Adaptive · Health Scaling",
+      "shards": "Ability Haste · Adaptive · Health Scaling",
       "counters": [
         {
           "c": "Elise",
@@ -4856,7 +4852,6 @@
             2503,
             4645,
             3135,
-            3041,
             3157
           ],
           "boots": 3020,
@@ -4985,11 +4980,11 @@
     "Lucian": {
       "summoners": "Flash + Barrier",
       "keystone": "Press the Attack",
-      "runes": "Press the Attack · Presence of Mind · Legend: Bloodline · Coup de Grace · Magical Footwear · Triple Tonic",
+      "runes": "Press the Attack · Triumph · Legend: Bloodline · Coup de Grace · Triple Tonic · Jack Of All Trades",
       "core": [
         3508,
         6675,
-        6676,
+        3031,
         3036,
         3139
       ],
@@ -5076,7 +5071,7 @@
     "Lux": {
       "summoners": "Flash + Heal",
       "keystone": "Dark Harvest",
-      "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Ultimate Hunter · Magical Footwear · Cosmic Insight",
+      "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Ultimate Hunter · Biscuit Delivery · Cosmic Insight",
       "core": [
         3871,
         6655,
@@ -5095,7 +5090,7 @@
         "support": {
           "summoners": "Flash + Heal",
           "keystone": "Dark Harvest",
-          "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Ultimate Hunter · Magical Footwear · Cosmic Insight",
+          "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Ultimate Hunter · Biscuit Delivery · Cosmic Insight",
           "core": [
             3871,
             6655,
@@ -5127,12 +5122,12 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Attack Speed · Move Speed · Tenacity"
+          "shards": "Ability Haste · Adaptive · Tenacity"
         },
         "bottom": {
           "summoners": "Flash + Ghost",
           "keystone": "First Strike",
-          "runes": "First Strike · Cash Back · Triple Tonic · Jack Of All Trades · Legend: Haste · Cut Down",
+          "runes": "First Strike · Cash Back · Triple Tonic · Jack Of All Trades · Cheap Shot · Ultimate Hunter",
           "core": [
             6655,
             4646,
@@ -5187,9 +5182,9 @@
         2504
       ],
       "boots": 3047,
-      "starting": "Doran's Ring + Health Potion",
+      "starting": "Doran's Helm + Health Potion",
       "startingIds": [
-        1056,
+        1120,
         2003
       ],
       "skill": "Q > W > E",
@@ -5224,11 +5219,11 @@
     "Malzahar": {
       "summoners": "Flash + Ghost",
       "keystone": "Deathfire Touch",
-      "runes": "Deathfire Touch · Manaflow Band · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
+      "runes": "Deathfire Touch · Manaflow Band · Transcendence · Gathering Storm · Magical Footwear · Cosmic Insight",
       "core": [
         2503,
         3116,
-        3157,
+        4645,
         3089,
         3135
       ],
@@ -5244,11 +5239,11 @@
         "middle": {
           "summoners": "Flash + Ghost",
           "keystone": "Deathfire Touch",
-          "runes": "Deathfire Touch · Manaflow Band · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
+          "runes": "Deathfire Touch · Manaflow Band · Transcendence · Gathering Storm · Magical Footwear · Cosmic Insight",
           "core": [
             2503,
             3116,
-            3157,
+            4645,
             3089,
             3135
           ],
@@ -5263,16 +5258,16 @@
         },
         "top": {
           "summoners": "Flash + Ghost",
-          "keystone": "Summon Aery",
-          "runes": "Summon Aery · Axiom Arcanist · Celerity · Scorch · Presence of Mind · Cut Down",
+          "keystone": "Arcane Comet",
+          "runes": "Arcane Comet · Axiom Arcanist · Celerity · Scorch · Presence of Mind · Cut Down",
           "core": [
             2503,
-            3116,
+            6653,
             3089,
             8010,
             3165
           ],
-          "boots": 3009,
+          "boots": 3020,
           "starting": "Tear of the Goddess + Health Potion",
           "startingIds": [
             3070,
@@ -5312,12 +5307,13 @@
     "Maokai": {
       "summoners": "Flash + Heal",
       "keystone": "Aftershock",
-      "runes": "Aftershock · Font of Life · Second Wind · Overgrowth · Hextech Flashtraption · Cosmic Insight",
+      "runes": "Aftershock · Font of Life · Second Wind · Overgrowth · Biscuit Delivery · Cosmic Insight",
       "core": [
         3876,
         3190,
         2502,
-        2525
+        2525,
+        2524
       ],
       "boots": 3047,
       "starting": "World Atlas + Health Potion",
@@ -5325,18 +5321,19 @@
         3865,
         2003
       ],
-      "skill": "Q > W > E",
+      "skill": "Q > E > W",
       "shards": "Adaptive · Move Speed · Health",
       "lanes": {
         "support": {
           "summoners": "Flash + Heal",
           "keystone": "Aftershock",
-          "runes": "Aftershock · Font of Life · Second Wind · Overgrowth · Hextech Flashtraption · Cosmic Insight",
+          "runes": "Aftershock · Font of Life · Second Wind · Overgrowth · Biscuit Delivery · Cosmic Insight",
           "core": [
             3876,
             3190,
             2502,
-            2525
+            2525,
+            2524
           ],
           "boots": 3047,
           "starting": "World Atlas + Health Potion",
@@ -5344,7 +5341,7 @@
             3865,
             2003
           ],
-          "skill": "Q > W > E",
+          "skill": "Q > E > W",
           "shards": "Adaptive · Move Speed · Health"
         },
         "top": {
@@ -5375,16 +5372,16 @@
             6653,
             4005,
             2502,
-            2525
+            3075
           ],
           "boots": 3158,
-          "starting": "Mosstomper Seedling + Health Potion",
+          "starting": "Scorchclaw Pup + Health Potion",
           "startingIds": [
-            1103,
+            1101,
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Attack Speed · Move Speed · Health Scaling"
+          "shards": "Attack Speed · Health Scaling · Health Scaling"
         }
       },
       "counters": [
@@ -5452,7 +5449,7 @@
       ]
     },
     "Mel": {
-      "summoners": "Flash + Barrier",
+      "summoners": "Flash + Ghost",
       "keystone": "Arcane Comet",
       "runes": "Arcane Comet · Manaflow Band · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
       "core": [
@@ -5470,7 +5467,7 @@
       "shards": "Attack Speed · Move Speed · Tenacity",
       "lanes": {
         "middle": {
-          "summoners": "Flash + Barrier",
+          "summoners": "Flash + Ghost",
           "keystone": "Arcane Comet",
           "runes": "Arcane Comet · Manaflow Band · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
           "core": [
@@ -5490,12 +5487,12 @@
         "bottom": {
           "summoners": "Flash + Ghost",
           "keystone": "First Strike",
-          "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Transcendence · Gathering Storm",
+          "runes": "First Strike · Cash Back · Triple Tonic · Approach Velocity · Transcendence · Gathering Storm",
           "core": [
             6655,
             4645,
-            3041,
-            3089
+            3089,
+            3041
           ],
           "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
@@ -5550,7 +5547,7 @@
         2003
       ],
       "skill": "E > W > Q",
-      "shards": "Ability Haste · Move Speed · Health",
+      "shards": "Ability Haste · Move Speed · Tenacity",
       "counters": [
         {
           "c": "Maokai",
@@ -5585,9 +5582,8 @@
       "core": [
         3072,
         6676,
-        3031,
-        3036,
-        3814
+        3814,
+        3036
       ],
       "boots": 3009,
       "starting": "Doran's Blade + Health Potion",
@@ -5687,7 +5683,7 @@
         3865,
         2003
       ],
-      "skill": "E > Q > W",
+      "skill": "Q > E > W",
       "shards": "Ability Haste · Move Speed · Tenacity",
       "lanes": {
         "support": {
@@ -5707,7 +5703,7 @@
             3865,
             2003
           ],
-          "skill": "E > Q > W",
+          "skill": "Q > E > W",
           "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "jungle": {
@@ -5724,7 +5720,7 @@
           "startingIds": [
             1101
           ],
-          "skill": "W > Q > E",
+          "skill": "W > E > Q",
           "shards": "Attack Speed · Move Speed · Health"
         },
         "middle": {
@@ -5866,7 +5862,6 @@
         3870,
         3504,
         2065,
-        3107,
         6616
       ],
       "boots": 3158,
@@ -5876,7 +5871,7 @@
         2003
       ],
       "skill": "E > W > Q",
-      "shards": "Ability Haste · Move Speed · Health Scaling",
+      "shards": "Adaptive · Move Speed · Health",
       "counters": [
         {
           "c": "Galio",
@@ -5946,10 +5941,10 @@
           "runes": "Stormraider's Surge · Manaflow Band · Transcendence · Scorch · Bone Plating · Overgrowth",
           "core": [
             3078,
-            3110,
+            2524,
             3065,
-            3742,
-            3075
+            6665,
+            3053
           ],
           "boots": 3158,
           "starting": "Doran's Helm + Health Potion",
@@ -5991,7 +5986,7 @@
     "Nautilus": {
       "summoners": "Flash + Heal",
       "keystone": "Aftershock",
-      "runes": "Aftershock · Shield Bash · Second Wind · Revitalize · Magical Footwear · Cosmic Insight",
+      "runes": "Aftershock · Shield Bash · Second Wind · Revitalize · Magical Footwear · Biscuit Delivery",
       "core": [
         3869,
         3190,
@@ -6005,7 +6000,7 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Ability Haste · Move Speed · Health",
+      "shards": "Ability Haste · Move Speed · Health Scaling",
       "counters": [
         {
           "c": "Taric",
@@ -6051,7 +6046,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Ability Haste · Move Speed · Health",
+      "shards": "Ability Haste · Move Speed · Tenacity",
       "lanes": {
         "support": {
           "summoners": "Flash + Heal",
@@ -6071,7 +6066,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Move Speed · Health"
+          "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "top": {
           "summoners": "Flash + Barrier",
@@ -6082,7 +6077,7 @@
             4645,
             3089,
             3302,
-            6672
+            3153
           ],
           "boots": 3020,
           "starting": "Doran's Ring",
@@ -6090,12 +6085,12 @@
             1056
           ],
           "skill": "Q > W > E",
-          "shards": "Adaptive · Move Speed · Tenacity"
+          "shards": "Adaptive · Move Speed · Health"
         },
         "middle": {
-          "summoners": "Flash + Teleport",
-          "keystone": "Arcane Comet",
-          "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Scorch · Sudden Impact · Ultimate Hunter",
+          "summoners": "Flash + Ignite",
+          "keystone": "Electrocute",
+          "runes": "Electrocute · Cheap Shot · Grisly Mementos · Treasure Hunter · Manaflow Band · Scorch",
           "core": [
             3152,
             3157,
@@ -6142,7 +6137,7 @@
     "Nidalee": {
       "summoners": "Flash + Smite",
       "keystone": "Dark Harvest",
-      "runes": "Dark Harvest · Sudden Impact · Sixth Sense · Treasure Hunter · Legend: Haste · Coup de Grace",
+      "runes": "Dark Harvest · Sudden Impact · Sixth Sense · Treasure Hunter · Triumph · Coup de Grace",
       "core": [
         3100,
         3157,
@@ -6192,9 +6187,8 @@
         3031,
         6673,
         3046,
-        3026
+        2512
       ],
-      "boots": 3008,
       "starting": "Doran's Bow + Health Potion",
       "startingIds": [
         1086,
@@ -6234,7 +6228,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Attack Speed · Adaptive · Health Scaling",
+      "shards": "Adaptive · Adaptive · Health Scaling",
       "counters": [
         {
           "c": "Elise",
@@ -6270,10 +6264,9 @@
         6653,
         3742,
         3065,
-        3041,
-        6665
+        3041
       ],
-      "boots": 3111,
+      "boots": 3047,
       "starting": "Gustwalker Hatchling",
       "startingIds": [
         1102
@@ -6289,10 +6282,9 @@
             6653,
             3742,
             3065,
-            3041,
-            6665
+            3041
           ],
-          "boots": 3111,
+          "boots": 3047,
           "starting": "Gustwalker Hatchling",
           "startingIds": [
             1102
@@ -6310,7 +6302,7 @@
             3152,
             4645
           ],
-          "boots": 3009,
+          "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
             1056,
@@ -6377,13 +6369,12 @@
             3073,
             6631,
             3156,
-            2512,
             3031
           ],
           "boots": 3047,
-          "starting": "Scorchclaw Pup",
+          "starting": "Mosstomper Seedling",
           "startingIds": [
-            1101
+            1103
           ],
           "skill": "E > Q > W",
           "shards": "Attack Speed · Adaptive · Health Scaling"
@@ -6419,7 +6410,7 @@
     "Orianna": {
       "summoners": "Flash + Teleport",
       "keystone": "Arcane Comet",
-      "runes": "Arcane Comet · Manaflow Band · Celerity · Scorch · Second Wind · Overgrowth",
+      "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Second Wind · Overgrowth",
       "core": [
         2503,
         3152,
@@ -6469,7 +6460,7 @@
         2502,
         3109,
         2504,
-        6665
+        2525
       ],
       "boots": 3111,
       "starting": "Cloth Armor + Refillable Potion",
@@ -6509,12 +6500,11 @@
     "Pantheon": {
       "summoners": "Flash + Ignite",
       "keystone": "Conqueror",
-      "runes": "Conqueror · Triumph · Legend: Haste · Coup de Grace · Bone Plating · Unflinching",
+      "runes": "Conqueror · Triumph · Legend: Haste · Cut Down · Bone Plating · Unflinching",
       "core": [
         6692,
         3071,
-        6699,
-        6695,
+        3814,
         3156
       ],
       "boots": 3111,
@@ -6529,12 +6519,11 @@
         "top": {
           "summoners": "Flash + Ignite",
           "keystone": "Conqueror",
-          "runes": "Conqueror · Triumph · Legend: Haste · Coup de Grace · Bone Plating · Unflinching",
+          "runes": "Conqueror · Triumph · Legend: Haste · Cut Down · Bone Plating · Unflinching",
           "core": [
             6692,
             3071,
-            6699,
-            6695,
+            3814,
             3156
           ],
           "boots": 3111,
@@ -6549,7 +6538,7 @@
         "jungle": {
           "summoners": "Flash + Smite",
           "keystone": "Conqueror",
-          "runes": "Conqueror · Triumph · Legend: Alacrity · Cut Down · Sudden Impact · Ultimate Hunter",
+          "runes": "Conqueror · Triumph · Legend: Alacrity · Coup de Grace · Magical Footwear · Cosmic Insight",
           "core": [
             3071,
             6333,
@@ -6572,7 +6561,7 @@
           "core": [
             3142,
             6699,
-            2520,
+            6333,
             3814,
             3026
           ],
@@ -6593,7 +6582,7 @@
             3877,
             6692,
             6610,
-            6699
+            3071
           ],
           "boots": 3111,
           "starting": "World Atlas + Health Potion",
@@ -6639,8 +6628,7 @@
       "core": [
         3869,
         3190,
-        3109,
-        4401,
+        2525,
         2524
       ],
       "boots": 3047,
@@ -6659,8 +6647,7 @@
           "core": [
             3869,
             3190,
-            3109,
-            4401,
+            2525,
             2524
           ],
           "boots": 3047,
@@ -6693,15 +6680,15 @@
         },
         "jungle": {
           "summoners": "Flash + Smite",
-          "keystone": "Electrocute",
-          "runes": "Electrocute · Cheap Shot · Sixth Sense · Treasure Hunter · Triumph · Legend: Haste",
+          "keystone": "Aftershock",
+          "runes": "Aftershock · Font of Life · Conditioning · Revitalize · Triumph · Legend: Haste",
           "core": [
             6610,
             3742,
             2504,
             3143
           ],
-          "boots": 3009,
+          "boots": 3047,
           "starting": "Mosstomper Seedling",
           "startingIds": [
             1103
@@ -6726,7 +6713,7 @@
       ]
     },
     "Pyke": {
-      "summoners": "Flash + Heal",
+      "summoners": "Flash + Ignite",
       "keystone": "Hail of Blades",
       "runes": "Hail of Blades · Sudden Impact · Deep Ward · Relentless Hunter · Celerity · Scorch",
       "core": [
@@ -6810,22 +6797,22 @@
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Electrocute",
-          "runes": "Electrocute · Sudden Impact · Sixth Sense · Ultimate Hunter · Presence of Mind · Last Stand",
+          "runes": "Electrocute · Sudden Impact · Sixth Sense · Treasure Hunter · Presence of Mind · Last Stand",
           "core": [
-            6697,
             6698,
+            6699,
             3814,
             6333,
             3156
           ],
-          "boots": 3158,
+          "boots": 3008,
           "starting": "Doran's Blade + Health Potion",
           "startingIds": [
             1055,
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Adaptive · Adaptive · Health Scaling"
+          "shards": "Adaptive · Adaptive · Health"
         }
       },
       "counters": [
@@ -6858,7 +6845,7 @@
     "Quinn": {
       "summoners": "Flash + Ignite",
       "keystone": "Electrocute",
-      "runes": "Electrocute · Sudden Impact · Grisly Mementos · Treasure Hunter · Nimbus Cloak · Celerity",
+      "runes": "Electrocute · Sudden Impact · Grisly Mementos · Treasure Hunter · Celerity · Gathering Storm",
       "core": [
         6698,
         3814,
@@ -6878,7 +6865,7 @@
         "top": {
           "summoners": "Flash + Ignite",
           "keystone": "Electrocute",
-          "runes": "Electrocute · Sudden Impact · Grisly Mementos · Treasure Hunter · Nimbus Cloak · Celerity",
+          "runes": "Electrocute · Sudden Impact · Grisly Mementos · Treasure Hunter · Celerity · Gathering Storm",
           "core": [
             6698,
             3814,
@@ -6898,11 +6885,12 @@
         "jungle": {
           "summoners": "Flash + Smite",
           "keystone": "First Strike",
-          "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Celerity · Waterwalking",
+          "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Sudden Impact · Relentless Hunter",
           "core": [
             6698,
             3814,
             6676,
+            3036,
             3026
           ],
           "boots": 3009,
@@ -6916,14 +6904,13 @@
         },
         "middle": {
           "summoners": "Flash + Ignite",
-          "keystone": "Electrocute",
-          "runes": "Electrocute · Sudden Impact · Grisly Mementos · Relentless Hunter · Celerity · Gathering Storm",
+          "keystone": "Press the Attack",
+          "runes": "Press the Attack · Triumph · Legend: Bloodline · Cut Down · Celerity · Scorch",
           "core": [
             6676,
             3814,
-            3031,
-            6698,
-            3036
+            3036,
+            6698
           ],
           "boots": 3009,
           "starting": "Long Sword + Refillable Potion",
@@ -6998,24 +6985,24 @@
         2003
       ],
       "skill": "W > E > Q",
-      "shards": "Attack Speed · Adaptive · Tenacity"
+      "shards": "Attack Speed · Move Speed · Tenacity"
     },
     "Rek'Sai": {
       "summoners": "Flash + Smite",
       "keystone": "Hail of Blades",
       "runes": "Hail of Blades · Sudden Impact · Sixth Sense · Treasure Hunter · Triumph · Legend: Alacrity",
       "core": [
-        6631,
+        3748,
         3161,
         3026,
         3143
       ],
-      "boots": 3047,
+      "boots": 3111,
       "starting": "Gustwalker Hatchling",
       "startingIds": [
         1102
       ],
-      "skill": "Q > E > W",
+      "skill": "E > Q > W",
       "shards": "Adaptive · Adaptive · Tenacity",
       "lanes": {
         "jungle": {
@@ -7023,17 +7010,17 @@
           "keystone": "Hail of Blades",
           "runes": "Hail of Blades · Sudden Impact · Sixth Sense · Treasure Hunter · Triumph · Legend: Alacrity",
           "core": [
-            6631,
+            3748,
             3161,
             3026,
             3143
           ],
-          "boots": 3047,
+          "boots": 3111,
           "starting": "Gustwalker Hatchling",
           "startingIds": [
             1102
           ],
-          "skill": "Q > E > W",
+          "skill": "E > Q > W",
           "shards": "Adaptive · Adaptive · Tenacity"
         },
         "top": {
@@ -7044,7 +7031,8 @@
             3748,
             3161,
             3143,
-            3065
+            3065,
+            2501
           ],
           "boots": 3111,
           "starting": "Doran's Blade + Health Potion",
@@ -7083,7 +7071,7 @@
         3865,
         2003
       ],
-      "skill": "W > Q > E",
+      "skill": "W > E > Q",
       "shards": "Ability Haste · Move Speed · Health",
       "counters": [
         {
@@ -7130,7 +7118,7 @@
         2003
       ],
       "skill": "W > E > Q",
-      "shards": "Attack Speed · Move Speed · Health",
+      "shards": "Attack Speed · Adaptive · Health",
       "counters": [
         {
           "c": "Senna",
@@ -7164,9 +7152,10 @@
       "runes": "Press the Attack · Triumph · Legend: Haste · Last Stand · Second Wind · Overgrowth",
       "core": [
         6692,
-        3071,
+        3161,
         6333,
-        3026
+        3026,
+        3065
       ],
       "boots": 3047,
       "starting": "Doran's Blade + Health Potion",
@@ -7174,7 +7163,7 @@
         1055,
         2003
       ],
-      "skill": "W > Q > E",
+      "skill": "Q > W > E",
       "shards": "Adaptive · Adaptive · Health",
       "counters": [
         {
@@ -7255,7 +7244,7 @@
         6696,
         2517,
         3156,
-        6333,
+        3036,
         3026
       ],
       "boots": 3158,
@@ -7275,7 +7264,7 @@
             6696,
             2517,
             3156,
-            6333,
+            3036,
             3026
           ],
           "boots": 3158,
@@ -7341,18 +7330,18 @@
       "runes": "Stormraider's Surge · Axiom Arcanist · Celerity · Gathering Storm · Cheap Shot · Ultimate Hunter",
       "core": [
         6653,
-        4645,
+        8010,
         3135,
-        3041
+        3157
       ],
-      "boots": 3020,
+      "boots": 3047,
       "starting": "Doran's Ring + Health Potion",
       "startingIds": [
         1056,
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Ability Haste · Adaptive · Health Scaling",
+      "shards": "Ability Haste · Adaptive · Tenacity",
       "lanes": {
         "top": {
           "summoners": "Flash + Exhaust",
@@ -7360,36 +7349,36 @@
           "runes": "Stormraider's Surge · Axiom Arcanist · Celerity · Gathering Storm · Cheap Shot · Ultimate Hunter",
           "core": [
             6653,
-            4645,
+            8010,
             3135,
-            3041
+            3157
           ],
-          "boots": 3020,
+          "boots": 3047,
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
             1056,
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Adaptive · Health Scaling"
+          "shards": "Ability Haste · Adaptive · Tenacity"
         },
         "middle": {
           "summoners": "Flash + Teleport",
           "keystone": "Electrocute",
-          "runes": "Electrocute · Taste of Blood · Deep Ward · Ultimate Hunter · Triple Tonic · Cosmic Insight",
+          "runes": "Electrocute · Taste of Blood · Deep Ward · Ultimate Hunter · Triple Tonic · Approach Velocity",
           "core": [
             6653,
             4646,
             3041,
-            3165
+            3157
           ],
           "boots": 3020,
-          "starting": "Doran's Ring + Health Potion",
+          "starting": "Dark Seal + Refillable Potion",
           "startingIds": [
-            1056,
-            2003
+            1082,
+            2031
           ],
-          "skill": "Q > W > E",
+          "skill": "E > Q > W",
           "shards": "Attack Speed · Adaptive · Health"
         }
       },
@@ -7423,7 +7412,6 @@
       "core": [
         6657,
         3003,
-        3089,
         2522,
         3157
       ],
@@ -7434,7 +7422,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Tenacity",
+      "shards": "Adaptive · Move Speed · Tenacity",
       "lanes": {
         "middle": {
           "summoners": "Flash + Ignite",
@@ -7443,7 +7431,6 @@
           "core": [
             6657,
             3003,
-            3089,
             2522,
             3157
           ],
@@ -7454,7 +7441,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Tenacity"
+          "shards": "Adaptive · Move Speed · Tenacity"
         },
         "top": {
           "summoners": "Flash + Exhaust",
@@ -7465,7 +7452,7 @@
             3003,
             3089,
             2522,
-            3110
+            3119
           ],
           "boots": 3111,
           "starting": "Doran's Ring + Health Potion",
@@ -7474,7 +7461,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Move Speed · Tenacity"
+          "shards": "Ability Haste · Move Speed · Tenacity"
         }
       },
       "counters": [
@@ -7567,7 +7554,7 @@
         2003
       ],
       "skill": "W > Q > E",
-      "shards": "Attack Speed · Health Scaling · Health",
+      "shards": "Attack Speed · Health Scaling · Tenacity",
       "lanes": {
         "jungle": {
           "summoners": "Flash + Smite",
@@ -7587,18 +7574,18 @@
             2003
           ],
           "skill": "W > Q > E",
-          "shards": "Attack Speed · Health Scaling · Health"
+          "shards": "Attack Speed · Health Scaling · Tenacity"
         },
         "top": {
           "summoners": "Flash + Ignite",
           "keystone": "Aftershock",
-          "runes": "Aftershock · Font of Life · Conditioning · Overgrowth · Triumph · Legend: Alacrity",
+          "runes": "Aftershock · Font of Life · Conditioning · Unflinching · Sudden Impact · Ultimate Hunter",
           "core": [
             3084,
             2502,
             6664,
             3075,
-            3050
+            2525
           ],
           "boots": 3047,
           "starting": "Doran's Helm + Health Potion",
@@ -7607,7 +7594,7 @@
             2003
           ],
           "skill": "W > E > Q",
-          "shards": "Ability Haste · Adaptive · Health"
+          "shards": "Ability Haste · Adaptive · Tenacity"
         }
       },
       "counters": [
@@ -7690,7 +7677,7 @@
         3876,
         3116,
         3222,
-        6620,
+        6617,
         4005
       ],
       "boots": 3158,
@@ -7710,7 +7697,7 @@
             3876,
             3116,
             3222,
-            6620,
+            6617,
             4005
           ],
           "boots": 3158,
@@ -7772,12 +7759,12 @@
     },
     "Sett": {
       "summoners": "Flash + Ignite",
-      "keystone": "Grasp of the Undying",
-      "runes": "Grasp of the Undying · Demolish · Second Wind · Overgrowth · Triumph · Last Stand",
+      "keystone": "Conqueror",
+      "runes": "Conqueror · Triumph · Legend: Alacrity · Last Stand · Shield Bash · Overgrowth",
       "core": [
         6631,
         2501,
-        3083,
+        3181,
         3071
       ],
       "boots": 3009,
@@ -7821,8 +7808,8 @@
       "runes": "Arcane Comet · Axiom Arcanist · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
       "core": [
         2503,
-        4005,
         6653,
+        4005,
         3041,
         3089
       ],
@@ -7831,7 +7818,7 @@
       "startingIds": [
         1101
       ],
-      "skill": "W > E > Q",
+      "skill": "E > W > Q",
       "shards": "Ability Haste · Adaptive · Tenacity",
       "lanes": {
         "jungle": {
@@ -7840,8 +7827,8 @@
           "runes": "Arcane Comet · Axiom Arcanist · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
           "core": [
             2503,
-            4005,
             6653,
+            4005,
             3041,
             3089
           ],
@@ -7850,13 +7837,13 @@
           "startingIds": [
             1101
           ],
-          "skill": "W > E > Q",
+          "skill": "E > W > Q",
           "shards": "Ability Haste · Adaptive · Tenacity"
         },
         "support": {
           "summoners": "Flash + Ignite",
           "keystone": "Dark Harvest",
-          "runes": "Dark Harvest · Sudden Impact · Deep Ward · Ultimate Hunter · Biscuit Delivery · Jack Of All Trades",
+          "runes": "Dark Harvest · Sudden Impact · Deep Ward · Ultimate Hunter · Triple Tonic · Jack Of All Trades",
           "core": [
             3871,
             6655,
@@ -7870,7 +7857,7 @@
             2003
           ],
           "skill": "E > W > Q",
-          "shards": "Adaptive · Move Speed · Tenacity"
+          "shards": "Adaptive · Move Speed · Health Scaling"
         }
       },
       "counters": [
@@ -7910,14 +7897,14 @@
         2524,
         2502
       ],
-      "boots": 3047,
+      "boots": 3111,
       "starting": "Doran's Helm + Health Potion",
       "startingIds": [
         1120,
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Ability Haste · Health Scaling · Health Scaling",
+      "shards": "Ability Haste · Health Scaling · Health",
       "lanes": {
         "top": {
           "summoners": "Flash + Ignite",
@@ -7929,24 +7916,24 @@
             2524,
             2502
           ],
-          "boots": 3047,
+          "boots": 3111,
           "starting": "Doran's Helm + Health Potion",
           "startingIds": [
             1120,
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Health Scaling · Health Scaling"
+          "shards": "Ability Haste · Health Scaling · Health"
         },
         "support": {
-          "summoners": "Flash + Heal",
+          "summoners": "Flash + Exhaust",
           "keystone": "Grasp of the Undying",
           "runes": "Grasp of the Undying · Shield Bash · Bone Plating · Overgrowth · Magical Footwear · Cosmic Insight",
           "core": [
             3877,
             3084,
             3050,
-            3075,
+            2525,
             3190
           ],
           "boots": 3111,
@@ -7956,7 +7943,7 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Attack Speed · Health Scaling · Health"
+          "shards": "Attack Speed · Adaptive · Tenacity"
         }
       },
       "counters": [
@@ -7995,7 +7982,7 @@
         3161,
         6333,
         4633,
-        3053
+        3026
       ],
       "starting": "Mosstomper Seedling + Health Potion",
       "startingIds": [
@@ -8039,7 +8026,7 @@
         6653,
         3116,
         4633,
-        3157,
+        3742,
         3041
       ],
       "boots": 3009,
@@ -8059,7 +8046,7 @@
             6653,
             3116,
             4633,
-            3157,
+            3742,
             3041
           ],
           "boots": 3009,
@@ -8074,7 +8061,7 @@
         "middle": {
           "summoners": "Ghost + Ignite",
           "keystone": "Deathfire Touch",
-          "runes": "Deathfire Touch · Nimbus Cloak · Celerity · Scorch · Second Wind · Unflinching",
+          "runes": "Deathfire Touch · Nimbus Cloak · Celerity · Scorch · Bone Plating · Unflinching",
           "core": [
             6653,
             3116,
@@ -8155,6 +8142,7 @@
           "core": [
             3068,
             2502,
+            2501,
             3748
           ],
           "boots": 3047,
@@ -8195,7 +8183,7 @@
         1083,
         2003
       ],
-      "skill": "W > Q > E",
+      "skill": "Q > W > E",
       "shards": "Adaptive · Adaptive · Health",
       "counters": [
         {
@@ -8282,19 +8270,19 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Health Scaling · Tenacity"
+          "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "support": {
           "summoners": "Flash + Heal",
           "keystone": "Hail of Blades",
-          "runes": "Hail of Blades · Taste of Blood · Sixth Sense · Treasure Hunter · Bone Plating · Unflinching",
+          "runes": "Hail of Blades · Cheap Shot · Sixth Sense · Treasure Hunter · Magical Footwear · Jack Of All Trades",
           "core": [
             3877,
             3748,
-            3742,
             3109,
             3190
           ],
+          "boots": 3009,
           "starting": "World Atlas + Health Potion",
           "startingIds": [
             3865,
@@ -8316,13 +8304,13 @@
       ]
     },
     "Smolder": {
-      "summoners": "Flash + Cleanse",
+      "summoners": "Flash + Barrier",
       "keystone": "Deathfire Touch",
       "runes": "Deathfire Touch · Nimbus Cloak · Celerity · Gathering Storm · Magical Footwear · Jack Of All Trades",
       "core": [
         3508,
+        3071,
         3031,
-        3161,
         3036,
         3026
       ],
@@ -8364,7 +8352,7 @@
     "Sona": {
       "summoners": "Flash + Heal",
       "keystone": "Summon Aery",
-      "runes": "Summon Aery · Manaflow Band · Transcendence · Gathering Storm · Magical Footwear · Jack Of All Trades",
+      "runes": "Summon Aery · Manaflow Band · Celerity · Gathering Storm · Magical Footwear · Jack Of All Trades",
       "core": [
         3877,
         6620,
@@ -8377,7 +8365,7 @@
         3865
       ],
       "skill": "Q > W > E",
-      "shards": "Ability Haste · Adaptive · Health Scaling",
+      "shards": "Ability Haste · Move Speed · Health",
       "counters": [
         {
           "c": "Rell",
@@ -8408,7 +8396,7 @@
     "Soraka": {
       "summoners": "Flash + Heal",
       "keystone": "Guardian",
-      "runes": "Guardian · Font of Life · Bone Plating · Revitalize · Magical Footwear · Biscuit Delivery",
+      "runes": "Guardian · Font of Life · Bone Plating · Revitalize · Magical Footwear · Cosmic Insight",
       "core": [
         3870,
         6617,
@@ -8423,7 +8411,7 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Adaptive · Adaptive · Tenacity",
+      "shards": "Adaptive · Move Speed · Tenacity",
       "counters": [
         {
           "c": "Neeko",
@@ -8458,8 +8446,8 @@
       "core": [
         3876,
         3116,
-        3118,
-        2502,
+        3110,
+        6653,
         3065
       ],
       "boots": 3009,
@@ -8468,7 +8456,7 @@
         3865,
         2003
       ],
-      "skill": "Q > E > W",
+      "skill": "Q > W > E",
       "shards": "Ability Haste · Move Speed · Tenacity",
       "lanes": {
         "support": {
@@ -8478,8 +8466,8 @@
           "core": [
             3876,
             3116,
-            3118,
-            2502,
+            3110,
+            6653,
             3065
           ],
           "boots": 3009,
@@ -8488,19 +8476,19 @@
             3865,
             2003
           ],
-          "skill": "Q > E > W",
+          "skill": "Q > W > E",
           "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "top": {
           "summoners": "Flash + Ignite",
           "keystone": "Electrocute",
-          "runes": "Electrocute · Cheap Shot · Grisly Mementos · Ultimate Hunter · Manaflow Band · Scorch",
+          "runes": "Electrocute · Cheap Shot · Grisly Mementos · Ultimate Hunter · Triumph · Cut Down",
           "core": [
             6657,
             3116,
             4633,
             6653,
-            3157
+            3065
           ],
           "boots": 3047,
           "starting": "Doran's Ring + Health Potion",
@@ -8514,7 +8502,7 @@
         "middle": {
           "summoners": "Flash + Ghost",
           "keystone": "Summon Aery",
-          "runes": "Summon Aery · Manaflow Band · Transcendence · Gathering Storm · Second Wind · Unflinching",
+          "runes": "Summon Aery · Axiom Arcanist · Transcendence · Gathering Storm · Second Wind · Unflinching",
           "core": [
             2503,
             3116,
@@ -8534,11 +8522,10 @@
         "bottom": {
           "summoners": "Flash + Barrier",
           "keystone": "Deathfire Touch",
-          "runes": "Deathfire Touch · Axiom Arcanist · Transcendence · Gathering Storm · Conditioning · Overgrowth",
+          "runes": "Deathfire Touch · Axiom Arcanist · Transcendence · Scorch · Conditioning · Overgrowth",
           "core": [
             3118,
             3116,
-            3041,
             4633,
             3157
           ],
@@ -8549,7 +8536,7 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Ability Haste · Health Scaling · Health Scaling"
+          "shards": "Ability Haste · Health Scaling · Health"
         }
       },
       "counters": [
@@ -8584,7 +8571,7 @@
       "keystone": "Electrocute",
       "runes": "Electrocute · Sudden Impact · Grisly Mementos · Treasure Hunter · Transcendence · Scorch",
       "core": [
-        3100,
+        3152,
         4645,
         3041
       ],
@@ -8595,14 +8582,14 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health",
+      "shards": "Adaptive · Adaptive · Health Scaling",
       "lanes": {
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Electrocute",
           "runes": "Electrocute · Sudden Impact · Grisly Mementos · Treasure Hunter · Transcendence · Scorch",
           "core": [
-            3100,
+            3152,
             4645,
             3041
           ],
@@ -8613,7 +8600,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health"
+          "shards": "Adaptive · Adaptive · Health Scaling"
         },
         "jungle": {
           "summoners": "Flash + Smite",
@@ -8666,12 +8653,12 @@
       "keystone": "First Strike",
       "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Legend: Haste · Cut Down",
       "core": [
-        6655,
-        4646,
+        2503,
+        3152,
         4645,
         3041
       ],
-      "boots": 3020,
+      "boots": 3158,
       "starting": "Doran's Ring + Health Potion",
       "startingIds": [
         1056,
@@ -8685,12 +8672,12 @@
           "keystone": "First Strike",
           "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Legend: Haste · Cut Down",
           "core": [
-            6655,
-            4646,
+            2503,
+            3152,
             4645,
             3041
           ],
-          "boots": 3020,
+          "boots": 3158,
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
             1056,
@@ -8701,8 +8688,8 @@
         },
         "bottom": {
           "summoners": "Flash + Ghost",
-          "keystone": "Arcane Comet",
-          "runes": "Arcane Comet · Manaflow Band · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
+          "keystone": "First Strike",
+          "runes": "First Strike · Cash Back · Triple Tonic · Jack Of All Trades · Legend: Haste · Cut Down",
           "core": [
             6655,
             4646,
@@ -8715,7 +8702,7 @@
             1056,
             2003
           ],
-          "skill": "Q > E > W",
+          "skill": "Q > W > E",
           "shards": "Ability Haste · Move Speed · Health"
         }
       },
@@ -8747,14 +8734,14 @@
       ]
     },
     "Tahm Kench": {
-      "summoners": "Flash + Ignite",
+      "summoners": "Flash + Exhaust",
       "keystone": "Grasp of the Undying",
       "runes": "Grasp of the Undying · Shield Bash · Bone Plating · Overgrowth · Triumph · Legend: Alacrity",
       "core": [
-        3877,
+        3869,
         3084,
         2510,
-        2502,
+        3109,
         3143
       ],
       "boots": 3111,
@@ -8767,14 +8754,14 @@
       "shards": "Attack Speed · Health Scaling · Health",
       "lanes": {
         "support": {
-          "summoners": "Flash + Ignite",
+          "summoners": "Flash + Exhaust",
           "keystone": "Grasp of the Undying",
           "runes": "Grasp of the Undying · Shield Bash · Bone Plating · Overgrowth · Triumph · Legend: Alacrity",
           "core": [
-            3877,
+            3869,
             3084,
             2510,
-            2502,
+            3109,
             3143
           ],
           "boots": 3111,
@@ -8794,9 +8781,9 @@
             3084,
             2510,
             4633,
-            3065
+            3143
           ],
-          "boots": 3009,
+          "boots": 3047,
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
             1056,
@@ -8835,8 +8822,8 @@
     },
     "Taliyah": {
       "summoners": "Flash + Smite",
-      "keystone": "First Strike",
-      "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Legend: Haste · Coup de Grace",
+      "keystone": "Dark Harvest",
+      "runes": "Dark Harvest · Cheap Shot · Sixth Sense · Treasure Hunter · Legend: Haste · Coup de Grace",
       "core": [
         2503,
         4645,
@@ -8853,8 +8840,8 @@
       "lanes": {
         "jungle": {
           "summoners": "Flash + Smite",
-          "keystone": "First Strike",
-          "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Legend: Haste · Coup de Grace",
+          "keystone": "Dark Harvest",
+          "runes": "Dark Harvest · Cheap Shot · Sixth Sense · Treasure Hunter · Legend: Haste · Coup de Grace",
           "core": [
             2503,
             4645,
@@ -8877,7 +8864,8 @@
             2503,
             4629,
             3157,
-            3041
+            3041,
+            3137
           ],
           "boots": 3158,
           "starting": "Doran's Ring + Health Potion",
@@ -8886,7 +8874,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Move Speed · Health"
+          "shards": "Ability Haste · Adaptive · Health"
         },
         "bottom": {
           "summoners": "Flash + Cleanse",
@@ -8906,7 +8894,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Move Speed · Health Scaling"
+          "shards": "Attack Speed · Move Speed · Health"
         }
       },
       "counters": [
@@ -8937,15 +8925,15 @@
       ]
     },
     "Talon": {
-      "summoners": "Flash + Smite",
+      "summoners": "Smite + Ignite",
       "keystone": "Fleet Footwork",
       "runes": "Fleet Footwork · Triumph · Legend: Alacrity · Last Stand · Cash Back · Triple Tonic",
       "core": [
+        6697,
         3179,
         6699,
-        3814,
-        3142,
-        6696
+        6696,
+        6333
       ],
       "starting": "Scorchclaw Pup",
       "startingIds": [
@@ -8955,15 +8943,15 @@
       "shards": "Adaptive · Adaptive · Health Scaling",
       "lanes": {
         "jungle": {
-          "summoners": "Flash + Smite",
+          "summoners": "Smite + Ignite",
           "keystone": "Fleet Footwork",
           "runes": "Fleet Footwork · Triumph · Legend: Alacrity · Last Stand · Cash Back · Triple Tonic",
           "core": [
+            6697,
             3179,
             6699,
-            3814,
-            3142,
-            6696
+            6696,
+            6333
           ],
           "starting": "Scorchclaw Pup",
           "startingIds": [
@@ -9020,7 +9008,7 @@
       ]
     },
     "Taric": {
-      "summoners": "Flash + Heal",
+      "summoners": "Flash + Ignite",
       "keystone": "Glacial Augment",
       "runes": "Glacial Augment · Magical Footwear · Biscuit Delivery · Cosmic Insight · Bone Plating · Unflinching",
       "core": [
@@ -9035,8 +9023,8 @@
         3865,
         2003
       ],
-      "skill": "Q > E > W",
-      "shards": "Ability Haste · Move Speed · Tenacity",
+      "skill": "E > Q > W",
+      "shards": "Adaptive · Move Speed · Tenacity",
       "counters": [
         {
           "c": "Lulu",
@@ -9063,14 +9051,14 @@
         3118,
         4645
       ],
-      "boots": 3047,
+      "boots": 3008,
       "starting": "Dark Seal + Refillable Potion",
       "startingIds": [
         1082,
         2031
       ],
       "skill": "E > W > Q",
-      "shards": "Adaptive · Health Scaling · Health Scaling",
+      "shards": "Attack Speed · Health Scaling · Health Scaling",
       "lanes": {
         "top": {
           "summoners": "Flash + Exhaust",
@@ -9083,24 +9071,25 @@
             3118,
             4645
           ],
-          "boots": 3047,
+          "boots": 3008,
           "starting": "Dark Seal + Refillable Potion",
           "startingIds": [
             1082,
             2031
           ],
           "skill": "E > W > Q",
-          "shards": "Adaptive · Health Scaling · Health Scaling"
+          "shards": "Attack Speed · Health Scaling · Health Scaling"
         },
         "jungle": {
           "summoners": "Flash + Smite",
-          "keystone": "Dark Harvest",
-          "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Ultimate Hunter · Celerity · Waterwalking",
+          "keystone": "Press the Attack",
+          "runes": "Press the Attack · Triumph · Legend: Alacrity · Cut Down · Celerity · Waterwalking",
           "core": [
             3087,
             6653,
+            3135,
             3089,
-            4645
+            3041
           ],
           "boots": 3020,
           "starting": "Mosstomper Seedling",
@@ -9174,7 +9163,7 @@
         2003
       ],
       "skill": "E > Q > W",
-      "shards": "Attack Speed · Move Speed · Health",
+      "shards": "Ability Haste · Move Speed · Health",
       "counters": [
         {
           "c": "Neeko",
@@ -9245,15 +9234,15 @@
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Lethal Tempo",
-          "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Sudden Impact · Relentless Hunter",
+          "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Sudden Impact · Treasure Hunter",
           "core": [
-            3032,
+            6676,
             3031,
             2523,
             3033,
-            3026
+            3036
           ],
-          "boots": 3111,
+          "boots": 3006,
           "starting": "Doran's Bow + Health Potion",
           "startingIds": [
             1086,
@@ -9293,7 +9282,7 @@
       "core": [
         3074,
         3078,
-        3181,
+        3065,
         3075,
         6333
       ],
@@ -9313,7 +9302,7 @@
           "core": [
             3074,
             3078,
-            3181,
+            3065,
             3075,
             6333
           ],
@@ -9329,18 +9318,17 @@
         "jungle": {
           "summoners": "Flash + Smite",
           "keystone": "Lethal Tempo",
-          "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Cut Down · Magical Footwear · Cosmic Insight",
+          "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Coup de Grace · Magical Footwear · Cosmic Insight",
           "core": [
             3078,
             3742,
             3153,
-            3065
+            3143
           ],
           "boots": 3047,
-          "starting": "Scorchclaw Pup + Health Potion",
+          "starting": "Mosstomper Seedling",
           "startingIds": [
-            1101,
-            2003
+            1103
           ],
           "skill": "W > Q > E",
           "shards": "Attack Speed · Adaptive · Health"
@@ -9396,12 +9384,12 @@
         "middle": {
           "summoners": "Flash + Exhaust",
           "keystone": "Hail of Blades",
-          "runes": "Hail of Blades · Sudden Impact · Deep Ward · Treasure Hunter · Demolish · Bone Plating",
+          "runes": "Hail of Blades · Sudden Impact · Grisly Mementos · Treasure Hunter · Demolish · Bone Plating",
           "core": [
             3074,
             3046,
             2517,
-            3026
+            3031
           ],
           "boots": 3006,
           "starting": "Doran's Bow + Health Potion",
@@ -9410,7 +9398,7 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Attack Speed · Adaptive · Tenacity"
+          "shards": "Attack Speed · Adaptive · Health"
         }
       },
       "counters": [
@@ -9485,7 +9473,7 @@
       ]
     },
     "Twitch": {
-      "summoners": "Flash + Barrier",
+      "summoners": "Flash + Ghost",
       "keystone": "Press the Attack",
       "runes": "Press the Attack · Triumph · Legend: Alacrity · Coup de Grace · Sudden Impact · Treasure Hunter",
       "core": [
@@ -9532,7 +9520,7 @@
     "Udyr": {
       "summoners": "Flash + Smite",
       "keystone": "Press the Attack",
-      "runes": "Press the Attack · Triumph · Legend: Haste · Coup de Grace · Cash Back · Approach Velocity",
+      "runes": "Press the Attack · Triumph · Legend: Haste · Cut Down · Cash Back · Triple Tonic",
       "core": [
         3161,
         3073,
@@ -9546,12 +9534,12 @@
         1102
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Move Speed · Health",
+      "shards": "Adaptive · Move Speed · Health Scaling",
       "lanes": {
         "jungle": {
           "summoners": "Flash + Smite",
           "keystone": "Press the Attack",
-          "runes": "Press the Attack · Triumph · Legend: Haste · Coup de Grace · Cash Back · Approach Velocity",
+          "runes": "Press the Attack · Triumph · Legend: Haste · Cut Down · Cash Back · Triple Tonic",
           "core": [
             3161,
             3073,
@@ -9565,12 +9553,12 @@
             1102
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Move Speed · Health"
+          "shards": "Adaptive · Move Speed · Health Scaling"
         },
         "top": {
           "summoners": "Ghost + Ignite",
           "keystone": "Conqueror",
-          "runes": "Conqueror · Triumph · Legend: Haste · Last Stand · Triple Tonic · Approach Velocity",
+          "runes": "Conqueror · Triumph · Legend: Haste · Last Stand · Cash Back · Triple Tonic",
           "core": [
             3074,
             3073,
@@ -9596,7 +9584,7 @@
     "Urgot": {
       "summoners": "Flash + Ghost",
       "keystone": "Stormraider's Surge",
-      "runes": "Stormraider's Surge · Manaflow Band · Celerity · Scorch · Magical Footwear · Approach Velocity",
+      "runes": "Stormraider's Surge · Manaflow Band · Celerity · Scorch · Magical Footwear · Cosmic Insight",
       "core": [
         3071,
         3053,
@@ -9611,7 +9599,7 @@
         2003
       ],
       "skill": "W > Q > E",
-      "shards": "Attack Speed · Adaptive · Health",
+      "shards": "Attack Speed · Adaptive · Health Scaling",
       "counters": [
         {
           "c": "Olaf",
@@ -9648,7 +9636,7 @@
         3124,
         3085,
         3053,
-        3026
+        3036
       ],
       "boots": 3008,
       "starting": "Doran's Helm + Health Potion",
@@ -9656,7 +9644,7 @@
         1120,
         2003
       ],
-      "skill": "Q > W > E",
+      "skill": "W > Q > E",
       "shards": "Attack Speed · Adaptive · Health Scaling",
       "lanes": {
         "bottom": {
@@ -9668,7 +9656,7 @@
             3124,
             3085,
             3053,
-            3026
+            3036
           ],
           "boots": 3008,
           "starting": "Doran's Helm + Health Potion",
@@ -9676,11 +9664,11 @@
             1120,
             2003
           ],
-          "skill": "Q > W > E",
+          "skill": "W > Q > E",
           "shards": "Attack Speed · Adaptive · Health Scaling"
         },
         "top": {
-          "summoners": "Flash + Ghost",
+          "summoners": "Flash + Barrier",
           "keystone": "Lethal Tempo",
           "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Coup de Grace · Second Wind · Unflinching",
           "core": [
@@ -9688,7 +9676,7 @@
             2510,
             4645,
             3089,
-            4633
+            6665
           ],
           "boots": 3047,
           "starting": "Doran's Blade + Health Potion",
@@ -9729,14 +9717,14 @@
     },
     "Vayne": {
       "summoners": "Flash + Barrier",
-      "keystone": "Press the Attack",
-      "runes": "Press the Attack · Triumph · Legend: Bloodline · Coup de Grace · Conditioning · Overgrowth",
+      "keystone": "Lethal Tempo",
+      "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Coup de Grace · Conditioning · Overgrowth",
       "core": [
         3153,
         3124,
         3302,
         2512,
-        3091
+        3073
       ],
       "boots": 3006,
       "starting": "Doran's Blade + Health Potion",
@@ -9749,14 +9737,14 @@
       "lanes": {
         "bottom": {
           "summoners": "Flash + Barrier",
-          "keystone": "Press the Attack",
-          "runes": "Press the Attack · Triumph · Legend: Bloodline · Coup de Grace · Conditioning · Overgrowth",
+          "keystone": "Lethal Tempo",
+          "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Coup de Grace · Conditioning · Overgrowth",
           "core": [
             3153,
             3124,
             3302,
             2512,
-            3091
+            3073
           ],
           "boots": 3006,
           "starting": "Doran's Blade + Health Potion",
@@ -9770,7 +9758,7 @@
         "top": {
           "summoners": "Flash + Barrier",
           "keystone": "Lethal Tempo",
-          "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Last Stand · Conditioning · Overgrowth",
+          "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Last Stand · Bone Plating · Overgrowth",
           "core": [
             3078,
             3095,
@@ -9818,7 +9806,7 @@
     "Veigar": {
       "summoners": "Flash + Barrier",
       "keystone": "Stormraider's Surge",
-      "runes": "Stormraider's Surge · Axiom Arcanist · Celerity · Scorch · Bone Plating · Unflinching",
+      "runes": "Stormraider's Surge · Axiom Arcanist · Celerity · Scorch · Presence of Mind · Cut Down",
       "core": [
         6655,
         3089,
@@ -9833,12 +9821,12 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Attack Speed · Adaptive · Health",
+      "shards": "Attack Speed · Health Scaling · Health",
       "lanes": {
         "middle": {
           "summoners": "Flash + Barrier",
           "keystone": "Stormraider's Surge",
-          "runes": "Stormraider's Surge · Axiom Arcanist · Celerity · Scorch · Bone Plating · Unflinching",
+          "runes": "Stormraider's Surge · Axiom Arcanist · Celerity · Scorch · Presence of Mind · Cut Down",
           "core": [
             6655,
             3089,
@@ -9853,12 +9841,12 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Attack Speed · Adaptive · Health"
+          "shards": "Attack Speed · Health Scaling · Health"
         },
         "bottom": {
           "summoners": "Flash + Barrier",
-          "keystone": "Summon Aery",
-          "runes": "Summon Aery · Axiom Arcanist · Transcendence · Gathering Storm · Cash Back · Biscuit Delivery",
+          "keystone": "Electrocute",
+          "runes": "Electrocute · Cheap Shot · Grisly Mementos · Treasure Hunter · Cash Back · Biscuit Delivery",
           "core": [
             6657,
             3089,
@@ -9873,7 +9861,7 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Attack Speed · Move Speed · Tenacity"
+          "shards": "Ability Haste · Move Speed · Tenacity"
         }
       },
       "counters": [
@@ -9904,14 +9892,14 @@
       ]
     },
     "Vel'Koz": {
-      "summoners": "Flash + Exhaust",
+      "summoners": "Flash + Ignite",
       "keystone": "Arcane Comet",
       "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Biscuit Delivery · Cosmic Insight",
       "core": [
         3871,
         2065,
         3102,
-        4645
+        4628
       ],
       "boots": 3009,
       "starting": "World Atlas + Health Potion",
@@ -9923,14 +9911,14 @@
       "shards": "Ability Haste · Move Speed · Tenacity",
       "lanes": {
         "support": {
-          "summoners": "Flash + Exhaust",
+          "summoners": "Flash + Ignite",
           "keystone": "Arcane Comet",
           "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Biscuit Delivery · Cosmic Insight",
           "core": [
             3871,
             2065,
             3102,
-            4645
+            4628
           ],
           "boots": 3009,
           "starting": "World Atlas + Health Potion",
@@ -9946,11 +9934,11 @@
           "keystone": "Arcane Comet",
           "runes": "Arcane Comet · Axiom Arcanist · Transcendence · Gathering Storm · Biscuit Delivery · Cosmic Insight",
           "core": [
-            6655,
-            4645,
+            2503,
+            4628,
             3041
           ],
-          "boots": 3009,
+          "boots": 3158,
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
             1056,
@@ -9966,7 +9954,7 @@
           "core": [
             2503,
             4645,
-            3089,
+            4628,
             3041
           ],
           "boots": 3009,
@@ -10042,7 +10030,8 @@
         3078,
         3071,
         6333,
-        3026
+        3026,
+        3036
       ],
       "starting": "Scorchclaw Pup + Health Potion",
       "startingIds": [
@@ -10083,10 +10072,9 @@
       "keystone": "Hail of Blades",
       "runes": "Hail of Blades · Sudden Impact · Sixth Sense · Treasure Hunter · Triumph · Legend: Alacrity",
       "core": [
-        6672,
         6676,
         6673,
-        3031,
+        3036,
         3026
       ],
       "starting": "Mosstomper Seedling + Health Potion",
@@ -10167,7 +10155,7 @@
             2503,
             3100,
             3089,
-            3135,
+            4645,
             3041
           ],
           "boots": 3009,
@@ -10210,7 +10198,7 @@
     "Vladimir": {
       "summoners": "Flash + Ignite",
       "keystone": "Deathfire Touch",
-      "runes": "Deathfire Touch · Nimbus Cloak · Transcendence · Scorch · Legend: Haste · Last Stand",
+      "runes": "Deathfire Touch · Nimbus Cloak · Transcendence · Scorch · Legend: Haste · Cut Down",
       "core": [
         4646,
         3041,
@@ -10225,12 +10213,12 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health Scaling",
+      "shards": "Ability Haste · Adaptive · Health Scaling",
       "lanes": {
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Deathfire Touch",
-          "runes": "Deathfire Touch · Nimbus Cloak · Transcendence · Scorch · Legend: Haste · Last Stand",
+          "runes": "Deathfire Touch · Nimbus Cloak · Transcendence · Scorch · Legend: Haste · Cut Down",
           "core": [
             4646,
             3041,
@@ -10245,7 +10233,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health Scaling"
+          "shards": "Ability Haste · Adaptive · Health Scaling"
         },
         "top": {
           "summoners": "Flash + Ignite",
@@ -10263,7 +10251,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Move Speed · Health"
+          "shards": "Adaptive · Adaptive · Health"
         },
         "bottom": {
           "summoners": "Flash + Ghost",
@@ -10272,7 +10260,8 @@
           "core": [
             4646,
             3041,
-            3089
+            3089,
+            4645
           ],
           "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
@@ -10281,7 +10270,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Adaptive · Tenacity"
+          "shards": "Ability Haste · Adaptive · Health Scaling"
         }
       },
       "counters": [
@@ -10320,7 +10309,7 @@
         3146,
         6675,
         3089,
-        3143
+        6665
       ],
       "boots": 3047,
       "starting": "Doran's Helm + Health Potion",
@@ -10329,7 +10318,7 @@
         2003
       ],
       "skill": "W > Q > E",
-      "shards": "Ability Haste · Move Speed · Tenacity",
+      "shards": "Ability Haste · Move Speed · Health",
       "lanes": {
         "top": {
           "summoners": "Flash + Exhaust",
@@ -10340,7 +10329,7 @@
             3146,
             6675,
             3089,
-            3143
+            6665
           ],
           "boots": 3047,
           "starting": "Doran's Helm + Health Potion",
@@ -10349,7 +10338,7 @@
             2003
           ],
           "skill": "W > Q > E",
-          "shards": "Ability Haste · Move Speed · Tenacity"
+          "shards": "Ability Haste · Move Speed · Health"
         },
         "jungle": {
           "summoners": "Flash + Smite",
@@ -10400,7 +10389,7 @@
     "Warwick": {
       "summoners": "Flash + Smite",
       "keystone": "Lethal Tempo",
-      "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Coup de Grace · Sudden Impact · Relentless Hunter",
+      "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Coup de Grace · Sudden Impact · Ultimate Hunter",
       "core": [
         6631,
         3153,
@@ -10413,13 +10402,13 @@
         1101,
         2003
       ],
-      "skill": "Q > W > E",
+      "skill": "W > Q > E",
       "shards": "Adaptive · Move Speed · Health",
       "lanes": {
         "jungle": {
           "summoners": "Flash + Smite",
           "keystone": "Lethal Tempo",
-          "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Coup de Grace · Sudden Impact · Relentless Hunter",
+          "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Coup de Grace · Sudden Impact · Ultimate Hunter",
           "core": [
             6631,
             3153,
@@ -10432,7 +10421,7 @@
             1101,
             2003
           ],
-          "skill": "Q > W > E",
+          "skill": "W > Q > E",
           "shards": "Adaptive · Move Speed · Health"
         },
         "top": {
@@ -10492,14 +10481,14 @@
         3071,
         6333,
         3026,
-        6695
+        3053
       ],
       "starting": "Mosstomper Seedling",
       "startingIds": [
         1103
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health Scaling",
+      "shards": "Attack Speed · Adaptive · Health",
       "lanes": {
         "jungle": {
           "summoners": "Flash + Smite",
@@ -10510,14 +10499,14 @@
             3071,
             6333,
             3026,
-            6695
+            3053
           ],
           "starting": "Mosstomper Seedling",
           "startingIds": [
             1103
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health Scaling"
+          "shards": "Attack Speed · Adaptive · Health"
         },
         "top": {
           "summoners": "Flash + Exhaust",
@@ -10528,7 +10517,7 @@
             3071,
             3036,
             3026,
-            3814
+            3053
           ],
           "boots": 3047,
           "starting": "Doran's Helm + Health Potion",
@@ -10537,7 +10526,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Tenacity"
+          "shards": "Adaptive · Adaptive · Health"
         }
       },
       "counters": [
@@ -10570,7 +10559,7 @@
     "Xayah": {
       "summoners": "Flash + Cleanse",
       "keystone": "Conqueror",
-      "runes": "Conqueror · Triumph · Legend: Alacrity · Cut Down · Cash Back · Triple Tonic",
+      "runes": "Conqueror · Triumph · Legend: Alacrity · Cut Down · Triple Tonic · Cosmic Insight",
       "core": [
         3032,
         6675,
@@ -10616,7 +10605,7 @@
     "Xerath": {
       "summoners": "Flash + Exhaust",
       "keystone": "Dark Harvest",
-      "runes": "Dark Harvest · Taste of Blood · Grisly Mementos · Ultimate Hunter · Presence of Mind · Coup de Grace",
+      "runes": "Dark Harvest · Taste of Blood · Sixth Sense · Ultimate Hunter · Presence of Mind · Coup de Grace",
       "core": [
         6655,
         3041,
@@ -10636,7 +10625,7 @@
         "middle": {
           "summoners": "Flash + Exhaust",
           "keystone": "Dark Harvest",
-          "runes": "Dark Harvest · Taste of Blood · Grisly Mementos · Ultimate Hunter · Presence of Mind · Coup de Grace",
+          "runes": "Dark Harvest · Taste of Blood · Sixth Sense · Ultimate Hunter · Presence of Mind · Coup de Grace",
           "core": [
             6655,
             3041,
@@ -10658,9 +10647,10 @@
           "keystone": "First Strike",
           "runes": "First Strike · Magical Footwear · Biscuit Delivery · Cosmic Insight · Manaflow Band · Scorch",
           "core": [
-            2503,
-            4645,
-            3041
+            6655,
+            4628,
+            3041,
+            4645
           ],
           "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
@@ -10669,7 +10659,7 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Ability Haste · Adaptive · Health Scaling"
+          "shards": "Attack Speed · Adaptive · Health"
         },
         "support": {
           "summoners": "Flash + Heal",
@@ -10679,7 +10669,8 @@
             3871,
             2503,
             3041,
-            4645
+            4645,
+            4646
           ],
           "boots": 3020,
           "starting": "World Atlas + Health Potion",
@@ -10766,11 +10757,11 @@
       "keystone": "Fleet Footwork",
       "runes": "Fleet Footwork · Triumph · Legend: Bloodline · Cut Down · Shield Bash · Unflinching",
       "core": [
-        3095,
+        6673,
         3031,
         6333,
         3026,
-        3036
+        3072
       ],
       "boots": 3006,
       "starting": "Doran's Blade + Health Potion",
@@ -10779,18 +10770,18 @@
         2003
       ],
       "skill": "E > Q > W",
-      "shards": "Attack Speed · Health Scaling · Health Scaling",
+      "shards": "Attack Speed · Health Scaling · Tenacity",
       "lanes": {
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Fleet Footwork",
           "runes": "Fleet Footwork · Triumph · Legend: Bloodline · Cut Down · Shield Bash · Unflinching",
           "core": [
-            3095,
+            6673,
             3031,
             6333,
             3026,
-            3036
+            3072
           ],
           "boots": 3006,
           "starting": "Doran's Blade + Health Potion",
@@ -10799,7 +10790,7 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Attack Speed · Health Scaling · Health Scaling"
+          "shards": "Attack Speed · Health Scaling · Tenacity"
         },
         "top": {
           "summoners": "Flash + Exhaust",
@@ -10809,15 +10800,16 @@
             3095,
             6673,
             3036,
-            3026
+            3026,
+            3139
           ],
           "boots": 3006,
-          "starting": "Doran's Bow + Health Potion",
+          "starting": "Doran's Shield + Health Potion",
           "startingIds": [
-            1086,
+            1054,
             2003
           ],
-          "skill": "Q > E > W",
+          "skill": "E > Q > W",
           "shards": "Attack Speed · Health Scaling · Tenacity"
         },
         "bottom": {
@@ -10914,7 +10906,8 @@
             6673,
             3031,
             3072,
-            3026
+            3026,
+            6333
           ],
           "boots": 3006,
           "starting": "Doran's Bow + Health Potion",
@@ -10963,7 +10956,7 @@
         3065,
         3053
       ],
-      "boots": 3111,
+      "boots": 3047,
       "starting": "Doran's Helm + Health Potion",
       "startingIds": [
         1120,
@@ -10999,13 +10992,13 @@
       ]
     },
     "Yunara": {
-      "summoners": "Flash + Exhaust",
+      "summoners": "Flash + Ghost",
       "keystone": "Lethal Tempo",
       "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Cash Back · Triple Tonic",
       "core": [
         6672,
         3085,
-        3031,
+        6673,
         2523,
         3139
       ],
@@ -11045,7 +11038,7 @@
       ]
     },
     "Yuumi": {
-      "summoners": "Exhaust + Heal",
+      "summoners": "Heal + Ignite",
       "keystone": "Summon Aery",
       "runes": "Summon Aery · Axiom Arcanist · Transcendence · Gathering Storm · Font of Life · Revitalize",
       "core": [
@@ -11053,7 +11046,7 @@
         3504,
         3109,
         6620,
-        3222
+        6621
       ],
       "starting": "World Atlas",
       "startingIds": [
@@ -11096,7 +11089,8 @@
         3078,
         6631,
         2517,
-        6333
+        6333,
+        3053
       ],
       "boots": 3111,
       "starting": "Doran's Blade + Health Potion",
@@ -11105,7 +11099,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health Scaling",
+      "shards": "Adaptive · Adaptive · Tenacity",
       "lanes": {
         "top": {
           "summoners": "Flash + Ignite",
@@ -11115,7 +11109,8 @@
             3078,
             6631,
             2517,
-            6333
+            6333,
+            3053
           ],
           "boots": 3111,
           "starting": "Doran's Blade + Health Potion",
@@ -11124,12 +11119,12 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health Scaling"
+          "shards": "Adaptive · Adaptive · Tenacity"
         },
         "jungle": {
           "summoners": "Flash + Smite",
           "keystone": "Conqueror",
-          "runes": "Conqueror · Triumph · Legend: Haste · Last Stand · Magical Footwear · Cosmic Insight",
+          "runes": "Conqueror · Triumph · Legend: Alacrity · Last Stand · Cash Back · Triple Tonic",
           "core": [
             3078,
             6631,
@@ -11178,17 +11173,17 @@
       "keystone": "Aftershock",
       "runes": "Aftershock · Font of Life · Conditioning · Revitalize · Triumph · Legend: Haste",
       "core": [
-        3152,
         3068,
+        3075,
         3041,
         2502
       ],
-      "boots": 3158,
+      "boots": 3047,
       "starting": "Scorchclaw Pup",
       "startingIds": [
         1101
       ],
-      "skill": "E > W > Q",
+      "skill": "E > Q > W",
       "shards": "Ability Haste · Adaptive · Tenacity",
       "lanes": {
         "jungle": {
@@ -11196,17 +11191,17 @@
           "keystone": "Aftershock",
           "runes": "Aftershock · Font of Life · Conditioning · Revitalize · Triumph · Legend: Haste",
           "core": [
-            3152,
             3068,
+            3075,
             3041,
             2502
           ],
-          "boots": 3158,
+          "boots": 3047,
           "starting": "Scorchclaw Pup",
           "startingIds": [
             1101
           ],
-          "skill": "E > W > Q",
+          "skill": "E > Q > W",
           "shards": "Ability Haste · Adaptive · Tenacity"
         },
         "top": {
@@ -11214,12 +11209,12 @@
           "keystone": "Conqueror",
           "runes": "Conqueror · Triumph · Legend: Haste · Last Stand · Second Wind · Revitalize",
           "core": [
-            3068,
+            6664,
             3065,
             4633,
             2502
           ],
-          "boots": 3158,
+          "boots": 3111,
           "starting": "Doran's Helm + Health Potion",
           "startingIds": [
             1120,
@@ -11230,22 +11225,22 @@
         },
         "support": {
           "summoners": "Flash + Heal",
-          "keystone": "Electrocute",
-          "runes": "Electrocute · Sudden Impact · Sixth Sense · Ultimate Hunter · Magical Footwear · Cosmic Insight",
+          "keystone": "Aftershock",
+          "runes": "Aftershock · Font of Life · Bone Plating · Revitalize · Magical Footwear · Cosmic Insight",
           "core": [
             3869,
-            3050,
+            3152,
             3109,
             2525
           ],
-          "boots": 3047,
+          "boots": 3111,
           "starting": "World Atlas + Health Potion",
           "startingIds": [
             3865,
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Attack Speed · Move Speed · Health"
+          "shards": "Adaptive · Move Speed · Health"
         }
       },
       "counters": [
@@ -11283,8 +11278,7 @@
         6699,
         2520,
         6696,
-        2517,
-        3026
+        2517
       ],
       "boots": 3158,
       "starting": "Doran's Helm + Health Potion",
@@ -11303,8 +11297,7 @@
             6699,
             2520,
             6696,
-            2517,
-            3026
+            2517
           ],
           "boots": 3158,
           "starting": "Doran's Helm + Health Potion",
@@ -11322,7 +11315,7 @@
           "core": [
             6699,
             2520,
-            3814,
+            6696,
             2517,
             6695
           ],
@@ -11333,19 +11326,19 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health"
+          "shards": "Ability Haste · Adaptive · Tenacity"
         },
         "jungle": {
           "summoners": "Flash + Smite",
           "keystone": "First Strike",
           "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Presence of Mind · Cut Down",
           "core": [
-            6697,
             6699,
             2520,
+            3036,
+            6696,
             2517
           ],
-          "boots": 3158,
           "starting": "Scorchclaw Pup",
           "startingIds": [
             1101
@@ -11435,7 +11428,7 @@
         6655,
         4628,
         3003,
-        3157,
+        4645,
         3102
       ],
       "boots": 3020,
@@ -11445,7 +11438,7 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Attack Speed · Adaptive · Health",
+      "shards": "Attack Speed · Adaptive · Health Scaling",
       "lanes": {
         "bottom": {
           "summoners": "Flash + Teleport",
@@ -11455,7 +11448,7 @@
             6655,
             4628,
             3003,
-            3157,
+            4645,
             3102
           ],
           "boots": 3020,
@@ -11465,17 +11458,18 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Attack Speed · Adaptive · Health"
+          "shards": "Attack Speed · Adaptive · Health Scaling"
         },
         "middle": {
-          "summoners": "Flash + Barrier",
+          "summoners": "Flash + Ignite",
           "keystone": "Arcane Comet",
-          "runes": "Arcane Comet · Manaflow Band · Transcendence · Gathering Storm · Cash Back · Triple Tonic",
+          "runes": "Arcane Comet · Manaflow Band · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
           "core": [
             6655,
             4628,
-            3089,
-            3041
+            3135,
+            4645,
+            3102
           ],
           "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
@@ -11515,7 +11509,7 @@
       ]
     },
     "Zilean": {
-      "summoners": "Flash + Heal",
+      "summoners": "Flash + Exhaust",
       "keystone": "Guardian",
       "runes": "Guardian · Font of Life · Bone Plating · Overgrowth · Manaflow Band · Celerity",
       "core": [
@@ -11598,22 +11592,22 @@
         },
         "support": {
           "summoners": "Flash + Exhaust",
-          "keystone": "Summon Aery",
-          "runes": "Summon Aery · Nimbus Cloak · Transcendence · Scorch · Presence of Mind · Legend: Haste",
+          "keystone": "Dark Harvest",
+          "runes": "Dark Harvest · Cheap Shot · Sixth Sense · Relentless Hunter · Nimbus Cloak · Celerity",
           "core": [
             3871,
-            4005,
+            6655,
             2065,
             4628,
             3041
           ],
-          "boots": 3158,
+          "boots": 3020,
           "starting": "World Atlas + Health Potion",
           "startingIds": [
             3865,
             2003
           ],
-          "skill": "E > W > Q",
+          "skill": "E > Q > W",
           "shards": "Attack Speed · Move Speed · Health"
         }
       },
@@ -11688,7 +11682,7 @@
             3871,
             6653,
             3157,
-            8010,
+            3116,
             3102
           ],
           "boots": 3158,
@@ -11698,7 +11692,7 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Attack Speed · Adaptive · Health"
+          "shards": "Adaptive · Adaptive · Health"
         }
       },
       "counters": [
