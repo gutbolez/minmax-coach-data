@@ -64,27 +64,27 @@
       "counters": [
         {
           "c": "Kennen",
-          "wr": 55.4
-        },
-        {
-          "c": "Aurora",
-          "wr": 54.6
+          "wr": 55.5
         },
         {
           "c": "Fiora",
           "wr": 54.6
         },
         {
-          "c": "Urgot",
+          "c": "Aurora",
           "wr": 54.5
+        },
+        {
+          "c": "Urgot",
+          "wr": 54.2
         },
         {
           "c": "Irelia",
           "wr": 53.9
         },
         {
-          "c": "Kled",
-          "wr": 53.8
+          "c": "Singed",
+          "wr": 53.7
         }
       ]
     },
@@ -107,28 +107,28 @@
       "shards": "Adaptive · Move Speed · Health",
       "counters": [
         {
-          "c": "Swain",
-          "wr": 52.5
-        },
-        {
           "c": "Twisted Fate",
-          "wr": 51.7
+          "wr": 51.8
         },
         {
-          "c": "Kog'Maw",
+          "c": "Swain",
+          "wr": 51.5
+        },
+        {
+          "c": "Mel",
           "wr": 51.5
         },
         {
           "c": "Katarina",
-          "wr": 51.3
-        },
-        {
-          "c": "Mel",
-          "wr": 51.3
+          "wr": 51.4
         },
         {
           "c": "Zoe",
-          "wr": 51.1
+          "wr": 51.2
+        },
+        {
+          "c": "Fizz",
+          "wr": 51.2
         }
       ]
     },
@@ -184,40 +184,40 @@
             2031
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Move Speed · Health"
+          "shards": "Adaptive · Adaptive · Health"
         }
       },
       "counters": [
         {
           "c": "Galio",
-          "wr": 56
+          "wr": 56.1
         },
         {
           "c": "Vex",
-          "wr": 55.6
-        },
-        {
-          "c": "Gragas",
-          "wr": 55.5
+          "wr": 55.9
         },
         {
           "c": "Aurelion Sol",
-          "wr": 55.3
+          "wr": 55.4
+        },
+        {
+          "c": "Gragas",
+          "wr": 54.9
         },
         {
           "c": "Twisted Fate",
-          "wr": 54.7
+          "wr": 54.6
         },
         {
           "c": "Swain",
-          "wr": 54.5
+          "wr": 54.6
         }
       ]
     },
     "Akshan": {
       "summoners": "Flash + Ignite",
       "keystone": "Press the Attack",
-      "runes": "Press the Attack · Presence of Mind · Legend: Alacrity · Cut Down · Bone Plating · Overgrowth",
+      "runes": "Press the Attack · Presence of Mind · Legend: Alacrity · Coup de Grace · Shield Bash · Overgrowth",
       "core": [
         6676,
         3031,
@@ -237,7 +237,7 @@
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Press the Attack",
-          "runes": "Press the Attack · Presence of Mind · Legend: Alacrity · Cut Down · Bone Plating · Overgrowth",
+          "runes": "Press the Attack · Presence of Mind · Legend: Alacrity · Coup de Grace · Shield Bash · Overgrowth",
           "core": [
             6676,
             3031,
@@ -278,27 +278,27 @@
       "counters": [
         {
           "c": "Yasuo",
-          "wr": 59.7
+          "wr": 59.3
         },
         {
           "c": "Anivia",
-          "wr": 55.4
-        },
-        {
-          "c": "Pantheon",
-          "wr": 54.6
-        },
-        {
-          "c": "Veigar",
-          "wr": 54.2
+          "wr": 55
         },
         {
           "c": "Gragas",
-          "wr": 53.3
+          "wr": 54.2
         },
         {
-          "c": "Vel'Koz",
-          "wr": 53.2
+          "c": "Veigar",
+          "wr": 53.9
+        },
+        {
+          "c": "Pantheon",
+          "wr": 53.9
+        },
+        {
+          "c": "Vex",
+          "wr": 53.3
         }
       ]
     },
@@ -324,15 +324,15 @@
       "counters": [
         {
           "c": "Janna",
-          "wr": 52.3
-        },
-        {
-          "c": "Galio",
-          "wr": 52.1
+          "wr": 52.2
         },
         {
           "c": "Senna",
-          "wr": 52
+          "wr": 52.1
+        },
+        {
+          "c": "Galio",
+          "wr": 51.9
         },
         {
           "c": "Morgana",
@@ -340,11 +340,11 @@
         },
         {
           "c": "Sona",
-          "wr": 51.1
+          "wr": 51
         },
         {
-          "c": "Soraka",
-          "wr": 50.9
+          "c": "Poppy",
+          "wr": 50.8
         }
       ]
     },
@@ -356,7 +356,7 @@
         6692,
         6699,
         2517,
-        6333
+        6695
       ],
       "boots": 3047,
       "starting": "Doran's Blade + Health Potion",
@@ -375,7 +375,7 @@
             6692,
             6699,
             2517,
-            6333
+            6695
           ],
           "boots": 3047,
           "starting": "Doran's Blade + Health Potion",
@@ -388,47 +388,47 @@
         },
         "jungle": {
           "summoners": "Flash + Smite",
-          "keystone": "Conqueror",
-          "runes": "Conqueror · Triumph · Legend: Haste · Coup de Grace · Sudden Impact · Treasure Hunter",
+          "keystone": "First Strike",
+          "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Sudden Impact · Treasure Hunter",
           "core": [
             6697,
-            6333,
-            2517,
             6699,
-            3026
+            6333,
+            6696,
+            2517
           ],
           "starting": "Mosstomper Seedling",
           "startingIds": [
             1103
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health Scaling"
+          "shards": "Ability Haste · Adaptive · Health Scaling"
         }
       },
       "counters": [
         {
           "c": "Irelia",
-          "wr": 57.4
+          "wr": 57.7
         },
         {
           "c": "Tryndamere",
           "wr": 57.1
         },
         {
-          "c": "Poppy",
-          "wr": 57
-        },
-        {
-          "c": "Lissandra",
-          "wr": 56.5
-        },
-        {
           "c": "Warwick",
+          "wr": 56.9
+        },
+        {
+          "c": "Poppy",
+          "wr": 56.7
+        },
+        {
+          "c": "Teemo",
           "wr": 56.5
         },
         {
           "c": "Swain",
-          "wr": 56.4
+          "wr": 56.3
         }
       ]
     },
@@ -491,7 +491,7 @@
       "counters": [
         {
           "c": "Naafiri",
-          "wr": 58.1
+          "wr": 58
         },
         {
           "c": "Nunu & Willump",
@@ -499,19 +499,19 @@
         },
         {
           "c": "Zyra",
-          "wr": 56.3
+          "wr": 56.4
         },
         {
           "c": "Warwick",
-          "wr": 56.1
-        },
-        {
-          "c": "Taliyah",
-          "wr": 55.9
+          "wr": 56.4
         },
         {
           "c": "Lillia",
-          "wr": 55.8
+          "wr": 56.2
+        },
+        {
+          "c": "Taliyah",
+          "wr": 56.1
         }
       ]
     },
@@ -570,7 +570,7 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Adaptive · Move Speed · Health Scaling"
+          "shards": "Ability Haste · Move Speed · Health Scaling"
         },
         "support": {
           "summoners": "Flash + Heal",
@@ -596,27 +596,27 @@
       "counters": [
         {
           "c": "Gwen",
-          "wr": 56.5
+          "wr": 56.2
         },
         {
           "c": "Talon",
           "wr": 54.3
         },
         {
-          "c": "Jayce",
+          "c": "Aurora",
           "wr": 53.8
         },
         {
-          "c": "Aurora",
+          "c": "Jayce",
           "wr": 53.3
         },
         {
-          "c": "Qiyana",
-          "wr": 52.7
+          "c": "Riven",
+          "wr": 53.3
         },
         {
-          "c": "Vel'Koz",
-          "wr": 52.4
+          "c": "Aurelion Sol",
+          "wr": 52.9
         }
       ]
     },
@@ -659,7 +659,7 @@
         "support": {
           "summoners": "Flash + Exhaust",
           "keystone": "Glacial Augment",
-          "runes": "Glacial Augment · Magical Footwear · Biscuit Delivery · Cosmic Insight · Celerity · Scorch",
+          "runes": "Glacial Augment · Magical Footwear · Biscuit Delivery · Cosmic Insight · Nimbus Cloak · Celerity",
           "core": [
             3871,
             3118,
@@ -674,33 +674,33 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Ability Haste · Move Speed · Health Scaling"
+          "shards": "Ability Haste · Move Speed · Health"
         }
       },
       "counters": [
         {
           "c": "Aurora",
-          "wr": 53.1
+          "wr": 53.2
         },
         {
           "c": "Aurelion Sol",
-          "wr": 52.1
+          "wr": 51.4
         },
         {
           "c": "Vladimir",
-          "wr": 50.9
+          "wr": 51.3
         },
         {
-          "c": "Gwen",
+          "c": "Viktor",
           "wr": 50.7
         },
         {
           "c": "Xerath",
-          "wr": 50.6
+          "wr": 50.7
         },
         {
-          "c": "Viktor",
-          "wr": 50.5
+          "c": "Gwen",
+          "wr": 50.3
         }
       ]
     },
@@ -721,19 +721,19 @@
         2003
       ],
       "skill": "W > Q > E",
-      "shards": "Adaptive · Adaptive · Health",
+      "shards": "Adaptive · Move Speed · Health",
       "counters": [
         {
           "c": "Veigar",
-          "wr": 60.9
+          "wr": 61.1
         },
         {
           "c": "Vel'Koz",
-          "wr": 60.3
+          "wr": 59.9
         },
         {
-          "c": "Nilah",
-          "wr": 55.6
+          "c": "Hwei",
+          "wr": 55.7
         },
         {
           "c": "Yasuo",
@@ -741,18 +741,18 @@
         },
         {
           "c": "Swain",
-          "wr": 55.4
+          "wr": 55.3
         },
         {
-          "c": "Hwei",
-          "wr": 55.2
+          "c": "Nilah",
+          "wr": 54.9
         }
       ]
     },
     "Ashe": {
       "summoners": "Flash + Barrier",
       "keystone": "Lethal Tempo",
-      "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Magical Footwear · Approach Velocity",
+      "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Coup de Grace · Magical Footwear · Approach Velocity",
       "core": [
         3032,
         3046,
@@ -767,12 +767,12 @@
         2003
       ],
       "skill": "W > Q > E",
-      "shards": "Attack Speed · Adaptive · Health",
+      "shards": "Attack Speed · Adaptive · Health Scaling",
       "lanes": {
         "bottom": {
           "summoners": "Flash + Barrier",
           "keystone": "Lethal Tempo",
-          "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Magical Footwear · Approach Velocity",
+          "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Coup de Grace · Magical Footwear · Approach Velocity",
           "core": [
             3032,
             3046,
@@ -787,7 +787,7 @@
             2003
           ],
           "skill": "W > Q > E",
-          "shards": "Attack Speed · Adaptive · Health"
+          "shards": "Attack Speed · Adaptive · Health Scaling"
         },
         "support": {
           "summoners": "Flash + Ignite",
@@ -795,7 +795,7 @@
           "runes": "Hail of Blades · Cheap Shot · Deep Ward · Ultimate Hunter · Magical Footwear · Approach Velocity",
           "core": [
             3871,
-            4005,
+            6696,
             6695,
             2503,
             4628
@@ -811,20 +811,20 @@
       },
       "counters": [
         {
-          "c": "Katarina",
-          "wr": 61.6
+          "c": "Karthus",
+          "wr": 61.5
         },
         {
-          "c": "Karthus",
-          "wr": 61
+          "c": "Katarina",
+          "wr": 60.9
         },
         {
           "c": "Yasuo",
-          "wr": 57.6
+          "wr": 58.1
         },
         {
           "c": "Vel'Koz",
-          "wr": 55.4
+          "wr": 55.3
         },
         {
           "c": "Kog'Maw",
@@ -832,18 +832,18 @@
         },
         {
           "c": "Xerath",
-          "wr": 55.1
+          "wr": 54.9
         }
       ]
     },
     "Aurelion Sol": {
       "summoners": "Flash + Barrier",
       "keystone": "Arcane Comet",
-      "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Gathering Storm · Bone Plating · Overgrowth",
+      "runes": "Arcane Comet · Manaflow Band · Transcendence · Gathering Storm · Bone Plating · Overgrowth",
       "core": [
         3116,
         2503,
-        3089,
+        4645,
         3102
       ],
       "boots": 3020,
@@ -853,16 +853,16 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Adaptive · Health Scaling · Health Scaling",
+      "shards": "Ability Haste · Health Scaling · Health Scaling",
       "lanes": {
         "middle": {
           "summoners": "Flash + Barrier",
           "keystone": "Arcane Comet",
-          "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Gathering Storm · Bone Plating · Overgrowth",
+          "runes": "Arcane Comet · Manaflow Band · Transcendence · Gathering Storm · Bone Plating · Overgrowth",
           "core": [
             3116,
             2503,
-            3089,
+            4645,
             3102
           ],
           "boots": 3020,
@@ -872,17 +872,17 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Adaptive · Health Scaling · Health Scaling"
+          "shards": "Ability Haste · Health Scaling · Health Scaling"
         },
         "bottom": {
-          "summoners": "Flash + Teleport",
+          "summoners": "Flash + Exhaust",
           "keystone": "Arcane Comet",
           "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Scorch · Bone Plating · Overgrowth",
           "core": [
-            2503,
             3116,
             6653,
-            4645,
+            8010,
+            3041,
             3102
           ],
           "starting": "Doran's Ring + Health Potion",
@@ -897,19 +897,19 @@
       "counters": [
         {
           "c": "Yone",
-          "wr": 57.5
+          "wr": 57.7
+        },
+        {
+          "c": "Vel'Koz",
+          "wr": 55.4
+        },
+        {
+          "c": "Akshan",
+          "wr": 54.8
         },
         {
           "c": "Katarina",
           "wr": 54.7
-        },
-        {
-          "c": "Akshan",
-          "wr": 54.6
-        },
-        {
-          "c": "Vel'Koz",
-          "wr": 54.3
         },
         {
           "c": "Qiyana",
@@ -917,7 +917,7 @@
         },
         {
           "c": "LeBlanc",
-          "wr": 53.7
+          "wr": 53.4
         }
       ]
     },
@@ -960,7 +960,7 @@
         "top": {
           "summoners": "Flash + Exhaust",
           "keystone": "Electrocute",
-          "runes": "Electrocute · Sudden Impact · Sixth Sense · Ultimate Hunter · Manaflow Band · Scorch",
+          "runes": "Electrocute · Sudden Impact · Sixth Sense · Ultimate Hunter · Axiom Arcanist · Gathering Storm",
           "core": [
             6655,
             4646,
@@ -978,28 +978,28 @@
       },
       "counters": [
         {
-          "c": "Swain",
-          "wr": 53.4
+          "c": "Gragas",
+          "wr": 52.9
         },
         {
           "c": "Talon",
-          "wr": 53
+          "wr": 52.8
         },
         {
-          "c": "Gragas",
-          "wr": 52.6
+          "c": "Swain",
+          "wr": 52.7
         },
         {
-          "c": "Naafiri",
-          "wr": 52.5
-        },
-        {
-          "c": "Katarina",
-          "wr": 52.4
+          "c": "Lissandra",
+          "wr": 52.1
         },
         {
           "c": "Diana",
-          "wr": 52.3
+          "wr": 52
+        },
+        {
+          "c": "Katarina",
+          "wr": 52
         }
       ]
     },
@@ -1044,7 +1044,7 @@
         "top": {
           "summoners": "Teleport + Ignite",
           "keystone": "Hail of Blades",
-          "runes": "Hail of Blades · Cheap Shot · Grisly Mementos · Treasure Hunter · Absolute Focus · Scorch",
+          "runes": "Hail of Blades · Taste of Blood · Grisly Mementos · Treasure Hunter · Absolute Focus · Scorch",
           "core": [
             3115,
             6653,
@@ -1059,33 +1059,33 @@
             2003
           ],
           "skill": "W > Q > E",
-          "shards": "Attack Speed · Move Speed · Health"
+          "shards": "Attack Speed · Move Speed · Health Scaling"
         }
       },
       "counters": [
         {
-          "c": "Zoe",
+          "c": "Taliyah",
           "wr": 57.7
         },
         {
-          "c": "Taliyah",
-          "wr": 57.3
+          "c": "Zoe",
+          "wr": 57.4
         },
         {
           "c": "Vel'Koz",
-          "wr": 56.5
-        },
-        {
-          "c": "Galio",
-          "wr": 56.2
+          "wr": 56.4
         },
         {
           "c": "Annie",
-          "wr": 56
+          "wr": 56.4
         },
         {
-          "c": "Anivia",
+          "c": "Galio",
           "wr": 55.9
+        },
+        {
+          "c": "Aurelion Sol",
+          "wr": 55.6
         }
       ]
     },
@@ -1097,6 +1097,7 @@
         3876,
         3742,
         3109,
+        2524,
         3222
       ],
       "boots": 3009,
@@ -1106,11 +1107,15 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Ability Haste · Move Speed · Tenacity",
+      "shards": "Attack Speed · Move Speed · Tenacity",
       "counters": [
         {
           "c": "Poppy",
-          "wr": 57
+          "wr": 57.2
+        },
+        {
+          "c": "Alistar",
+          "wr": 53.4
         },
         {
           "c": "Taric",
@@ -1118,15 +1123,11 @@
         },
         {
           "c": "Elise",
-          "wr": 53.2
-        },
-        {
-          "c": "Alistar",
-          "wr": 53.2
-        },
-        {
-          "c": "Zoe",
           "wr": 53
+        },
+        {
+          "c": "Amumu",
+          "wr": 52.5
         },
         {
           "c": "Senna",
@@ -1154,27 +1155,27 @@
       "counters": [
         {
           "c": "Zaahen",
-          "wr": 55.4
+          "wr": 56
         },
         {
           "c": "Rek'Sai",
-          "wr": 54.7
+          "wr": 55.2
         },
         {
           "c": "Sejuani",
-          "wr": 54.5
+          "wr": 54.8
         },
         {
           "c": "Kindred",
-          "wr": 52.7
+          "wr": 52.9
         },
         {
           "c": "Ivern",
-          "wr": 51.4
+          "wr": 51.9
         },
         {
           "c": "Nunu & Willump",
-          "wr": 51.4
+          "wr": 51.5
         }
       ]
     },
@@ -1187,7 +1188,7 @@
         3190,
         2065,
         3109,
-        2524
+        3110
       ],
       "boots": 3009,
       "starting": "World Atlas + Health Potion",
@@ -1200,15 +1201,15 @@
       "counters": [
         {
           "c": "Taric",
-          "wr": 55.7
+          "wr": 55.4
         },
         {
           "c": "Braum",
-          "wr": 53
+          "wr": 52.8
         },
         {
           "c": "Leona",
-          "wr": 52.7
+          "wr": 52.5
         },
         {
           "c": "Rell",
@@ -1220,14 +1221,14 @@
         },
         {
           "c": "Maokai",
-          "wr": 51.7
+          "wr": 51.8
         }
       ]
     },
     "Brand": {
       "summoners": "Flash + Exhaust",
-      "keystone": "Dark Harvest",
-      "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Treasure Hunter · Manaflow Band · Scorch",
+      "keystone": "Deathfire Touch",
+      "runes": "Deathfire Touch · Manaflow Band · Transcendence · Scorch · Presence of Mind · Cut Down",
       "core": [
         3871,
         3116,
@@ -1245,8 +1246,8 @@
       "lanes": {
         "support": {
           "summoners": "Flash + Exhaust",
-          "keystone": "Dark Harvest",
-          "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Treasure Hunter · Manaflow Band · Scorch",
+          "keystone": "Deathfire Touch",
+          "runes": "Deathfire Touch · Manaflow Band · Transcendence · Scorch · Presence of Mind · Cut Down",
           "core": [
             3871,
             3116,
@@ -1263,13 +1264,13 @@
           "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "middle": {
-          "summoners": "Flash + Ghost",
+          "summoners": "Flash + Barrier",
           "keystone": "Deathfire Touch",
           "runes": "Deathfire Touch · Manaflow Band · Celerity · Scorch · Bone Plating · Unflinching",
           "core": [
             3116,
             2503,
-            6653,
+            4645,
             8010,
             3135
           ],
@@ -1279,7 +1280,7 @@
             1056,
             2003
           ],
-          "skill": "W > E > Q",
+          "skill": "E > W > Q",
           "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "bottom": {
@@ -1288,8 +1289,8 @@
           "runes": "Deathfire Touch · Manaflow Band · Transcendence · Scorch · Presence of Mind · Cut Down",
           "core": [
             3116,
-            2503,
             6653,
+            4645,
             3157,
             8010
           ],
@@ -1300,33 +1301,33 @@
             2003
           ],
           "skill": "W > Q > E",
-          "shards": "Adaptive · Adaptive · Health Scaling"
+          "shards": "Attack Speed · Adaptive · Tenacity"
         }
       },
       "counters": [
         {
           "c": "Zilean",
-          "wr": 57
+          "wr": 57.1
         },
         {
           "c": "Leona",
-          "wr": 54.3
+          "wr": 54.4
         },
         {
           "c": "Sona",
-          "wr": 53.9
-        },
-        {
-          "c": "Lux",
-          "wr": 53.8
+          "wr": 54.4
         },
         {
           "c": "Janna",
-          "wr": 53.4
+          "wr": 53.8
         },
         {
-          "c": "Xerath",
+          "c": "Lux",
           "wr": 53.3
+        },
+        {
+          "c": "Zyra",
+          "wr": 53.1
         }
       ]
     },
@@ -1351,23 +1352,23 @@
       "counters": [
         {
           "c": "Taric",
-          "wr": 55.5
+          "wr": 55.8
         },
         {
           "c": "Senna",
-          "wr": 54.6
+          "wr": 54.9
         },
         {
           "c": "Neeko",
-          "wr": 52.5
+          "wr": 52.3
         },
         {
           "c": "Zilean",
-          "wr": 51.9
+          "wr": 52.1
         },
         {
           "c": "Alistar",
-          "wr": 51.6
+          "wr": 51.7
         },
         {
           "c": "Rell",
@@ -1394,28 +1395,28 @@
       "shards": "Adaptive · Adaptive · Tenacity",
       "counters": [
         {
-          "c": "Zaahen",
-          "wr": 56.7
+          "c": "Darius",
+          "wr": 57.1
         },
         {
-          "c": "Darius",
-          "wr": 56.5
+          "c": "Zaahen",
+          "wr": 56.9
         },
         {
           "c": "Zyra",
-          "wr": 56.3
-        },
-        {
-          "c": "Rek'Sai",
-          "wr": 55.1
+          "wr": 56.1
         },
         {
           "c": "Aatrox",
           "wr": 54.9
         },
         {
+          "c": "Rek'Sai",
+          "wr": 54.9
+        },
+        {
           "c": "Karthus",
-          "wr": 54.6
+          "wr": 54.3
         }
       ]
     },
@@ -1441,23 +1442,23 @@
       "counters": [
         {
           "c": "Xerath",
-          "wr": 58.6
-        },
-        {
-          "c": "Nilah",
-          "wr": 57.4
-        },
-        {
-          "c": "Syndra",
-          "wr": 57.4
+          "wr": 58.3
         },
         {
           "c": "Vel'Koz",
-          "wr": 57.4
+          "wr": 57.9
         },
         {
           "c": "Mel",
-          "wr": 57.3
+          "wr": 57.2
+        },
+        {
+          "c": "Syndra",
+          "wr": 57.1
+        },
+        {
+          "c": "Nilah",
+          "wr": 57
         },
         {
           "c": "Lux",
@@ -1512,7 +1513,7 @@
             6692,
             3053,
             3026,
-            6333
+            6695
           ],
           "boots": 3111,
           "starting": "World Atlas + Health Potion",
@@ -1527,27 +1528,27 @@
       "counters": [
         {
           "c": "Zac",
-          "wr": 58
+          "wr": 57.5
         },
         {
           "c": "Warwick",
-          "wr": 54.4
-        },
-        {
-          "c": "Ryze",
-          "wr": 53.2
+          "wr": 54.3
         },
         {
           "c": "Heimerdinger",
-          "wr": 52.9
+          "wr": 53.6
         },
         {
-          "c": "Trundle",
-          "wr": 52.2
+          "c": "Ryze",
+          "wr": 52.5
+        },
+        {
+          "c": "Shen",
+          "wr": 52
         },
         {
           "c": "Pantheon",
-          "wr": 52.1
+          "wr": 52
         }
       ]
     },
@@ -1616,7 +1617,7 @@
           "core": [
             6657,
             3003,
-            2522,
+            3116,
             3089,
             3041
           ],
@@ -1633,27 +1634,27 @@
       "counters": [
         {
           "c": "Annie",
-          "wr": 58.6
-        },
-        {
-          "c": "Zoe",
-          "wr": 57.7
-        },
-        {
-          "c": "Ekko",
-          "wr": 57.2
+          "wr": 58.4
         },
         {
           "c": "Malzahar",
-          "wr": 57
+          "wr": 56.9
         },
         {
-          "c": "Qiyana",
+          "c": "Zoe",
+          "wr": 56.8
+        },
+        {
+          "c": "Ekko",
           "wr": 56.7
         },
         {
+          "c": "Qiyana",
+          "wr": 56.5
+        },
+        {
           "c": "Xerath",
-          "wr": 56.3
+          "wr": 56.5
         }
       ]
     },
@@ -1673,7 +1674,7 @@
         2003
       ],
       "skill": "E > W > Q",
-      "shards": "Attack Speed · Move Speed · Health Scaling",
+      "shards": "Attack Speed · Health Scaling · Health Scaling",
       "lanes": {
         "jungle": {
           "summoners": "Flash + Smite",
@@ -1691,7 +1692,7 @@
             2003
           ],
           "skill": "E > W > Q",
-          "shards": "Attack Speed · Move Speed · Health Scaling"
+          "shards": "Attack Speed · Health Scaling · Health Scaling"
         },
         "top": {
           "summoners": "Flash + Ghost",
@@ -1716,27 +1717,27 @@
       "counters": [
         {
           "c": "Gwen",
-          "wr": 57.9
+          "wr": 57.7
         },
         {
           "c": "Rek'Sai",
-          "wr": 57.4
+          "wr": 56.8
         },
         {
           "c": "Ambessa",
-          "wr": 55
+          "wr": 55.2
         },
         {
           "c": "Dr. Mundo",
-          "wr": 54.8
-        },
-        {
-          "c": "Gragas",
-          "wr": 54.6
+          "wr": 54.7
         },
         {
           "c": "Sion",
           "wr": 54.4
+        },
+        {
+          "c": "Gragas",
+          "wr": 53.3
         }
       ]
     },
@@ -1748,7 +1749,7 @@
         3508,
         2523,
         6676,
-        6673,
+        3036,
         3026
       ],
       "boots": 3008,
@@ -1762,39 +1763,39 @@
       "counters": [
         {
           "c": "Lux",
-          "wr": 55.6
+          "wr": 55.9
         },
         {
           "c": "Hwei",
-          "wr": 55.2
-        },
-        {
-          "c": "Vladimir",
-          "wr": 55.1
+          "wr": 55.4
         },
         {
           "c": "Karthus",
-          "wr": 54.7
+          "wr": 55
+        },
+        {
+          "c": "Vladimir",
+          "wr": 54.6
         },
         {
           "c": "Mel",
-          "wr": 53.9
+          "wr": 54.1
         },
         {
           "c": "Vel'Koz",
-          "wr": 53.8
+          "wr": 53.4
         }
       ]
     },
     "Darius": {
       "summoners": "Flash + Ignite",
       "keystone": "Stormraider's Surge",
-      "runes": "Stormraider's Surge · Nimbus Cloak · Celerity · Gathering Storm · Triumph · Legend: Alacrity",
+      "runes": "Stormraider's Surge · Nimbus Cloak · Celerity · Gathering Storm · Demolish · Overgrowth",
       "core": [
         3142,
         3742,
         3053,
-        6665
+        4401
       ],
       "boots": 3111,
       "starting": "Doran's Blade + Health Potion",
@@ -1808,12 +1809,12 @@
         "top": {
           "summoners": "Flash + Ignite",
           "keystone": "Stormraider's Surge",
-          "runes": "Stormraider's Surge · Nimbus Cloak · Celerity · Gathering Storm · Triumph · Legend: Alacrity",
+          "runes": "Stormraider's Surge · Nimbus Cloak · Celerity · Gathering Storm · Demolish · Overgrowth",
           "core": [
             3142,
             3742,
             3053,
-            6665
+            4401
           ],
           "boots": 3111,
           "starting": "Doran's Blade + Health Potion",
@@ -1840,32 +1841,32 @@
             1101
           ],
           "skill": "Q > E > W",
-          "shards": "Attack Speed · Move Speed · Health"
+          "shards": "Attack Speed · Move Speed · Health Scaling"
         }
       },
       "counters": [
         {
-          "c": "Teemo",
-          "wr": 54.5
+          "c": "Anivia",
+          "wr": 55
         },
         {
-          "c": "Anivia",
-          "wr": 54.2
+          "c": "Teemo",
+          "wr": 54.1
         },
         {
           "c": "Swain",
-          "wr": 53.6
+          "wr": 53.9
         },
         {
           "c": "Zed",
-          "wr": 53.4
+          "wr": 53.5
+        },
+        {
+          "c": "Kayle",
+          "wr": 53.1
         },
         {
           "c": "Pantheon",
-          "wr": 53.3
-        },
-        {
-          "c": "Dr. Mundo",
           "wr": 53
         }
       ]
@@ -1927,27 +1928,27 @@
       "counters": [
         {
           "c": "Swain",
-          "wr": 62.3
+          "wr": 61.9
         },
         {
           "c": "Gwen",
-          "wr": 57.1
-        },
-        {
-          "c": "Riven",
-          "wr": 56.1
+          "wr": 56.8
         },
         {
           "c": "Yasuo",
-          "wr": 54.9
+          "wr": 55.1
         },
         {
-          "c": "Galio",
-          "wr": 53.4
+          "c": "Riven",
+          "wr": 54.5
         },
         {
           "c": "Gragas",
-          "wr": 53.4
+          "wr": 53.3
+        },
+        {
+          "c": "Aurelion Sol",
+          "wr": 53.2
         }
       ]
     },
@@ -2000,9 +2001,9 @@
             2501,
             3748
           ],
-          "starting": "Mosstomper Seedling",
+          "starting": "Scorchclaw Pup",
           "startingIds": [
-            1103
+            1101
           ],
           "skill": "Q > E > W",
           "shards": "Attack Speed · Health Scaling · Health"
@@ -2011,27 +2012,27 @@
       "counters": [
         {
           "c": "Tryndamere",
-          "wr": 56.5
+          "wr": 57.1
         },
         {
           "c": "Gwen",
-          "wr": 56.4
+          "wr": 56.1
         },
         {
           "c": "Zed",
-          "wr": 56.3
+          "wr": 56.1
         },
         {
           "c": "Riven",
-          "wr": 55.8
-        },
-        {
-          "c": "Poppy",
           "wr": 55.7
         },
         {
           "c": "Aatrox",
-          "wr": 54.9
+          "wr": 55.3
+        },
+        {
+          "c": "Poppy",
+          "wr": 55
         }
       ]
     },
@@ -2056,27 +2057,27 @@
       "counters": [
         {
           "c": "Mel",
-          "wr": 57.6
+          "wr": 57.5
         },
         {
           "c": "Vel'Koz",
-          "wr": 57
+          "wr": 56.9
         },
         {
           "c": "Swain",
-          "wr": 56.3
-        },
-        {
-          "c": "Taliyah",
-          "wr": 56
+          "wr": 56.2
         },
         {
           "c": "Karthus",
+          "wr": 55.9
+        },
+        {
+          "c": "Lux",
           "wr": 55.8
         },
         {
-          "c": "Katarina",
-          "wr": 55.1
+          "c": "Taliyah",
+          "wr": 55.4
         }
       ]
     },
@@ -2137,28 +2138,28 @@
       },
       "counters": [
         {
-          "c": "Gragas",
-          "wr": 57.9
+          "c": "Riven",
+          "wr": 57.4
         },
         {
-          "c": "Riven",
-          "wr": 57.3
+          "c": "Gragas",
+          "wr": 57.2
         },
         {
           "c": "Gwen",
-          "wr": 52.8
+          "wr": 52.5
         },
         {
           "c": "Swain",
-          "wr": 52.7
+          "wr": 52.4
         },
         {
-          "c": "Akshan",
-          "wr": 52.3
+          "c": "Jayce",
+          "wr": 52.4
         },
         {
           "c": "Yasuo",
-          "wr": 52
+          "wr": 52.1
         }
       ]
     },
@@ -2201,7 +2202,7 @@
         "support": {
           "summoners": "Flash + Heal",
           "keystone": "Dark Harvest",
-          "runes": "Dark Harvest · Sudden Impact · Deep Ward · Relentless Hunter · Triumph · Cut Down",
+          "runes": "Dark Harvest · Sudden Impact · Deep Ward · Relentless Hunter · Legend: Haste · Cut Down",
           "core": [
             3877,
             3190,
@@ -2222,34 +2223,34 @@
       "counters": [
         {
           "c": "Fiddlesticks",
-          "wr": 55.1
+          "wr": 55.5
         },
         {
           "c": "Nunu & Willump",
-          "wr": 53.8
-        },
-        {
-          "c": "Sejuani",
-          "wr": 53.7
+          "wr": 53.9
         },
         {
           "c": "Gragas",
-          "wr": 53.4
+          "wr": 53.6
         },
         {
           "c": "Zyra",
-          "wr": 53.1
+          "wr": 53.5
         },
         {
-          "c": "Hecarim",
-          "wr": 53
+          "c": "Sejuani",
+          "wr": 53.5
+        },
+        {
+          "c": "Rammus",
+          "wr": 52.8
         }
       ]
     },
     "Evelynn": {
       "summoners": "Flash + Smite",
       "keystone": "Electrocute",
-      "runes": "Electrocute · Sudden Impact · Sixth Sense · Ultimate Hunter · Axiom Arcanist · Gathering Storm",
+      "runes": "Electrocute · Sudden Impact · Sixth Sense · Relentless Hunter · Axiom Arcanist · Gathering Storm",
       "core": [
         3100,
         3041,
@@ -2267,34 +2268,34 @@
       "counters": [
         {
           "c": "Rammus",
-          "wr": 59.8
+          "wr": 60.3
+        },
+        {
+          "c": "Darius",
+          "wr": 58.4
         },
         {
           "c": "Shaco",
-          "wr": 55.5
-        },
-        {
-          "c": "Zaahen",
-          "wr": 54.8
+          "wr": 55.4
         },
         {
           "c": "Rek'Sai",
-          "wr": 54.4
+          "wr": 55
+        },
+        {
+          "c": "Zaahen",
+          "wr": 54.1
         },
         {
           "c": "Gwen",
-          "wr": 53.8
-        },
-        {
-          "c": "Briar",
-          "wr": 52.8
+          "wr": 53.9
         }
       ]
     },
     "Ezreal": {
       "summoners": "Flash + Exhaust",
       "keystone": "Press the Attack",
-      "runes": "Press the Attack · Triumph · Legend: Haste · Cut Down · Cash Back · Jack Of All Trades",
+      "runes": "Press the Attack · Triumph · Legend: Bloodline · Coup de Grace · Cash Back · Jack Of All Trades",
       "core": [
         3078,
         3004,
@@ -2313,7 +2314,7 @@
         "bottom": {
           "summoners": "Flash + Exhaust",
           "keystone": "Press the Attack",
-          "runes": "Press the Attack · Triumph · Legend: Haste · Cut Down · Cash Back · Jack Of All Trades",
+          "runes": "Press the Attack · Triumph · Legend: Bloodline · Coup de Grace · Cash Back · Jack Of All Trades",
           "core": [
             3078,
             3004,
@@ -2356,23 +2357,23 @@
         },
         {
           "c": "Veigar",
-          "wr": 55.9
-        },
-        {
-          "c": "Sivir",
-          "wr": 55
-        },
-        {
-          "c": "Xerath",
-          "wr": 54.8
+          "wr": 55.8
         },
         {
           "c": "Vel'Koz",
-          "wr": 54.7
+          "wr": 55
+        },
+        {
+          "c": "Sivir",
+          "wr": 54.9
+        },
+        {
+          "c": "Karthus",
+          "wr": 54.9
         },
         {
           "c": "Katarina",
-          "wr": 54.6
+          "wr": 54.7
         }
       ]
     },
@@ -2415,7 +2416,7 @@
         "top": {
           "summoners": "Flash + Ignite",
           "keystone": "Arcane Comet",
-          "runes": "Arcane Comet · Nimbus Cloak · Transcendence · Scorch · Cheap Shot · Ultimate Hunter",
+          "runes": "Arcane Comet · Nimbus Cloak · Absolute Focus · Scorch · Cheap Shot · Ultimate Hunter",
           "core": [
             6653,
             3118,
@@ -2449,33 +2450,33 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Move Speed · Health"
+          "shards": "Ability Haste · Move Speed · Tenacity"
         }
       },
       "counters": [
         {
           "c": "Skarner",
-          "wr": 54.7
+          "wr": 55.3
         },
         {
           "c": "Xin Zhao",
-          "wr": 54.2
-        },
-        {
-          "c": "Evelynn",
-          "wr": 53.6
+          "wr": 54.6
         },
         {
           "c": "Aatrox",
-          "wr": 53.6
-        },
-        {
-          "c": "Bel'Veth",
           "wr": 53.5
         },
         {
+          "c": "Evelynn",
+          "wr": 53.4
+        },
+        {
+          "c": "Bel'Veth",
+          "wr": 52.9
+        },
+        {
           "c": "Kindred",
-          "wr": 52
+          "wr": 52.4
         }
       ]
     },
@@ -2500,27 +2501,27 @@
       "counters": [
         {
           "c": "Quinn",
-          "wr": 54.1
+          "wr": 53.9
         },
         {
           "c": "Shen",
-          "wr": 53.6
-        },
-        {
-          "c": "Wukong",
-          "wr": 53.6
+          "wr": 53.8
         },
         {
           "c": "Anivia",
-          "wr": 53.3
+          "wr": 53.5
         },
         {
-          "c": "Warwick",
-          "wr": 52.8
+          "c": "Wukong",
+          "wr": 53
         },
         {
           "c": "Malphite",
-          "wr": 52.7
+          "wr": 52.8
+        },
+        {
+          "c": "Warwick",
+          "wr": 52.5
         }
       ]
     },
@@ -2582,26 +2583,26 @@
       "counters": [
         {
           "c": "Gragas",
-          "wr": 60.2
-        },
-        {
-          "c": "Diana",
-          "wr": 55.1
+          "wr": 59.8
         },
         {
           "c": "Riven",
-          "wr": 55
+          "wr": 55.5
         },
         {
-          "c": "Gwen",
-          "wr": 52.8
+          "c": "Diana",
+          "wr": 54.9
         },
         {
-          "c": "Sylas",
+          "c": "Akali",
           "wr": 52.6
         },
         {
-          "c": "Talon",
+          "c": "Pantheon",
+          "wr": 52.5
+        },
+        {
+          "c": "Sylas",
           "wr": 52.4
         }
       ]
@@ -2666,11 +2667,7 @@
       "counters": [
         {
           "c": "Kayle",
-          "wr": 55.7
-        },
-        {
-          "c": "Riven",
-          "wr": 54
+          "wr": 55.6
         },
         {
           "c": "Vel'Koz",
@@ -2678,22 +2675,26 @@
         },
         {
           "c": "Ahri",
-          "wr": 53.6
+          "wr": 53.7
+        },
+        {
+          "c": "Riven",
+          "wr": 53.3
         },
         {
           "c": "Annie",
-          "wr": 52.8
+          "wr": 52.7
         },
         {
-          "c": "Hwei",
-          "wr": 52.8
+          "c": "Zoe",
+          "wr": 52.7
         }
       ]
     },
     "Gangplank": {
       "summoners": "Flash + Ignite",
       "keystone": "Stormraider's Surge",
-      "runes": "Stormraider's Surge · Nimbus Cloak · Absolute Focus · Scorch · Second Wind · Revitalize",
+      "runes": "Stormraider's Surge · Nimbus Cloak · Absolute Focus · Scorch · Legend: Alacrity · Cut Down",
       "core": [
         3508,
         6676,
@@ -2711,26 +2712,26 @@
       "counters": [
         {
           "c": "Anivia",
-          "wr": 55
+          "wr": 55.4
         },
         {
           "c": "Gwen",
-          "wr": 54.9
-        },
-        {
-          "c": "Quinn",
-          "wr": 54.6
+          "wr": 54.7
         },
         {
           "c": "Kayle",
-          "wr": 54.3
+          "wr": 54.1
         },
         {
           "c": "Trundle",
-          "wr": 54.3
+          "wr": 54
         },
         {
-          "c": "Camille",
+          "c": "Quinn",
+          "wr": 53.9
+        },
+        {
+          "c": "Tahm Kench",
           "wr": 53.1
         }
       ]
@@ -2757,27 +2758,27 @@
       "counters": [
         {
           "c": "Quinn",
-          "wr": 56
+          "wr": 56.3
         },
         {
           "c": "Kayle",
           "wr": 55.4
         },
         {
-          "c": "Tryndamere",
-          "wr": 55.2
+          "c": "Anivia",
+          "wr": 55
         },
         {
-          "c": "Camille",
-          "wr": 54.7
+          "c": "Tryndamere",
+          "wr": 54.8
         },
         {
           "c": "Ryze",
-          "wr": 54.5
+          "wr": 54.7
         },
         {
-          "c": "Vayne",
-          "wr": 54.3
+          "c": "Camille",
+          "wr": 54.6
         }
       ]
     },
@@ -2789,7 +2790,6 @@
         3078,
         3071,
         3053,
-        6665,
         3026
       ],
       "boots": 3047,
@@ -2799,18 +2799,18 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Attack Speed · Adaptive · Tenacity",
+      "shards": "Attack Speed · Move Speed · Tenacity",
       "counters": [
         {
           "c": "Zed",
-          "wr": 58.3
-        },
-        {
-          "c": "Kled",
-          "wr": 56.2
+          "wr": 58.8
         },
         {
           "c": "Quinn",
+          "wr": 56.2
+        },
+        {
+          "c": "Kled",
           "wr": 56.2
         },
         {
@@ -2819,11 +2819,11 @@
         },
         {
           "c": "Nasus",
-          "wr": 55.7
+          "wr": 55.8
         },
         {
           "c": "Poppy",
-          "wr": 55
+          "wr": 54.9
         }
       ]
     },
@@ -2909,27 +2909,27 @@
       "counters": [
         {
           "c": "Aurora",
-          "wr": 55.2
+          "wr": 55.1
         },
         {
           "c": "Singed",
-          "wr": 54.6
-        },
-        {
-          "c": "Shen",
-          "wr": 54.1
+          "wr": 55
         },
         {
           "c": "Zed",
-          "wr": 53.5
-        },
-        {
-          "c": "Nasus",
-          "wr": 53.4
+          "wr": 53.8
         },
         {
           "c": "Garen",
-          "wr": 53.4
+          "wr": 53.8
+        },
+        {
+          "c": "Shen",
+          "wr": 53.6
+        },
+        {
+          "c": "Nasus",
+          "wr": 52.7
         }
       ]
     },
@@ -2953,33 +2953,33 @@
       "shards": "Attack Speed · Adaptive · Tenacity",
       "counters": [
         {
-          "c": "Skarner",
-          "wr": 56.5
+          "c": "Nidalee",
+          "wr": 56.6
         },
         {
-          "c": "Nidalee",
-          "wr": 56.4
+          "c": "Skarner",
+          "wr": 56.2
         },
         {
           "c": "Zyra",
-          "wr": 55.9
+          "wr": 55.5
+        },
+        {
+          "c": "Trundle",
+          "wr": 54.3
         },
         {
           "c": "Ivern",
-          "wr": 54.1
+          "wr": 54.2
         },
         {
           "c": "Sion",
-          "wr": 53.9
-        },
-        {
-          "c": "Taliyah",
-          "wr": 53.9
+          "wr": 54
         }
       ]
     },
     "Gwen": {
-      "summoners": "Ghost + Ignite",
+      "summoners": "Flash + Ignite",
       "keystone": "First Strike",
       "runes": "First Strike · Cash Back · Biscuit Delivery · Jack Of All Trades · Absolute Focus · Gathering Storm",
       "core": [
@@ -2987,7 +2987,7 @@
         4645,
         3089,
         3041,
-        3157
+        3165
       ],
       "starting": "Doran's Ring + Health Potion",
       "startingIds": [
@@ -2998,7 +2998,7 @@
       "shards": "Adaptive · Adaptive · Tenacity",
       "lanes": {
         "top": {
-          "summoners": "Ghost + Ignite",
+          "summoners": "Flash + Ignite",
           "keystone": "First Strike",
           "runes": "First Strike · Cash Back · Biscuit Delivery · Jack Of All Trades · Absolute Focus · Gathering Storm",
           "core": [
@@ -3006,7 +3006,7 @@
             4645,
             3089,
             3041,
-            3157
+            3165
           ],
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
@@ -3037,7 +3037,7 @@
         "middle": {
           "summoners": "Flash + Ghost",
           "keystone": "First Strike",
-          "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Absolute Focus · Gathering Storm",
+          "runes": "First Strike · Cash Back · Biscuit Delivery · Cosmic Insight · Absolute Focus · Gathering Storm",
           "core": [
             2510,
             4645,
@@ -3055,28 +3055,28 @@
       },
       "counters": [
         {
+          "c": "Quinn",
+          "wr": 57.6
+        },
+        {
           "c": "Akali",
-          "wr": 56.3
+          "wr": 55.9
         },
         {
           "c": "Vladimir",
-          "wr": 55.4
+          "wr": 55.8
         },
         {
           "c": "Kayle",
-          "wr": 54.8
-        },
-        {
-          "c": "Fiora",
-          "wr": 54.6
+          "wr": 55.6
         },
         {
           "c": "Gragas",
-          "wr": 54.4
+          "wr": 54.3
         },
         {
-          "c": "Yasuo",
-          "wr": 53.6
+          "c": "Fiora",
+          "wr": 54.3
         }
       ]
     },
@@ -3100,39 +3100,39 @@
       "counters": [
         {
           "c": "Zaahen",
-          "wr": 55.8
+          "wr": 54.9
         },
         {
           "c": "Gragas",
-          "wr": 54.2
-        },
-        {
-          "c": "Trundle",
-          "wr": 54
-        },
-        {
-          "c": "Cho'Gath",
-          "wr": 53.1
+          "wr": 53.9
         },
         {
           "c": "Kindred",
-          "wr": 53
+          "wr": 53.3
+        },
+        {
+          "c": "Trundle",
+          "wr": 53.2
+        },
+        {
+          "c": "Cho'Gath",
+          "wr": 52.9
         },
         {
           "c": "Rek'Sai",
-          "wr": 52.7
+          "wr": 52.3
         }
       ]
     },
     "Heimerdinger": {
-      "summoners": "Exhaust + Ignite",
+      "summoners": "Flash + Barrier",
       "keystone": "Conqueror",
       "runes": "Conqueror · Presence of Mind · Legend: Haste · Last Stand · Manaflow Band · Transcendence",
       "core": [
         2503,
         3089,
         4645,
-        3102
+        3157
       ],
       "boots": 3020,
       "starting": "Doran's Ring + Health Potion",
@@ -3144,14 +3144,14 @@
       "shards": "Adaptive · Adaptive · Tenacity",
       "lanes": {
         "top": {
-          "summoners": "Exhaust + Ignite",
+          "summoners": "Flash + Barrier",
           "keystone": "Conqueror",
           "runes": "Conqueror · Presence of Mind · Legend: Haste · Last Stand · Manaflow Band · Transcendence",
           "core": [
             2503,
             3089,
             4645,
-            3102
+            3157
           ],
           "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
@@ -3163,14 +3163,15 @@
           "shards": "Adaptive · Adaptive · Tenacity"
         },
         "middle": {
-          "summoners": "Flash + Ignite",
+          "summoners": "Flash + Barrier",
           "keystone": "Deathfire Touch",
           "runes": "Deathfire Touch · Axiom Arcanist · Transcendence · Scorch · Legend: Haste · Cut Down",
           "core": [
-            2503,
-            3089,
+            6655,
+            4645,
             3116,
-            3135
+            3089,
+            3157
           ],
           "boots": 3020,
           "starting": "Dark Seal + Refillable Potion",
@@ -3184,13 +3185,12 @@
         "bottom": {
           "summoners": "Flash + Ignite",
           "keystone": "Conqueror",
-          "runes": "Conqueror · Presence of Mind · Legend: Haste · Last Stand · Absolute Focus · Gathering Storm",
+          "runes": "Conqueror · Presence of Mind · Legend: Haste · Last Stand · Cash Back · Triple Tonic",
           "core": [
             2503,
             3089,
             4645,
-            3041,
-            3102
+            3041
           ],
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
@@ -3222,28 +3222,28 @@
       },
       "counters": [
         {
-          "c": "Ornn",
-          "wr": 60
-        },
-        {
           "c": "Yasuo",
           "wr": 59.9
         },
         {
-          "c": "Sion",
-          "wr": 58.7
+          "c": "Ornn",
+          "wr": 59.2
         },
         {
           "c": "Kayle",
-          "wr": 58.7
+          "wr": 58.9
+        },
+        {
+          "c": "Sion",
+          "wr": 58.2
         },
         {
           "c": "Gangplank",
-          "wr": 58.1
+          "wr": 58.2
         },
         {
           "c": "Akali",
-          "wr": 56.9
+          "wr": 56.8
         }
       ]
     },
@@ -3264,7 +3264,7 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Ability Haste · Move Speed · Health",
+      "shards": "Ability Haste · Move Speed · Health Scaling",
       "lanes": {
         "middle": {
           "summoners": "Flash + Ghost",
@@ -3283,12 +3283,12 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Ability Haste · Move Speed · Health"
+          "shards": "Ability Haste · Move Speed · Health Scaling"
         },
         "bottom": {
           "summoners": "Flash + Barrier",
           "keystone": "Deathfire Touch",
-          "runes": "Deathfire Touch · Manaflow Band · Celerity · Scorch · Cash Back · Triple Tonic",
+          "runes": "Deathfire Touch · Manaflow Band · Celerity · Gathering Storm · Cash Back · Triple Tonic",
           "core": [
             2503,
             3152,
@@ -3312,7 +3312,7 @@
             3871,
             6655,
             3157,
-            4645,
+            6653,
             3041
           ],
           "boots": 3020,
@@ -3322,33 +3322,33 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Attack Speed · Adaptive · Tenacity"
+          "shards": "Ability Haste · Adaptive · Tenacity"
         }
       },
       "counters": [
         {
           "c": "Gwen",
-          "wr": 57.3
+          "wr": 57.6
         },
         {
           "c": "Katarina",
-          "wr": 54.6
+          "wr": 54.7
         },
         {
           "c": "Vel'Koz",
-          "wr": 52.9
-        },
-        {
-          "c": "Xerath",
-          "wr": 52.5
+          "wr": 53.1
         },
         {
           "c": "Kayle",
-          "wr": 52.2
+          "wr": 53
+        },
+        {
+          "c": "Xerath",
+          "wr": 52.8
         },
         {
           "c": "Zoe",
-          "wr": 52
+          "wr": 51.9
         }
       ]
     },
@@ -3372,28 +3372,28 @@
       "shards": "Ability Haste · Adaptive · Health Scaling",
       "counters": [
         {
-          "c": "Yasuo",
+          "c": "Garen",
           "wr": 56.3
         },
         {
-          "c": "Garen",
-          "wr": 55.8
-        },
-        {
           "c": "Kayle",
-          "wr": 55.8
-        },
-        {
-          "c": "Kennen",
-          "wr": 55.4
+          "wr": 56.1
         },
         {
           "c": "Vayne",
-          "wr": 54.9
+          "wr": 55.9
         },
         {
-          "c": "Mordekaiser",
-          "wr": 53.8
+          "c": "Yasuo",
+          "wr": 55.7
+        },
+        {
+          "c": "Kennen",
+          "wr": 55.7
+        },
+        {
+          "c": "Rumble",
+          "wr": 54.5
         }
       ]
     },
@@ -3404,10 +3404,9 @@
       "core": [
         3153,
         3181,
-        2517,
-        3026
+        2517
       ],
-      "boots": 3047,
+      "boots": 3111,
       "starting": "Doran's Blade + Health Potion",
       "startingIds": [
         1055,
@@ -3423,10 +3422,9 @@
           "core": [
             3153,
             3181,
-            2517,
-            3026
+            2517
           ],
-          "boots": 3047,
+          "boots": 3111,
           "starting": "Doran's Blade + Health Potion",
           "startingIds": [
             1055,
@@ -3458,11 +3456,11 @@
       "counters": [
         {
           "c": "Zac",
-          "wr": 60
+          "wr": 60.9
         },
         {
           "c": "Malphite",
-          "wr": 56.3
+          "wr": 56.2
         },
         {
           "c": "Jax",
@@ -3470,15 +3468,15 @@
         },
         {
           "c": "Singed",
-          "wr": 54.2
+          "wr": 54.3
         },
         {
           "c": "Zaahen",
           "wr": 53.9
         },
         {
-          "c": "Urgot",
-          "wr": 53.8
+          "c": "Sett",
+          "wr": 53.7
         }
       ]
     },
@@ -3539,12 +3537,12 @@
         "support": {
           "summoners": "Exhaust + Heal",
           "keystone": "Summon Aery",
-          "runes": "Summon Aery · Manaflow Band · Transcendence · Waterwalking · Font of Life · Revitalize",
+          "runes": "Summon Aery · Axiom Arcanist · Transcendence · Waterwalking · Font of Life · Revitalize",
           "core": [
             3870,
             3504,
             6620,
-            6616,
+            2065,
             3041
           ],
           "boots": 3158,
@@ -3560,27 +3558,27 @@
       "counters": [
         {
           "c": "Zyra",
-          "wr": 52.7
-        },
-        {
-          "c": "Nunu & Willump",
           "wr": 52.3
         },
         {
+          "c": "Nunu & Willump",
+          "wr": 51.8
+        },
+        {
           "c": "Talon",
-          "wr": 51.4
+          "wr": 51.5
         },
         {
           "c": "Zac",
-          "wr": 51.4
+          "wr": 51.5
         },
         {
           "c": "Shyvana",
-          "wr": 51.2
+          "wr": 51.5
         },
         {
           "c": "Shaco",
-          "wr": 50.8
+          "wr": 50.9
         }
       ]
     },
@@ -3604,27 +3602,27 @@
       "counters": [
         {
           "c": "Renata Glasc",
-          "wr": 52.1
+          "wr": 51.9
         },
         {
           "c": "Amumu",
-          "wr": 51
+          "wr": 51.5
+        },
+        {
+          "c": "Soraka",
+          "wr": 50.5
         },
         {
           "c": "Sona",
           "wr": 50.4
         },
         {
-          "c": "Thresh",
-          "wr": 50.3
-        },
-        {
           "c": "Blitzcrank",
           "wr": 50.3
         },
         {
-          "c": "Soraka",
-          "wr": 50.2
+          "c": "Thresh",
+          "wr": 50.3
         }
       ]
     },
@@ -3644,19 +3642,23 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Attack Speed · Adaptive · Tenacity",
+      "shards": "Attack Speed · Adaptive · Health Scaling",
       "counters": [
         {
           "c": "Quinn",
-          "wr": 54.8
+          "wr": 54.4
         },
         {
           "c": "Zaahen",
-          "wr": 53.2
+          "wr": 53.4
         },
         {
           "c": "Rek'Sai",
-          "wr": 52.8
+          "wr": 52.9
+        },
+        {
+          "c": "Elise",
+          "wr": 52.6
         },
         {
           "c": "Aatrox",
@@ -3664,11 +3666,7 @@
         },
         {
           "c": "Nidalee",
-          "wr": 52.6
-        },
-        {
-          "c": "Elise",
-          "wr": 52.5
+          "wr": 52.3
         }
       ]
     },
@@ -3683,9 +3681,9 @@
         4633
       ],
       "boots": 3047,
-      "starting": "Doran's Bow + Health Potion",
+      "starting": "Doran's Blade + Health Potion",
       "startingIds": [
-        1086,
+        1055,
         2003
       ],
       "skill": "W > E > Q",
@@ -3702,9 +3700,9 @@
             4633
           ],
           "boots": 3047,
-          "starting": "Doran's Bow + Health Potion",
+          "starting": "Doran's Blade + Health Potion",
           "startingIds": [
-            1086,
+            1055,
             2003
           ],
           "skill": "W > E > Q",
@@ -3722,9 +3720,9 @@
             3026
           ],
           "boots": 3111,
-          "starting": "Scorchclaw Pup + Health Potion",
+          "starting": "Mosstomper Seedling + Health Potion",
           "startingIds": [
-            1101,
+            1103,
             2003
           ],
           "skill": "E > W > Q",
@@ -3734,27 +3732,27 @@
       "counters": [
         {
           "c": "Swain",
-          "wr": 60.7
-        },
-        {
-          "c": "Shen",
-          "wr": 56.5
+          "wr": 60.5
         },
         {
           "c": "Quinn",
+          "wr": 56.4
+        },
+        {
+          "c": "Shen",
           "wr": 56.3
         },
         {
           "c": "Singed",
+          "wr": 56.2
+        },
+        {
+          "c": "Illaoi",
           "wr": 55.9
         },
         {
           "c": "Cho'Gath",
-          "wr": 55.8
-        },
-        {
-          "c": "Illaoi",
-          "wr": 55.8
+          "wr": 55.7
         }
       ]
     },
@@ -3818,27 +3816,27 @@
       "counters": [
         {
           "c": "Warwick",
-          "wr": 57.7
+          "wr": 57.8
         },
         {
           "c": "Zac",
-          "wr": 57.4
-        },
-        {
-          "c": "Zaahen",
-          "wr": 56.8
-        },
-        {
-          "c": "Malphite",
-          "wr": 56.5
+          "wr": 57.2
         },
         {
           "c": "Illaoi",
+          "wr": 56.7
+        },
+        {
+          "c": "Zaahen",
+          "wr": 56.6
+        },
+        {
+          "c": "Malphite",
           "wr": 56.4
         },
         {
-          "c": "Urgot",
-          "wr": 56
+          "c": "Dr. Mundo",
+          "wr": 55.8
         }
       ]
     },
@@ -3863,11 +3861,11 @@
       "counters": [
         {
           "c": "Katarina",
-          "wr": 55.2
+          "wr": 55
         },
         {
           "c": "Karthus",
-          "wr": 54.5
+          "wr": 54.7
         },
         {
           "c": "Yasuo",
@@ -3875,11 +3873,11 @@
         },
         {
           "c": "Swain",
-          "wr": 53.2
+          "wr": 53.3
         },
         {
           "c": "Mel",
-          "wr": 52.7
+          "wr": 52.9
         },
         {
           "c": "Zeri",
@@ -3909,11 +3907,11 @@
       "counters": [
         {
           "c": "Lux",
-          "wr": 58.4
+          "wr": 58.3
         },
         {
           "c": "Xerath",
-          "wr": 57.5
+          "wr": 56.8
         },
         {
           "c": "Vel'Koz",
@@ -3921,7 +3919,7 @@
         },
         {
           "c": "Taliyah",
-          "wr": 55.7
+          "wr": 55.2
         },
         {
           "c": "Veigar",
@@ -3941,7 +3939,6 @@
         6662,
         6665,
         3065,
-        2502,
         2525
       ],
       "boots": 3111,
@@ -3955,7 +3952,7 @@
       "counters": [
         {
           "c": "Lissandra",
-          "wr": 61.6
+          "wr": 61.4
         },
         {
           "c": "Kayle",
@@ -3963,7 +3960,7 @@
         },
         {
           "c": "Wukong",
-          "wr": 59.1
+          "wr": 59
         },
         {
           "c": "Shen",
@@ -3971,11 +3968,11 @@
         },
         {
           "c": "Riven",
-          "wr": 57.2
+          "wr": 57.1
         },
         {
           "c": "Urgot",
-          "wr": 56.6
+          "wr": 56.9
         }
       ]
     },
@@ -3986,7 +3983,7 @@
       "core": [
         6672,
         3124,
-        3046,
+        2510,
         3036,
         3026
       ],
@@ -4005,23 +4002,23 @@
         },
         {
           "c": "Karthus",
-          "wr": 56.3
+          "wr": 56.1
         },
         {
           "c": "Nilah",
-          "wr": 56
+          "wr": 55.7
         },
         {
           "c": "Zeri",
-          "wr": 54.9
-        },
-        {
-          "c": "Kennen",
           "wr": 54.7
         },
         {
           "c": "Veigar",
-          "wr": 54.2
+          "wr": 54.7
+        },
+        {
+          "c": "Kennen",
+          "wr": 54.4
         }
       ]
     },
@@ -4034,7 +4031,7 @@
         3124,
         3302,
         3139,
-        3026
+        3091
       ],
       "boots": 3008,
       "starting": "Doran's Bow + Health Potion",
@@ -4047,27 +4044,27 @@
       "counters": [
         {
           "c": "Kennen",
-          "wr": 55.7
+          "wr": 56.2
         },
         {
           "c": "Viktor",
-          "wr": 55.5
+          "wr": 55.6
         },
         {
           "c": "Katarina",
-          "wr": 54.9
-        },
-        {
-          "c": "Syndra",
-          "wr": 54.4
+          "wr": 54.8
         },
         {
           "c": "Swain",
-          "wr": 54.4
+          "wr": 54.6
         },
         {
-          "c": "Taliyah",
-          "wr": 54.2
+          "c": "Vladimir",
+          "wr": 54.1
+        },
+        {
+          "c": "Syndra",
+          "wr": 54
         }
       ]
     },
@@ -4096,24 +4093,24 @@
           "wr": 54.9
         },
         {
-          "c": "Maokai",
+          "c": "Sona",
           "wr": 54.6
         },
         {
-          "c": "Galio",
-          "wr": 54.5
+          "c": "Amumu",
+          "wr": 54.6
         },
         {
-          "c": "Sona",
+          "c": "Maokai",
           "wr": 54.4
         },
         {
-          "c": "Amumu",
-          "wr": 54.1
+          "c": "Galio",
+          "wr": 54.2
         },
         {
           "c": "Thresh",
-          "wr": 53.5
+          "wr": 53.4
         }
       ]
     },
@@ -4156,12 +4153,13 @@
         "bottom": {
           "summoners": "Flash + Exhaust",
           "keystone": "Deathfire Touch",
-          "runes": "Deathfire Touch · Axiom Arcanist · Absolute Focus · Gathering Storm · Triumph · Cut Down",
+          "runes": "Deathfire Touch · Axiom Arcanist · Transcendence · Gathering Storm · Triumph · Cut Down",
           "core": [
             2503,
             4645,
             4646,
-            3041
+            3041,
+            3137
           ],
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
@@ -4174,28 +4172,28 @@
       },
       "counters": [
         {
-          "c": "Rek'Sai",
-          "wr": 58.3
-        },
-        {
           "c": "Sion",
-          "wr": 58.3
+          "wr": 58.7
         },
         {
           "c": "Rammus",
-          "wr": 57.8
+          "wr": 58.7
         },
         {
-          "c": "Sejuani",
-          "wr": 56.6
+          "c": "Rek'Sai",
+          "wr": 58.1
         },
         {
           "c": "Bel'Veth",
-          "wr": 56.3
+          "wr": 56.4
+        },
+        {
+          "c": "Sejuani",
+          "wr": 56.4
         },
         {
           "c": "Xin Zhao",
-          "wr": 55.7
+          "wr": 55.8
         }
       ]
     },
@@ -4219,27 +4217,27 @@
       "counters": [
         {
           "c": "Riven",
-          "wr": 57.9
+          "wr": 57.5
         },
         {
           "c": "Talon",
-          "wr": 56.6
+          "wr": 56.4
         },
         {
           "c": "Gwen",
-          "wr": 55.5
+          "wr": 56
         },
         {
-          "c": "Akshan",
-          "wr": 53.2
+          "c": "Zed",
+          "wr": 53.3
         },
         {
           "c": "Naafiri",
           "wr": 53.2
         },
         {
-          "c": "Zed",
-          "wr": 53.1
+          "c": "Kog'Maw",
+          "wr": 53.2
         }
       ]
     },
@@ -4255,13 +4253,13 @@
         3157
       ],
       "boots": 3020,
-      "starting": "Dark Seal + Refillable Potion",
+      "starting": "Doran's Ring + Health Potion",
       "startingIds": [
-        1082,
-        2031
+        1056,
+        2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health",
+      "shards": "Adaptive · Adaptive · Health Scaling",
       "lanes": {
         "middle": {
           "summoners": "Flash + Ignite",
@@ -4275,13 +4273,13 @@
             3157
           ],
           "boots": 3020,
-          "starting": "Dark Seal + Refillable Potion",
+          "starting": "Doran's Ring + Health Potion",
           "startingIds": [
-            1082,
-            2031
+            1056,
+            2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health"
+          "shards": "Adaptive · Adaptive · Health Scaling"
         },
         "bottom": {
           "summoners": "Ignite + Barrier",
@@ -4291,8 +4289,7 @@
             6672,
             3302,
             3073,
-            3748,
-            6333
+            3748
           ],
           "boots": 3008,
           "starting": "Doran's Blade + Health Potion",
@@ -4306,28 +4303,28 @@
       },
       "counters": [
         {
-          "c": "Vladimir",
-          "wr": 56
+          "c": "Cho'Gath",
+          "wr": 56.2
         },
         {
-          "c": "Cho'Gath",
+          "c": "Vladimir",
           "wr": 55.8
         },
         {
-          "c": "Galio",
+          "c": "Malphite",
           "wr": 54
         },
         {
-          "c": "Malphite",
-          "wr": 53.6
+          "c": "Galio",
+          "wr": 53.9
         },
         {
           "c": "Cassiopeia",
-          "wr": 53.4
+          "wr": 53.1
         },
         {
           "c": "Jayce",
-          "wr": 52.9
+          "wr": 52.3
         }
       ]
     },
@@ -4395,27 +4392,27 @@
       "counters": [
         {
           "c": "Aurora",
-          "wr": 58.7
-        },
-        {
-          "c": "Zed",
-          "wr": 53.9
+          "wr": 57
         },
         {
           "c": "Akali",
-          "wr": 53.5
+          "wr": 53.6
+        },
+        {
+          "c": "Zed",
+          "wr": 53.1
         },
         {
           "c": "Vayne",
-          "wr": 53
+          "wr": 53.1
         },
         {
           "c": "Irelia",
-          "wr": 52.8
+          "wr": 52.4
         },
         {
           "c": "Gragas",
-          "wr": 52.4
+          "wr": 51.8
         }
       ]
     },
@@ -4437,38 +4434,38 @@
         2003
       ],
       "skill": "W > Q > E",
-      "shards": "Adaptive · Adaptive · Tenacity",
+      "shards": "Adaptive · Adaptive · Health",
       "counters": [
         {
           "c": "Gragas",
           "wr": 55.5
         },
         {
-          "c": "Nunu & Willump",
-          "wr": 54.3
+          "c": "Udyr",
+          "wr": 54.5
         },
         {
-          "c": "Udyr",
-          "wr": 54.3
+          "c": "Nunu & Willump",
+          "wr": 54.5
         },
         {
           "c": "Zaahen",
-          "wr": 54.2
+          "wr": 54
         },
         {
-          "c": "Fiddlesticks",
-          "wr": 53.7
+          "c": "Skarner",
+          "wr": 53.8
         },
         {
-          "c": "Pantheon",
-          "wr": 53.6
+          "c": "Master Yi",
+          "wr": 53.4
         }
       ]
     },
     "Kennen": {
-      "summoners": "Flash + Ignite",
-      "keystone": "Electrocute",
-      "runes": "Electrocute · Taste of Blood · Sixth Sense · Ultimate Hunter · Second Wind · Overgrowth",
+      "summoners": "Flash + Ghost",
+      "keystone": "First Strike",
+      "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Nimbus Cloak · Gathering Storm",
       "core": [
         3146,
         3152,
@@ -4486,9 +4483,9 @@
       "shards": "Adaptive · Adaptive · Health",
       "lanes": {
         "top": {
-          "summoners": "Flash + Ignite",
-          "keystone": "Electrocute",
-          "runes": "Electrocute · Taste of Blood · Sixth Sense · Ultimate Hunter · Second Wind · Overgrowth",
+          "summoners": "Flash + Ghost",
+          "keystone": "First Strike",
+          "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Nimbus Cloak · Gathering Storm",
           "core": [
             3146,
             3152,
@@ -4511,7 +4508,7 @@
           "runes": "Electrocute · Taste of Blood · Sixth Sense · Ultimate Hunter · Nimbus Cloak · Scorch",
           "core": [
             3152,
-            4645,
+            3157,
             3102,
             3041
           ],
@@ -4525,7 +4522,7 @@
           "shards": "Ability Haste · Adaptive · Tenacity"
         },
         "bottom": {
-          "summoners": "Flash + Barrier",
+          "summoners": "Flash + Cleanse",
           "keystone": "Lethal Tempo",
           "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Coup de Grace · Cash Back · Cosmic Insight",
           "core": [
@@ -4547,11 +4544,11 @@
       "counters": [
         {
           "c": "Cho'Gath",
-          "wr": 55.4
+          "wr": 54.6
         },
         {
           "c": "Sylas",
-          "wr": 54.2
+          "wr": 53.9
         },
         {
           "c": "Gangplank",
@@ -4563,11 +4560,11 @@
         },
         {
           "c": "Sion",
-          "wr": 53.5
+          "wr": 53.6
         },
         {
-          "c": "Kayle",
-          "wr": 52.8
+          "c": "Nasus",
+          "wr": 52.5
         }
       ]
     },
@@ -4588,38 +4585,38 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health Scaling",
+      "shards": "Adaptive · Adaptive · Health",
       "counters": [
         {
-          "c": "Sion",
-          "wr": 54.3
-        },
-        {
-          "c": "Naafiri",
-          "wr": 54
-        },
-        {
           "c": "Warwick",
-          "wr": 53.9
+          "wr": 54.4
+        },
+        {
+          "c": "Sion",
+          "wr": 54.2
         },
         {
           "c": "Shaco",
+          "wr": 54
+        },
+        {
+          "c": "Naafiri",
           "wr": 53.9
         },
         {
-          "c": "Nidalee",
-          "wr": 53.4
+          "c": "Dr. Mundo",
+          "wr": 53.6
         },
         {
-          "c": "Rengar",
-          "wr": 53.3
+          "c": "Nidalee",
+          "wr": 53.5
         }
       ]
     },
     "Kindred": {
       "summoners": "Flash + Smite",
       "keystone": "Lethal Tempo",
-      "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Last Stand · Sudden Impact · Relentless Hunter",
+      "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Last Stand · Sudden Impact · Relentless Hunter",
       "core": [
         3078,
         6676,
@@ -4636,11 +4633,11 @@
       "counters": [
         {
           "c": "Ivern",
-          "wr": 60.6
+          "wr": 59.6
         },
         {
           "c": "Rek'Sai",
-          "wr": 54.6
+          "wr": 54.5
         },
         {
           "c": "Zyra",
@@ -4648,15 +4645,15 @@
         },
         {
           "c": "Rammus",
-          "wr": 53.5
-        },
-        {
-          "c": "Gwen",
-          "wr": 52.9
+          "wr": 53.7
         },
         {
           "c": "Zaahen",
-          "wr": 52.4
+          "wr": 52.8
+        },
+        {
+          "c": "Wukong",
+          "wr": 51.7
         }
       ]
     },
@@ -4681,27 +4678,27 @@
       "counters": [
         {
           "c": "Warwick",
-          "wr": 57.3
+          "wr": 56.8
         },
         {
           "c": "Fiora",
-          "wr": 55.8
+          "wr": 55.9
         },
         {
           "c": "Singed",
-          "wr": 54.7
+          "wr": 54.8
         },
         {
           "c": "Kayle",
-          "wr": 54.6
+          "wr": 54.7
         },
         {
           "c": "Illaoi",
-          "wr": 53.5
+          "wr": 53.8
         },
         {
           "c": "Ornn",
-          "wr": 53.4
+          "wr": 53.2
         }
       ]
     },
@@ -4748,7 +4745,7 @@
           "keystone": "Press the Attack",
           "runes": "Press the Attack · Presence of Mind · Legend: Alacrity · Coup de Grace · Magical Footwear · Triple Tonic",
           "core": [
-            6655,
+            2510,
             4645,
             3041
           ],
@@ -4758,34 +4755,34 @@
             1056,
             2003
           ],
-          "skill": "W > E > Q",
+          "skill": "Q > E > W",
           "shards": "Adaptive · Move Speed · Health Scaling"
         }
       },
       "counters": [
         {
           "c": "Aurelion Sol",
-          "wr": 58.5
+          "wr": 57.9
         },
         {
           "c": "Katarina",
-          "wr": 56.3
+          "wr": 55.8
         },
         {
           "c": "Karthus",
-          "wr": 55.6
+          "wr": 54.9
         },
         {
           "c": "Viktor",
-          "wr": 54.3
+          "wr": 54.9
         },
         {
-          "c": "Vel'Koz",
-          "wr": 53.1
+          "c": "Xerath",
+          "wr": 54.6
         },
         {
-          "c": "Tristana",
-          "wr": 52
+          "c": "Kennen",
+          "wr": 54
         }
       ]
     },
@@ -4849,19 +4846,19 @@
       "counters": [
         {
           "c": "Naafiri",
-          "wr": 57.9
+          "wr": 58
         },
         {
           "c": "Vex",
-          "wr": 55.2
-        },
-        {
-          "c": "Diana",
-          "wr": 54.3
+          "wr": 55.1
         },
         {
           "c": "Malzahar",
-          "wr": 54.1
+          "wr": 54.2
+        },
+        {
+          "c": "Diana",
+          "wr": 53.9
         },
         {
           "c": "Akshan",
@@ -4869,7 +4866,7 @@
         },
         {
           "c": "Katarina",
-          "wr": 53.2
+          "wr": 52.9
         }
       ]
     },
@@ -4894,26 +4891,26 @@
       "counters": [
         {
           "c": "Ivern",
-          "wr": 55.3
+          "wr": 55.1
         },
         {
           "c": "Darius",
-          "wr": 54.4
+          "wr": 54.6
         },
         {
           "c": "Dr. Mundo",
-          "wr": 54.4
+          "wr": 54.3
         },
         {
           "c": "Gwen",
-          "wr": 53.9
-        },
-        {
-          "c": "Fiddlesticks",
-          "wr": 53.4
+          "wr": 53.7
         },
         {
           "c": "Zyra",
+          "wr": 53.5
+        },
+        {
+          "c": "Shaco",
           "wr": 53.4
         }
       ]
@@ -4923,12 +4920,12 @@
       "keystone": "Aftershock",
       "runes": "Aftershock · Font of Life · Second Wind · Overgrowth · Triumph · Legend: Haste",
       "core": [
-        3869,
+        3876,
         3190,
         2525,
         2524
       ],
-      "boots": 3009,
+      "boots": 3111,
       "starting": "World Atlas + Health Potion",
       "startingIds": [
         3865,
@@ -4939,11 +4936,11 @@
       "counters": [
         {
           "c": "Galio",
-          "wr": 54.3
+          "wr": 54
         },
         {
           "c": "Neeko",
-          "wr": 53.5
+          "wr": 53.4
         },
         {
           "c": "Taric",
@@ -4951,15 +4948,15 @@
         },
         {
           "c": "Elise",
-          "wr": 52.7
+          "wr": 52.8
         },
         {
           "c": "Zilean",
-          "wr": 52.4
+          "wr": 52.3
         },
         {
-          "c": "Soraka",
-          "wr": 51.9
+          "c": "Hwei",
+          "wr": 52.1
         }
       ]
     },
@@ -4981,35 +4978,35 @@
       "shards": "Ability Haste · Adaptive · Health Scaling",
       "counters": [
         {
+          "c": "Bel'Veth",
+          "wr": 54.8
+        },
+        {
           "c": "Kindred",
           "wr": 54.8
         },
         {
-          "c": "Bel'Veth",
-          "wr": 54.1
+          "c": "Nunu & Willump",
+          "wr": 53.9
         },
         {
           "c": "Elise",
-          "wr": 53.7
-        },
-        {
-          "c": "Nunu & Willump",
-          "wr": 53.4
+          "wr": 53.8
         },
         {
           "c": "Ivern",
-          "wr": 53
+          "wr": 53.1
         },
         {
-          "c": "Fizz",
-          "wr": 52.2
+          "c": "Zyra",
+          "wr": 52.1
         }
       ]
     },
     "Lissandra": {
       "summoners": "Flash + Ignite",
       "keystone": "Arcane Comet",
-      "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Second Wind · Overgrowth",
+      "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Cash Back · Cosmic Insight",
       "core": [
         3118,
         4645,
@@ -5027,7 +5024,7 @@
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Arcane Comet",
-          "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Second Wind · Overgrowth",
+          "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Cash Back · Cosmic Insight",
           "core": [
             3118,
             4645,
@@ -5065,27 +5062,27 @@
       "counters": [
         {
           "c": "Kog'Maw",
-          "wr": 55.9
+          "wr": 55.4
         },
         {
           "c": "Vex",
-          "wr": 53.7
+          "wr": 53.8
         },
         {
           "c": "Hwei",
-          "wr": 53.5
+          "wr": 53.3
         },
         {
           "c": "Ziggs",
-          "wr": 53.2
-        },
-        {
-          "c": "Vel'Koz",
-          "wr": 53.2
+          "wr": 53.1
         },
         {
           "c": "Lux",
-          "wr": 52.7
+          "wr": 53
+        },
+        {
+          "c": "Vel'Koz",
+          "wr": 52.8
         }
       ]
     },
@@ -5151,7 +5148,11 @@
       "counters": [
         {
           "c": "Gragas",
-          "wr": 56.5
+          "wr": 56.9
+        },
+        {
+          "c": "Gwen",
+          "wr": 55.4
         },
         {
           "c": "Galio",
@@ -5163,15 +5164,11 @@
         },
         {
           "c": "Riven",
-          "wr": 54.8
+          "wr": 55.1
         },
         {
           "c": "Katarina",
           "wr": 54.6
-        },
-        {
-          "c": "Naafiri",
-          "wr": 54.3
         }
       ]
     },
@@ -5197,27 +5194,27 @@
       "counters": [
         {
           "c": "Kog'Maw",
-          "wr": 56.9
+          "wr": 56.4
         },
         {
           "c": "Viktor",
-          "wr": 55.4
-        },
-        {
-          "c": "Katarina",
-          "wr": 55.2
+          "wr": 55.8
         },
         {
           "c": "Xerath",
-          "wr": 55
+          "wr": 55.3
+        },
+        {
+          "c": "Katarina",
+          "wr": 54.9
         },
         {
           "c": "Vladimir",
-          "wr": 54.8
+          "wr": 54.7
         },
         {
           "c": "Aurelion Sol",
-          "wr": 54.7
+          "wr": 54.4
         }
       ]
     },
@@ -5242,11 +5239,11 @@
       "counters": [
         {
           "c": "Vel'Koz",
-          "wr": 54.8
+          "wr": 54.9
         },
         {
           "c": "Amumu",
-          "wr": 54.7
+          "wr": 54.6
         },
         {
           "c": "Rell",
@@ -5261,15 +5258,15 @@
           "wr": 52.6
         },
         {
-          "c": "Braum",
-          "wr": 52.2
+          "c": "Blitzcrank",
+          "wr": 52.1
         }
       ]
     },
     "Lux": {
       "summoners": "Flash + Heal",
       "keystone": "Dark Harvest",
-      "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Ultimate Hunter · Biscuit Delivery · Cosmic Insight",
+      "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Ultimate Hunter · Magical Footwear · Cosmic Insight",
       "core": [
         3871,
         6655,
@@ -5288,7 +5285,7 @@
         "support": {
           "summoners": "Flash + Heal",
           "keystone": "Dark Harvest",
-          "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Ultimate Hunter · Biscuit Delivery · Cosmic Insight",
+          "runes": "Dark Harvest · Cheap Shot · Grisly Mementos · Ultimate Hunter · Magical Footwear · Cosmic Insight",
           "core": [
             3871,
             6655,
@@ -5320,7 +5317,7 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Ability Haste · Move Speed · Tenacity"
+          "shards": "Ability Haste · Adaptive · Tenacity"
         },
         "bottom": {
           "summoners": "Flash + Heal",
@@ -5338,21 +5335,21 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Attack Speed · Adaptive · Tenacity"
+          "shards": "Attack Speed · Move Speed · Tenacity"
         }
       },
       "counters": [
         {
           "c": "Taric",
-          "wr": 59.8
+          "wr": 59.4
         },
         {
           "c": "Hwei",
-          "wr": 57.4
+          "wr": 58.3
         },
         {
           "c": "Elise",
-          "wr": 56
+          "wr": 55.5
         },
         {
           "c": "Rell",
@@ -5360,11 +5357,11 @@
         },
         {
           "c": "Maokai",
-          "wr": 54.6
+          "wr": 54.5
         },
         {
-          "c": "Vel'Koz",
-          "wr": 54.2
+          "c": "Zilean",
+          "wr": 54.5
         }
       ]
     },
@@ -5390,27 +5387,27 @@
       "counters": [
         {
           "c": "Swain",
-          "wr": 57.7
-        },
-        {
-          "c": "Lissandra",
-          "wr": 57.5
+          "wr": 57.1
         },
         {
           "c": "Ryze",
-          "wr": 56.1
+          "wr": 57
+        },
+        {
+          "c": "Lissandra",
+          "wr": 56.7
         },
         {
           "c": "Cho'Gath",
-          "wr": 55.9
+          "wr": 56
         },
         {
           "c": "Shen",
-          "wr": 55
+          "wr": 55.5
         },
         {
-          "c": "Maokai",
-          "wr": 54.6
+          "c": "Ornn",
+          "wr": 55
         }
       ]
     },
@@ -5422,6 +5419,7 @@
         2503,
         3116,
         3157,
+        3089,
         3135
       ],
       "boots": 3020,
@@ -5441,6 +5439,7 @@
             2503,
             3116,
             3157,
+            3089,
             3135
           ],
           "boots": 3020,
@@ -5455,11 +5454,10 @@
         "top": {
           "summoners": "Flash + Ghost",
           "keystone": "Deathfire Touch",
-          "runes": "Deathfire Touch · Axiom Arcanist · Absolute Focus · Gathering Storm · Cash Back · Approach Velocity",
+          "runes": "Deathfire Touch · Axiom Arcanist · Absolute Focus · Scorch · Magical Footwear · Cosmic Insight",
           "core": [
             2503,
-            3116,
-            3089,
+            6653,
             4645,
             3157
           ],
@@ -5476,27 +5474,27 @@
       "counters": [
         {
           "c": "Annie",
-          "wr": 58.3
-        },
-        {
-          "c": "Sion",
-          "wr": 56.6
+          "wr": 58.1
         },
         {
           "c": "Talon",
-          "wr": 56.6
+          "wr": 56.7
         },
         {
           "c": "Vel'Koz",
           "wr": 56.3
         },
         {
-          "c": "Locke",
-          "wr": 55.6
+          "c": "Sion",
+          "wr": 56.2
         },
         {
           "c": "Aurora",
-          "wr": 55.5
+          "wr": 55.8
+        },
+        {
+          "c": "Katarina",
+          "wr": 55.4
         }
       ]
     },
@@ -5516,7 +5514,7 @@
         3865,
         2003
       ],
-      "skill": "Q > E > W",
+      "skill": "Q > W > E",
       "shards": "Attack Speed · Move Speed · Health",
       "lanes": {
         "support": {
@@ -5535,7 +5533,7 @@
             3865,
             2003
           ],
-          "skill": "Q > E > W",
+          "skill": "Q > W > E",
           "shards": "Attack Speed · Move Speed · Health"
         },
         "top": {
@@ -5547,7 +5545,7 @@
             3119,
             4005,
             3075,
-            6665
+            3110
           ],
           "boots": 3047,
           "starting": "Tear of the Goddess + Health Potion",
@@ -5556,7 +5554,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Ability Haste · Move Speed · Tenacity"
+          "shards": "Ability Haste · Move Speed · Health"
         },
         "jungle": {
           "summoners": "Flash + Smite",
@@ -5564,10 +5562,10 @@
           "runes": "Aftershock · Font of Life · Conditioning · Overgrowth · Legend: Haste · Cut Down",
           "core": [
             6653,
-            4005,
             2502,
-            2525,
-            3143
+            4005,
+            3075,
+            2525
           ],
           "boots": 3158,
           "starting": "Mosstomper Seedling",
@@ -5581,15 +5579,15 @@
       "counters": [
         {
           "c": "Taric",
-          "wr": 55.2
-        },
-        {
-          "c": "Senna",
-          "wr": 52.7
+          "wr": 55
         },
         {
           "c": "Morgana",
-          "wr": 52.6
+          "wr": 53
+        },
+        {
+          "c": "Senna",
+          "wr": 52.4
         },
         {
           "c": "Braum",
@@ -5625,27 +5623,27 @@
       "counters": [
         {
           "c": "Rammus",
-          "wr": 56.4
+          "wr": 56.1
         },
         {
           "c": "Zac",
-          "wr": 55.5
+          "wr": 55.7
         },
         {
           "c": "Gragas",
-          "wr": 55.3
-        },
-        {
-          "c": "Elise",
           "wr": 55.1
         },
         {
+          "c": "Elise",
+          "wr": 54.6
+        },
+        {
           "c": "Rek'Sai",
-          "wr": 54
+          "wr": 54.3
         },
         {
           "c": "Shaco",
-          "wr": 53.9
+          "wr": 54.1
         }
       ]
     },
@@ -5709,15 +5707,15 @@
       "counters": [
         {
           "c": "Irelia",
-          "wr": 59.3
+          "wr": 59.9
         },
         {
           "c": "Xerath",
-          "wr": 59.2
+          "wr": 58.9
         },
         {
           "c": "Qiyana",
-          "wr": 57.4
+          "wr": 57.9
         },
         {
           "c": "Fizz",
@@ -5725,11 +5723,11 @@
         },
         {
           "c": "Orianna",
-          "wr": 56.1
+          "wr": 56
         },
         {
           "c": "Taliyah",
-          "wr": 55.9
+          "wr": 55.6
         }
       ]
     },
@@ -5740,8 +5738,7 @@
       "core": [
         3870,
         3504,
-        2065,
-        3109
+        2065
       ],
       "boots": 3158,
       "starting": "World Atlas + Health Potion",
@@ -5754,27 +5751,27 @@
       "counters": [
         {
           "c": "Hwei",
-          "wr": 56.8
+          "wr": 56.9
         },
         {
           "c": "Taric",
-          "wr": 55.9
-        },
-        {
-          "c": "Shen",
-          "wr": 54.4
+          "wr": 55.5
         },
         {
           "c": "Blitzcrank",
           "wr": 53.8
         },
         {
-          "c": "Vel'Koz",
+          "c": "Shen",
           "wr": 53.7
         },
         {
+          "c": "Vel'Koz",
+          "wr": 53.5
+        },
+        {
           "c": "Braum",
-          "wr": 53.3
+          "wr": 53.5
         }
       ]
     },
@@ -5798,28 +5795,28 @@
       "shards": "Adaptive · Adaptive · Health",
       "counters": [
         {
-          "c": "Vel'Koz",
-          "wr": 58.8
-        },
-        {
           "c": "Mel",
           "wr": 58.7
         },
         {
-          "c": "Ziggs",
-          "wr": 55.1
-        },
-        {
-          "c": "Viktor",
-          "wr": 55.1
-        },
-        {
-          "c": "Hwei",
-          "wr": 54.9
+          "c": "Vel'Koz",
+          "wr": 58.6
         },
         {
           "c": "Veigar",
-          "wr": 54.7
+          "wr": 55
+        },
+        {
+          "c": "Ziggs",
+          "wr": 54.8
+        },
+        {
+          "c": "Hwei",
+          "wr": 54.6
+        },
+        {
+          "c": "Yasuo",
+          "wr": 54.2
         }
       ]
     },
@@ -5845,27 +5842,27 @@
       "counters": [
         {
           "c": "Anivia",
-          "wr": 61.1
-        },
-        {
-          "c": "Warwick",
-          "wr": 56.1
+          "wr": 60.4
         },
         {
           "c": "Heimerdinger",
-          "wr": 55.7
+          "wr": 56.6
         },
         {
-          "c": "Zed",
-          "wr": 55.5
+          "c": "Warwick",
+          "wr": 56
         },
         {
           "c": "Lissandra",
-          "wr": 55.3
+          "wr": 55.8
         },
         {
-          "c": "Gwen",
-          "wr": 55
+          "c": "Zed",
+          "wr": 55.8
+        },
+        {
+          "c": "Fiora",
+          "wr": 54.9
         }
       ]
     },
@@ -5885,7 +5882,7 @@
         3865,
         2003
       ],
-      "skill": "Q > E > W",
+      "skill": "E > Q > W",
       "shards": "Ability Haste · Move Speed · Tenacity",
       "lanes": {
         "support": {
@@ -5904,7 +5901,7 @@
             3865,
             2003
           ],
-          "skill": "Q > E > W",
+          "skill": "E > Q > W",
           "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "middle": {
@@ -5930,27 +5927,27 @@
       "counters": [
         {
           "c": "Shaco",
-          "wr": 57
+          "wr": 56.6
         },
         {
           "c": "Taric",
-          "wr": 56.9
+          "wr": 56
         },
         {
           "c": "Janna",
-          "wr": 55.1
-        },
-        {
-          "c": "Milio",
-          "wr": 54.9
+          "wr": 55.5
         },
         {
           "c": "Elise",
-          "wr": 54
+          "wr": 54.7
         },
         {
-          "c": "Zyra",
-          "wr": 53.7
+          "c": "Milio",
+          "wr": 54.6
+        },
+        {
+          "c": "Rell",
+          "wr": 53.9
         }
       ]
     },
@@ -5997,7 +5994,7 @@
           "core": [
             6692,
             6694,
-            6333,
+            3814,
             3026,
             3156
           ],
@@ -6008,33 +6005,33 @@
             2031
           ],
           "skill": "Q > W > E",
-          "shards": "Attack Speed · Adaptive · Health Scaling"
+          "shards": "Adaptive · Adaptive · Health"
         }
       },
       "counters": [
         {
           "c": "Rek'Sai",
-          "wr": 55.8
+          "wr": 56
         },
         {
           "c": "Hecarim",
-          "wr": 55.7
-        },
-        {
-          "c": "Skarner",
-          "wr": 55.5
+          "wr": 55.8
         },
         {
           "c": "Nunu & Willump",
-          "wr": 55
+          "wr": 55.4
+        },
+        {
+          "c": "Skarner",
+          "wr": 55.3
         },
         {
           "c": "Sion",
-          "wr": 54.4
+          "wr": 54.6
         },
         {
-          "c": "Diana",
-          "wr": 54.2
+          "c": "Lillia",
+          "wr": 54.3
         }
       ]
     },
@@ -6045,8 +6042,7 @@
       "core": [
         3870,
         6616,
-        2065,
-        3504
+        2065
       ],
       "boots": 3158,
       "starting": "World Atlas + Health Potion",
@@ -6059,27 +6055,27 @@
       "counters": [
         {
           "c": "Amumu",
-          "wr": 55.3
+          "wr": 55.8
         },
         {
           "c": "Galio",
-          "wr": 52.5
-        },
-        {
-          "c": "Blitzcrank",
-          "wr": 51.8
+          "wr": 52.4
         },
         {
           "c": "Camille",
-          "wr": 51.7
+          "wr": 51.9
+        },
+        {
+          "c": "Blitzcrank",
+          "wr": 51.9
         },
         {
           "c": "Zyra",
-          "wr": 51.6
+          "wr": 51.9
         },
         {
           "c": "Braum",
-          "wr": 51.5
+          "wr": 51.6
         }
       ]
     },
@@ -6092,7 +6088,7 @@
         3110,
         3742
       ],
-      "boots": 3158,
+      "boots": 3047,
       "starting": "Doran's Helm + Health Potion",
       "startingIds": [
         1120,
@@ -6110,7 +6106,7 @@
             3110,
             3742
           ],
-          "boots": 3158,
+          "boots": 3047,
           "starting": "Doran's Helm + Health Potion",
           "startingIds": [
             1120,
@@ -6142,27 +6138,27 @@
       "counters": [
         {
           "c": "Sylas",
-          "wr": 56.6
+          "wr": 56.8
         },
         {
           "c": "Tahm Kench",
-          "wr": 56.4
+          "wr": 55.7
         },
         {
           "c": "Urgot",
-          "wr": 55.9
+          "wr": 55.4
         },
         {
           "c": "Anivia",
-          "wr": 55.5
+          "wr": 55.2
         },
         {
           "c": "Aatrox",
-          "wr": 53.8
+          "wr": 54.1
         },
         {
           "c": "Yone",
-          "wr": 53.8
+          "wr": 53.6
         }
       ]
     },
@@ -6195,18 +6191,18 @@
         },
         {
           "c": "Renata Glasc",
-          "wr": 55.5
+          "wr": 55.4
         },
         {
-          "c": "Galio",
-          "wr": 54.7
+          "c": "Amumu",
+          "wr": 54.8
         },
         {
           "c": "Alistar",
-          "wr": 54.4
+          "wr": 54.5
         },
         {
-          "c": "Braum",
+          "c": "Galio",
           "wr": 54.4
         }
       ]
@@ -6219,8 +6215,7 @@
         3869,
         3152,
         4005,
-        4646,
-        3157
+        4646
       ],
       "boots": 3158,
       "starting": "World Atlas + Health Potion",
@@ -6239,8 +6234,7 @@
             3869,
             3152,
             4005,
-            4646,
-            3157
+            4646
           ],
           "boots": 3158,
           "starting": "World Atlas + Health Potion",
@@ -6273,27 +6267,27 @@
       "counters": [
         {
           "c": "Pyke",
-          "wr": 53.7
+          "wr": 53.6
         },
         {
           "c": "Nami",
-          "wr": 52.8
-        },
-        {
-          "c": "Karma",
-          "wr": 52.3
+          "wr": 53
         },
         {
           "c": "Maokai",
-          "wr": 51.9
+          "wr": 52.5
         },
         {
-          "c": "Rell",
-          "wr": 51.7
+          "c": "Karma",
+          "wr": 52.2
         },
         {
           "c": "Senna",
-          "wr": 51.5
+          "wr": 51.8
+        },
+        {
+          "c": "Janna",
+          "wr": 51.6
         }
       ]
     },
@@ -6306,7 +6300,7 @@
         3152,
         3041
       ],
-      "boots": 3158,
+      "boots": 3020,
       "starting": "Scorchclaw Pup + Health Potion",
       "startingIds": [
         1101,
@@ -6317,27 +6311,27 @@
       "counters": [
         {
           "c": "Ivern",
-          "wr": 55.4
+          "wr": 55.5
         },
         {
           "c": "Sejuani",
-          "wr": 55.2
-        },
-        {
-          "c": "Locke",
-          "wr": 54.4
+          "wr": 55.5
         },
         {
           "c": "Rek'Sai",
-          "wr": 54.2
+          "wr": 55
+        },
+        {
+          "c": "Locke",
+          "wr": 54.1
+        },
+        {
+          "c": "Rammus",
+          "wr": 52.9
         },
         {
           "c": "Sion",
           "wr": 52.8
-        },
-        {
-          "c": "Nunu & Willump",
-          "wr": 52.2
         }
       ]
     },
@@ -6361,28 +6355,28 @@
       "shards": "Adaptive · Adaptive · Tenacity",
       "counters": [
         {
-          "c": "Ashe",
-          "wr": 55.5
-        },
-        {
           "c": "Corki",
-          "wr": 55.1
-        },
-        {
-          "c": "Xayah",
           "wr": 55
         },
         {
+          "c": "Xayah",
+          "wr": 54.9
+        },
+        {
+          "c": "Ashe",
+          "wr": 54.3
+        },
+        {
           "c": "Jinx",
-          "wr": 53.6
+          "wr": 53.7
         },
         {
           "c": "Jhin",
           "wr": 53.2
         },
         {
-          "c": "Kog'Maw",
-          "wr": 51.5
+          "c": "Smolder",
+          "wr": 51.9
         }
       ]
     },
@@ -6405,24 +6399,24 @@
       "shards": "Attack Speed · Adaptive · Tenacity",
       "counters": [
         {
-          "c": "Rammus",
+          "c": "Quinn",
+          "wr": 54.8
+        },
+        {
+          "c": "Malphite",
           "wr": 54.6
         },
         {
-          "c": "Quinn",
-          "wr": 54.5
+          "c": "Kindred",
+          "wr": 54.1
         },
         {
           "c": "Skarner",
-          "wr": 54.2
+          "wr": 54.1
         },
         {
-          "c": "Kindred",
-          "wr": 54
-        },
-        {
-          "c": "Ekko",
-          "wr": 53.7
+          "c": "Rammus",
+          "wr": 53.8
         },
         {
           "c": "Darius",
@@ -6432,8 +6426,8 @@
     },
     "Nunu & Willump": {
       "summoners": "Flash + Smite",
-      "keystone": "First Strike",
-      "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Triumph · Legend: Haste",
+      "keystone": "Aftershock",
+      "runes": "Aftershock · Font of Life · Conditioning · Revitalize · Triumph · Legend: Haste",
       "core": [
         6653,
         3742,
@@ -6450,8 +6444,8 @@
       "lanes": {
         "jungle": {
           "summoners": "Flash + Smite",
-          "keystone": "First Strike",
-          "runes": "First Strike · Cash Back · Triple Tonic · Cosmic Insight · Triumph · Legend: Haste",
+          "keystone": "Aftershock",
+          "runes": "Aftershock · Font of Life · Conditioning · Revitalize · Triumph · Legend: Haste",
           "core": [
             6653,
             3742,
@@ -6490,27 +6484,27 @@
       "counters": [
         {
           "c": "Aatrox",
-          "wr": 58
-        },
-        {
-          "c": "Skarner",
-          "wr": 53.8
+          "wr": 58.2
         },
         {
           "c": "Zyra",
-          "wr": 53.3
+          "wr": 53.9
         },
         {
-          "c": "Gwen",
-          "wr": 53.2
+          "c": "Skarner",
+          "wr": 53.5
         },
         {
           "c": "Briar",
+          "wr": 53.4
+        },
+        {
+          "c": "Gwen",
           "wr": 53.1
         },
         {
           "c": "Rek'Sai",
-          "wr": 52
+          "wr": 52.1
         }
       ]
     },
@@ -6574,23 +6568,23 @@
       "counters": [
         {
           "c": "Tryndamere",
-          "wr": 55.1
+          "wr": 54.9
         },
         {
           "c": "Kled",
-          "wr": 54.6
+          "wr": 54.5
         },
         {
           "c": "Vladimir",
-          "wr": 54.4
+          "wr": 54.1
         },
         {
           "c": "Gwen",
-          "wr": 53.7
+          "wr": 54
         },
         {
           "c": "Zed",
-          "wr": 52.5
+          "wr": 53
         },
         {
           "c": "Anivia",
@@ -6618,27 +6612,27 @@
       "counters": [
         {
           "c": "Gragas",
-          "wr": 56
+          "wr": 57.1
         },
         {
           "c": "Gwen",
-          "wr": 55.7
-        },
-        {
-          "c": "Vex",
-          "wr": 54.2
+          "wr": 55
         },
         {
           "c": "Talon",
-          "wr": 54
+          "wr": 54.1
         },
         {
           "c": "LeBlanc",
           "wr": 54
         },
         {
-          "c": "Locke",
-          "wr": 53.8
+          "c": "Vex",
+          "wr": 54
+        },
+        {
+          "c": "Fizz",
+          "wr": 53.7
         }
       ]
     },
@@ -6650,7 +6644,6 @@
         3068,
         2502,
         3109,
-        3075,
         6665
       ],
       "boots": 3047,
@@ -6664,15 +6657,15 @@
       "counters": [
         {
           "c": "Zac",
-          "wr": 58.6
+          "wr": 59.2
         },
         {
           "c": "Vladimir",
-          "wr": 54.1
+          "wr": 54.3
         },
         {
           "c": "Fiora",
-          "wr": 54
+          "wr": 53.9
         },
         {
           "c": "Singed",
@@ -6680,11 +6673,11 @@
         },
         {
           "c": "Poppy",
-          "wr": 53.2
+          "wr": 52.7
         },
         {
-          "c": "Swain",
-          "wr": 52.6
+          "c": "Wukong",
+          "wr": 52.3
         }
       ]
     },
@@ -6696,7 +6689,6 @@
         6692,
         3071,
         3814,
-        3036,
         6333
       ],
       "boots": 3111,
@@ -6716,7 +6708,6 @@
             6692,
             3071,
             3814,
-            3036,
             6333
           ],
           "boots": 3111,
@@ -6737,7 +6728,7 @@
             6333,
             3026
           ],
-          "boots": 3111,
+          "boots": 3047,
           "starting": "Scorchclaw Pup + Health Potion",
           "startingIds": [
             1101,
@@ -6749,7 +6740,7 @@
         "middle": {
           "summoners": "Flash + Ignite",
           "keystone": "Electrocute",
-          "runes": "Electrocute · Sudden Impact · Sixth Sense · Treasure Hunter · Biscuit Delivery · Cosmic Insight",
+          "runes": "Electrocute · Sudden Impact · Sixth Sense · Treasure Hunter · Triumph · Legend: Haste",
           "core": [
             3142,
             6699,
@@ -6774,42 +6765,43 @@
             3877,
             3179,
             6610,
-            6699
+            6699,
+            3026
           ],
-          "boots": 3009,
+          "boots": 3047,
           "starting": "World Atlas + Health Potion",
           "startingIds": [
             3865,
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Tenacity"
+          "shards": "Adaptive · Move Speed · Tenacity"
         }
       },
       "counters": [
         {
-          "c": "Malphite",
-          "wr": 54.6
-        },
-        {
-          "c": "Vladimir",
-          "wr": 54
+          "c": "Zac",
+          "wr": 56
         },
         {
           "c": "Anivia",
-          "wr": 54
+          "wr": 54.9
         },
         {
-          "c": "Tryndamere",
+          "c": "Malphite",
+          "wr": 54.5
+        },
+        {
+          "c": "Vladimir",
           "wr": 53.8
         },
         {
           "c": "Sion",
-          "wr": 53.8
+          "wr": 53.7
         },
         {
           "c": "Yorick",
-          "wr": 53.3
+          "wr": 53.4
         }
       ]
     },
@@ -6821,7 +6813,6 @@
         3876,
         3742,
         2525,
-        3190,
         2524
       ],
       "boots": 3009,
@@ -6841,7 +6832,6 @@
             3876,
             3742,
             2525,
-            3190,
             2524
           ],
           "boots": 3009,
@@ -6875,12 +6865,11 @@
         },
         "jungle": {
           "summoners": "Flash + Smite",
-          "keystone": "Electrocute",
-          "runes": "Electrocute · Sudden Impact · Sixth Sense · Treasure Hunter · Triumph · Legend: Haste",
+          "keystone": "Aftershock",
+          "runes": "Aftershock · Shield Bash · Bone Plating · Overgrowth · Triumph · Legend: Haste",
           "core": [
             6610,
             3742,
-            6665,
             4401,
             2525
           ],
@@ -6896,8 +6885,12 @@
       },
       "counters": [
         {
+          "c": "Taric",
+          "wr": 57.1
+        },
+        {
           "c": "Braum",
-          "wr": 54.9
+          "wr": 55
         },
         {
           "c": "Sona",
@@ -6905,19 +6898,15 @@
         },
         {
           "c": "Tahm Kench",
-          "wr": 53.8
+          "wr": 54.6
         },
         {
-          "c": "Blitzcrank",
-          "wr": 53.2
+          "c": "Xerath",
+          "wr": 53.9
         },
         {
           "c": "Janna",
-          "wr": 52.6
-        },
-        {
-          "c": "Zilean",
-          "wr": 52.2
+          "wr": 53.5
         }
       ]
     },
@@ -6943,11 +6932,11 @@
       "counters": [
         {
           "c": "Amumu",
-          "wr": 59.2
+          "wr": 58
         },
         {
           "c": "Elise",
-          "wr": 57.4
+          "wr": 57.5
         },
         {
           "c": "Poppy",
@@ -6955,15 +6944,15 @@
         },
         {
           "c": "Maokai",
-          "wr": 53.8
+          "wr": 53.7
         },
         {
           "c": "Thresh",
-          "wr": 52.9
+          "wr": 52.6
         },
         {
           "c": "Renata Glasc",
-          "wr": 52.5
+          "wr": 52.6
         }
       ]
     },
@@ -7020,14 +7009,14 @@
             1055,
             2003
           ],
-          "skill": "Q > E > W",
+          "skill": "Q > W > E",
           "shards": "Adaptive · Adaptive · Health"
         }
       },
       "counters": [
         {
           "c": "Rammus",
-          "wr": 58.7
+          "wr": 58.6
         },
         {
           "c": "Warwick",
@@ -7035,24 +7024,24 @@
         },
         {
           "c": "Karthus",
-          "wr": 55.6
-        },
-        {
-          "c": "Sion",
-          "wr": 55.3
-        },
-        {
-          "c": "Darius",
-          "wr": 55.3
+          "wr": 56.3
         },
         {
           "c": "Rek'Sai",
           "wr": 55.2
+        },
+        {
+          "c": "Sion",
+          "wr": 55.2
+        },
+        {
+          "c": "Skarner",
+          "wr": 54.8
         }
       ]
     },
     "Quinn": {
-      "summoners": "Flash + Exhaust",
+      "summoners": "Flash + Ignite",
       "keystone": "Electrocute",
       "runes": "Electrocute · Sudden Impact · Grisly Mementos · Treasure Hunter · Nimbus Cloak · Celerity",
       "core": [
@@ -7068,11 +7057,11 @@
         1036,
         2031
       ],
-      "skill": "W > E > Q",
+      "skill": "W > Q > E",
       "shards": "Adaptive · Adaptive · Tenacity",
       "lanes": {
         "top": {
-          "summoners": "Flash + Exhaust",
+          "summoners": "Flash + Ignite",
           "keystone": "Electrocute",
           "runes": "Electrocute · Sudden Impact · Grisly Mementos · Treasure Hunter · Nimbus Cloak · Celerity",
           "core": [
@@ -7088,7 +7077,7 @@
             1036,
             2031
           ],
-          "skill": "W > E > Q",
+          "skill": "W > Q > E",
           "shards": "Adaptive · Adaptive · Tenacity"
         },
         "jungle": {
@@ -7117,49 +7106,48 @@
           "core": [
             6698,
             3814,
-            3036,
             6676,
             6673
           ],
           "boots": 3009,
-          "starting": "Doran's Bow + Health Potion",
+          "starting": "Doran's Blade + Health Potion",
           "startingIds": [
-            1086,
+            1055,
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Adaptive · Adaptive · Health Scaling"
+          "shards": "Attack Speed · Adaptive · Health"
         }
       },
       "counters": [
         {
           "c": "Kayle",
-          "wr": 54.9
+          "wr": 56.1
         },
         {
           "c": "Olaf",
-          "wr": 54.7
+          "wr": 54.4
         },
         {
           "c": "Kennen",
-          "wr": 53.9
+          "wr": 54.2
+        },
+        {
+          "c": "Ornn",
+          "wr": 54.1
         },
         {
           "c": "Malphite",
           "wr": 53.6
         },
         {
-          "c": "Ornn",
-          "wr": 53.6
-        },
-        {
           "c": "Pantheon",
-          "wr": 53.2
+          "wr": 53.3
         }
       ]
     },
     "Rakan": {
-      "summoners": "Flash + Heal",
+      "summoners": "Flash + Exhaust",
       "keystone": "Electrocute",
       "runes": "Electrocute · Sudden Impact · Deep Ward · Ultimate Hunter · Magical Footwear · Jack Of All Trades",
       "core": [
@@ -7179,27 +7167,27 @@
       "counters": [
         {
           "c": "Taric",
-          "wr": 57.8
+          "wr": 57.1
         },
         {
           "c": "Galio",
-          "wr": 55.5
-        },
-        {
-          "c": "Senna",
-          "wr": 53.8
+          "wr": 54.8
         },
         {
           "c": "Maokai",
           "wr": 53.8
         },
         {
-          "c": "Zilean",
-          "wr": 53.7
+          "c": "Senna",
+          "wr": 53.8
         },
         {
-          "c": "Poppy",
-          "wr": 53.6
+          "c": "Hwei",
+          "wr": 53.8
+        },
+        {
+          "c": "Rell",
+          "wr": 53.8
         }
       ]
     },
@@ -7223,27 +7211,27 @@
       "counters": [
         {
           "c": "Sion",
-          "wr": 55
-        },
-        {
-          "c": "Trundle",
-          "wr": 54.6
+          "wr": 55.1
         },
         {
           "c": "Lillia",
-          "wr": 54.3
+          "wr": 53.9
         },
         {
           "c": "Jarvan IV",
           "wr": 53.9
         },
         {
-          "c": "Diana",
+          "c": "Trundle",
           "wr": 53.9
         },
         {
-          "c": "Sejuani",
-          "wr": 53.4
+          "c": "Udyr",
+          "wr": 53.1
+        },
+        {
+          "c": "Diana",
+          "wr": 53
         }
       ]
     },
@@ -7258,9 +7246,9 @@
         3026,
         3053
       ],
-      "starting": "Gustwalker Hatchling",
+      "starting": "Scorchclaw Pup",
       "startingIds": [
-        1102
+        1101
       ],
       "skill": "E > Q > W",
       "shards": "Adaptive · Adaptive · Tenacity",
@@ -7276,9 +7264,9 @@
             3026,
             3053
           ],
-          "starting": "Gustwalker Hatchling",
+          "starting": "Scorchclaw Pup",
           "startingIds": [
-            1102
+            1101
           ],
           "skill": "E > Q > W",
           "shards": "Adaptive · Adaptive · Tenacity"
@@ -7286,7 +7274,7 @@
         "top": {
           "summoners": "Flash + Teleport",
           "keystone": "Grasp of the Undying",
-          "runes": "Grasp of the Undying · Demolish · Bone Plating · Overgrowth · Cash Back · Biscuit Delivery",
+          "runes": "Grasp of the Undying · Demolish · Bone Plating · Revitalize · Cash Back · Biscuit Delivery",
           "core": [
             3748,
             3161,
@@ -7299,33 +7287,33 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Attack Speed · Move Speed · Health"
+          "shards": "Adaptive · Move Speed · Health"
         }
       },
       "counters": [
         {
           "c": "Sejuani",
-          "wr": 52.4
-        },
-        {
-          "c": "Aatrox",
-          "wr": 52.2
-        },
-        {
-          "c": "Taliyah",
-          "wr": 52.1
+          "wr": 52.8
         },
         {
           "c": "Skarner",
-          "wr": 51.2
+          "wr": 51.4
         },
         {
-          "c": "Fiddlesticks",
+          "c": "Taliyah",
+          "wr": 51.3
+        },
+        {
+          "c": "Pantheon",
           "wr": 51
         },
         {
-          "c": "Lillia",
-          "wr": 50.6
+          "c": "Aatrox",
+          "wr": 50.9
+        },
+        {
+          "c": "Fiddlesticks",
+          "wr": 50.8
         }
       ]
     },
@@ -7350,32 +7338,32 @@
       "counters": [
         {
           "c": "Zilean",
-          "wr": 52.4
+          "wr": 52.7
+        },
+        {
+          "c": "Poppy",
+          "wr": 51.6
         },
         {
           "c": "Nami",
           "wr": 51.4
         },
         {
-          "c": "Poppy",
-          "wr": 51.4
-        },
-        {
           "c": "Janna",
-          "wr": 51.4
+          "wr": 51.3
         },
         {
           "c": "Alistar",
-          "wr": 50.8
+          "wr": 50.9
         },
         {
           "c": "Soraka",
-          "wr": 50.7
+          "wr": 50.8
         }
       ]
     },
     "Renata Glasc": {
-      "summoners": "Flash + Ignite",
+      "summoners": "Flash + Heal",
       "keystone": "Guardian",
       "runes": "Guardian · Font of Life · Bone Plating · Revitalize · Magical Footwear · Cosmic Insight",
       "core": [
@@ -7396,27 +7384,27 @@
       "counters": [
         {
           "c": "Zyra",
-          "wr": 56.1
+          "wr": 55.5
         },
         {
           "c": "Soraka",
-          "wr": 54.5
-        },
-        {
-          "c": "Milio",
-          "wr": 53.8
+          "wr": 55.1
         },
         {
           "c": "Poppy",
-          "wr": 53.6
+          "wr": 54.2
+        },
+        {
+          "c": "Milio",
+          "wr": 53.9
         },
         {
           "c": "Vel'Koz",
-          "wr": 53.1
+          "wr": 52.4
         },
         {
           "c": "Senna",
-          "wr": 52.1
+          "wr": 52
         }
       ]
     },
@@ -7431,37 +7419,37 @@
         3026
       ],
       "boots": 3047,
-      "starting": "Doran's Helm + Health Potion",
+      "starting": "Doran's Blade + Health Potion",
       "startingIds": [
-        1120,
+        1055,
         2003
       ],
       "skill": "W > Q > E",
       "shards": "Adaptive · Adaptive · Tenacity",
       "counters": [
         {
-          "c": "Warwick",
-          "wr": 57.5
+          "c": "Cho'Gath",
+          "wr": 57.4
         },
         {
-          "c": "Cho'Gath",
-          "wr": 57.2
+          "c": "Warwick",
+          "wr": 57.1
         },
         {
           "c": "Kayle",
-          "wr": 55.5
+          "wr": 55.4
         },
         {
           "c": "Illaoi",
-          "wr": 55.1
+          "wr": 55.2
         },
         {
-          "c": "Anivia",
-          "wr": 55.1
+          "c": "Lissandra",
+          "wr": 55.2
         },
         {
-          "c": "Trundle",
-          "wr": 54.8
+          "c": "Vayne",
+          "wr": 54.7
         }
       ]
     },
@@ -7485,11 +7473,7 @@
       "counters": [
         {
           "c": "Trundle",
-          "wr": 58.1
-        },
-        {
-          "c": "Malphite",
-          "wr": 57.9
+          "wr": 59.4
         },
         {
           "c": "Sion",
@@ -7500,12 +7484,16 @@
           "wr": 57.3
         },
         {
-          "c": "Hecarim",
-          "wr": 56.1
+          "c": "Malphite",
+          "wr": 57.1
         },
         {
           "c": "Amumu",
-          "wr": 56
+          "wr": 56.7
+        },
+        {
+          "c": "Hecarim",
+          "wr": 56.5
         }
       ]
     },
@@ -7572,28 +7560,28 @@
       },
       "counters": [
         {
-          "c": "Kennen",
-          "wr": 57.2
+          "c": "Quinn",
+          "wr": 57.4
         },
         {
-          "c": "Quinn",
-          "wr": 56.9
+          "c": "Kennen",
+          "wr": 57
         },
         {
           "c": "Poppy",
-          "wr": 55.4
+          "wr": 55.1
         },
         {
           "c": "Vayne",
-          "wr": 54.7
+          "wr": 54.8
         },
         {
-          "c": "Tryndamere",
-          "wr": 54.5
+          "c": "Aurora",
+          "wr": 54.6
         },
         {
           "c": "Olaf",
-          "wr": 54.1
+          "wr": 54.2
         }
       ]
     },
@@ -7657,27 +7645,27 @@
       "counters": [
         {
           "c": "Kayle",
-          "wr": 57.3
+          "wr": 57.6
         },
         {
           "c": "Akali",
           "wr": 55.5
         },
         {
+          "c": "Warwick",
+          "wr": 55.4
+        },
+        {
           "c": "Yone",
-          "wr": 55.2
+          "wr": 55.3
         },
         {
           "c": "Irelia",
           "wr": 54.7
         },
         {
-          "c": "Warwick",
-          "wr": 54.7
-        },
-        {
           "c": "Gwen",
-          "wr": 54.3
+          "wr": 54.1
         }
       ]
     },
@@ -7689,7 +7677,7 @@
         6657,
         3003,
         3089,
-        2522
+        3157
       ],
       "boots": 3020,
       "starting": "Tear of the Goddess + Health Potion",
@@ -7708,7 +7696,7 @@
             6657,
             3003,
             3089,
-            2522
+            3157
           ],
           "boots": 3020,
           "starting": "Tear of the Goddess + Health Potion",
@@ -7743,26 +7731,26 @@
       "counters": [
         {
           "c": "Hwei",
-          "wr": 56.3
-        },
-        {
-          "c": "Naafiri",
-          "wr": 55.2
-        },
-        {
-          "c": "Vel'Koz",
-          "wr": 55.2
+          "wr": 56.2
         },
         {
           "c": "Gwen",
-          "wr": 54.9
+          "wr": 55.8
+        },
+        {
+          "c": "Naafiri",
+          "wr": 55.6
+        },
+        {
+          "c": "Vel'Koz",
+          "wr": 55
         },
         {
           "c": "Fizz",
           "wr": 54.8
         },
         {
-          "c": "Aurelion Sol",
+          "c": "Galio",
           "wr": 53.8
         }
       ]
@@ -7784,27 +7772,27 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health Scaling",
+      "shards": "Attack Speed · Adaptive · Health Scaling",
       "counters": [
         {
           "c": "Veigar",
-          "wr": 62
+          "wr": 60
         },
         {
           "c": "Taliyah",
-          "wr": 59.3
+          "wr": 58.8
         },
         {
           "c": "Hwei",
-          "wr": 57.7
+          "wr": 57.8
         },
         {
           "c": "Vladimir",
-          "wr": 57.1
+          "wr": 56.8
         },
         {
           "c": "Viktor",
-          "wr": 56.3
+          "wr": 56.4
         },
         {
           "c": "Swain",
@@ -7823,7 +7811,7 @@
         3075,
         3143
       ],
-      "boots": 3047,
+      "boots": 3111,
       "starting": "Scorchclaw Pup + Health Potion",
       "startingIds": [
         1101,
@@ -7843,7 +7831,7 @@
             3075,
             3143
           ],
-          "boots": 3047,
+          "boots": 3111,
           "starting": "Scorchclaw Pup + Health Potion",
           "startingIds": [
             1101,
@@ -7876,26 +7864,26 @@
       "counters": [
         {
           "c": "Trundle",
-          "wr": 59.1
-        },
-        {
-          "c": "Sion",
-          "wr": 55.3
+          "wr": 58
         },
         {
           "c": "Gwen",
-          "wr": 55.3
+          "wr": 56.1
+        },
+        {
+          "c": "Sion",
+          "wr": 55.5
         },
         {
           "c": "Ivern",
-          "wr": 54.4
+          "wr": 54.6
         },
         {
-          "c": "Zac",
+          "c": "Lillia",
           "wr": 54
         },
         {
-          "c": "Diana",
+          "c": "Zac",
           "wr": 53.5
         }
       ]
@@ -7908,7 +7896,7 @@
         3877,
         3071,
         3814,
-        6609,
+        3094,
         3026
       ],
       "boots": 3009,
@@ -7922,23 +7910,23 @@
       "counters": [
         {
           "c": "Hwei",
-          "wr": 54.2
-        },
-        {
-          "c": "Elise",
-          "wr": 52.9
+          "wr": 53.2
         },
         {
           "c": "LeBlanc",
-          "wr": 52.7
+          "wr": 52.4
+        },
+        {
+          "c": "Elise",
+          "wr": 52.3
         },
         {
           "c": "Vel'Koz",
-          "wr": 51.3
+          "wr": 51.4
         },
         {
           "c": "Pyke",
-          "wr": 51.1
+          "wr": 51.2
         },
         {
           "c": "Thresh",
@@ -8010,11 +7998,11 @@
       "counters": [
         {
           "c": "Hwei",
-          "wr": 56
+          "wr": 56.2
         },
         {
           "c": "Taric",
-          "wr": 55.1
+          "wr": 54.7
         },
         {
           "c": "Vel'Koz",
@@ -8030,7 +8018,7 @@
         },
         {
           "c": "Pyke",
-          "wr": 53
+          "wr": 52.9
         }
       ]
     },
@@ -8055,26 +8043,26 @@
       "counters": [
         {
           "c": "Aurora",
-          "wr": 58.6
+          "wr": 59.1
+        },
+        {
+          "c": "Anivia",
+          "wr": 56.1
         },
         {
           "c": "Vayne",
           "wr": 56
         },
         {
-          "c": "Anivia",
-          "wr": 55.6
+          "c": "Singed",
+          "wr": 55.4
         },
         {
           "c": "Riven",
-          "wr": 55.2
+          "wr": 55
         },
         {
-          "c": "Singed",
-          "wr": 55.2
-        },
-        {
-          "c": "Kayle",
+          "c": "Quinn",
           "wr": 55
         }
       ]
@@ -8088,7 +8076,7 @@
         6653,
         4005,
         4645,
-        3089
+        3026
       ],
       "boots": 3158,
       "starting": "Scorchclaw Pup",
@@ -8107,7 +8095,7 @@
             6653,
             4005,
             4645,
-            3089
+            3026
           ],
           "boots": 3158,
           "starting": "Scorchclaw Pup",
@@ -8124,7 +8112,7 @@
           "core": [
             3877,
             3179,
-            3142,
+            4005,
             6653,
             3137
           ],
@@ -8141,27 +8129,27 @@
       "counters": [
         {
           "c": "Ambessa",
-          "wr": 56.2
+          "wr": 56
         },
         {
           "c": "Nunu & Willump",
-          "wr": 53.9
+          "wr": 54
+        },
+        {
+          "c": "Sejuani",
+          "wr": 53.8
         },
         {
           "c": "Sion",
           "wr": 53.7
         },
         {
-          "c": "Sejuani",
-          "wr": 53.5
-        },
-        {
           "c": "Lillia",
-          "wr": 52.7
+          "wr": 52.8
         },
         {
           "c": "Bel'Veth",
-          "wr": 52.6
+          "wr": 52
         }
       ]
     },
@@ -8228,34 +8216,34 @@
       "counters": [
         {
           "c": "Quinn",
-          "wr": 59.7
+          "wr": 59.3
         },
         {
           "c": "Kayle",
-          "wr": 53.5
+          "wr": 53.1
+        },
+        {
+          "c": "Singed",
+          "wr": 52.4
         },
         {
           "c": "Tryndamere",
-          "wr": 52.8
+          "wr": 52.2
         },
         {
           "c": "Riven",
-          "wr": 52.5
+          "wr": 52.1
         },
         {
           "c": "Zaahen",
-          "wr": 52.1
-        },
-        {
-          "c": "Sett",
-          "wr": 52.1
+          "wr": 52
         }
       ]
     },
     "Shyvana": {
       "summoners": "Flash + Smite",
       "keystone": "Conqueror",
-      "runes": "Conqueror · Triumph · Legend: Alacrity · Coup de Grace · Triple Tonic · Jack Of All Trades",
+      "runes": "Conqueror · Triumph · Legend: Haste · Coup de Grace · Triple Tonic · Jack Of All Trades",
       "core": [
         3078,
         3161,
@@ -8273,34 +8261,34 @@
       "counters": [
         {
           "c": "Sylas",
-          "wr": 57.2
+          "wr": 57.7
         },
         {
           "c": "Udyr",
-          "wr": 55.4
+          "wr": 55.7
         },
         {
           "c": "Nunu & Willump",
-          "wr": 55.2
+          "wr": 55.3
+        },
+        {
+          "c": "Evelynn",
+          "wr": 54.1
         },
         {
           "c": "Kha'Zix",
           "wr": 54
         },
         {
-          "c": "Rek'Sai",
-          "wr": 53.6
-        },
-        {
-          "c": "Bel'Veth",
-          "wr": 53.5
+          "c": "Sion",
+          "wr": 53.4
         }
       ]
     },
     "Singed": {
       "summoners": "Flash + Ignite",
       "keystone": "Deathfire Touch",
-      "runes": "Deathfire Touch · Nimbus Cloak · Celerity · Gathering Storm · Demolish · Conditioning",
+      "runes": "Deathfire Touch · Nimbus Cloak · Celerity · Gathering Storm · Conditioning · Overgrowth",
       "core": [
         6653,
         3116,
@@ -8320,7 +8308,7 @@
         "top": {
           "summoners": "Flash + Ignite",
           "keystone": "Deathfire Touch",
-          "runes": "Deathfire Touch · Nimbus Cloak · Celerity · Gathering Storm · Demolish · Conditioning",
+          "runes": "Deathfire Touch · Nimbus Cloak · Celerity · Gathering Storm · Conditioning · Overgrowth",
           "core": [
             6653,
             3116,
@@ -8347,38 +8335,39 @@
             3041
           ],
           "boots": 3009,
-          "starting": "Doran's Ring",
+          "starting": "Dark Seal + Refillable Potion",
           "startingIds": [
-            1056
+            1082,
+            2031
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Health Scaling · Health"
+          "shards": "Adaptive · Health Scaling · Health Scaling"
         }
       },
       "counters": [
         {
           "c": "Urgot",
-          "wr": 58
+          "wr": 57.8
         },
         {
           "c": "Kayle",
-          "wr": 55.2
+          "wr": 55.4
         },
         {
           "c": "Quinn",
-          "wr": 54.2
+          "wr": 54.4
         },
         {
           "c": "Gangplank",
-          "wr": 53.4
+          "wr": 53.2
         },
         {
           "c": "Kennen",
-          "wr": 52.6
+          "wr": 52.2
         },
         {
           "c": "Ryze",
-          "wr": 52.2
+          "wr": 52.1
         }
       ]
     },
@@ -8393,9 +8382,10 @@
         3748,
         2501
       ],
-      "starting": "Scorchclaw Pup",
+      "starting": "Scorchclaw Pup + Health Potion",
       "startingIds": [
-        1101
+        1101,
+        2003
       ],
       "skill": "Q > W > E",
       "shards": "Ability Haste · Health Scaling · Tenacity",
@@ -8411,9 +8401,10 @@
             3748,
             2501
           ],
-          "starting": "Scorchclaw Pup",
+          "starting": "Scorchclaw Pup + Health Potion",
           "startingIds": [
-            1101
+            1101,
+            2003
           ],
           "skill": "Q > W > E",
           "shards": "Ability Haste · Health Scaling · Tenacity"
@@ -8441,11 +8432,15 @@
       "counters": [
         {
           "c": "Lillia",
-          "wr": 56
+          "wr": 55.9
         },
         {
           "c": "Zac",
-          "wr": 53.7
+          "wr": 53.6
+        },
+        {
+          "c": "Fizz",
+          "wr": 53.3
         },
         {
           "c": "Zaahen",
@@ -8453,14 +8448,10 @@
         },
         {
           "c": "Ivern",
-          "wr": 51.6
+          "wr": 51.5
         },
         {
           "c": "Bel'Veth",
-          "wr": 51.2
-        },
-        {
-          "c": "Taliyah",
           "wr": 51.2
         }
       ]
@@ -8483,22 +8474,22 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Adaptive · Adaptive · Health",
+      "shards": "Adaptive · Adaptive · Health Scaling",
       "counters": [
         {
           "c": "Aurelion Sol",
-          "wr": 55.7
-        },
-        {
-          "c": "Zeri",
-          "wr": 53.5
+          "wr": 55.9
         },
         {
           "c": "Viktor",
-          "wr": 53.3
+          "wr": 53.9
         },
         {
-          "c": "Kog'Maw",
+          "c": "Zeri",
+          "wr": 53.7
+        },
+        {
+          "c": "Ashe",
           "wr": 53
         },
         {
@@ -8506,8 +8497,8 @@
           "wr": 52.8
         },
         {
-          "c": "Ashe",
-          "wr": 52.6
+          "c": "Kog'Maw",
+          "wr": 52.7
         }
       ]
     },
@@ -8565,18 +8556,18 @@
             3070,
             2003
           ],
-          "skill": "Q > E > W",
+          "skill": "W > Q > E",
           "shards": "Ability Haste · Health Scaling · Tenacity"
         },
         "support": {
           "summoners": "Flash + Ignite",
           "keystone": "Hail of Blades",
-          "runes": "Hail of Blades · Taste of Blood · Sixth Sense · Treasure Hunter · Magical Footwear · Jack Of All Trades",
+          "runes": "Hail of Blades · Taste of Blood · Sixth Sense · Relentless Hunter · Magical Footwear · Jack Of All Trades",
           "core": [
             3877,
             3748,
             3742,
-            2525,
+            3050,
             3190
           ],
           "starting": "World Atlas + Health Potion",
@@ -8590,24 +8581,24 @@
       },
       "counters": [
         {
-          "c": "Zyra",
+          "c": "Udyr",
           "wr": 56.5
         },
         {
-          "c": "Udyr",
-          "wr": 56.4
+          "c": "Zyra",
+          "wr": 56.3
         },
         {
           "c": "Elise",
-          "wr": 55.9
+          "wr": 55.1
         },
         {
           "c": "Zed",
-          "wr": 55
+          "wr": 54.9
         },
         {
           "c": "Lillia",
-          "wr": 54.8
+          "wr": 54.6
         },
         {
           "c": "Sion",
@@ -8636,28 +8627,28 @@
       "shards": "Adaptive · Move Speed · Health Scaling",
       "counters": [
         {
-          "c": "Xerath",
-          "wr": 55.3
-        },
-        {
           "c": "Vel'Koz",
-          "wr": 55.1
+          "wr": 55.4
         },
         {
           "c": "Lux",
-          "wr": 55.1
+          "wr": 55.3
+        },
+        {
+          "c": "Xerath",
+          "wr": 55
         },
         {
           "c": "Mel",
-          "wr": 54.6
+          "wr": 54.4
         },
         {
           "c": "Viktor",
-          "wr": 54.1
+          "wr": 54
         },
         {
           "c": "Aurelion Sol",
-          "wr": 53.2
+          "wr": 53
         }
       ]
     },
@@ -8667,7 +8658,7 @@
       "runes": "Summon Aery · Manaflow Band · Celerity · Gathering Storm · Magical Footwear · Jack Of All Trades",
       "core": [
         3877,
-        6620,
+        3003,
         6616,
         3041
       ],
@@ -8678,31 +8669,31 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Ability Haste · Move Speed · Health",
+      "shards": "Adaptive · Move Speed · Health",
       "counters": [
         {
           "c": "Rell",
           "wr": 53.9
         },
         {
-          "c": "Galio",
-          "wr": 53.9
+          "c": "Blitzcrank",
+          "wr": 53.8
         },
         {
-          "c": "Blitzcrank",
-          "wr": 53.6
+          "c": "Galio",
+          "wr": 53.3
         },
         {
           "c": "Maokai",
           "wr": 52.4
         },
         {
-          "c": "Taric",
+          "c": "Amumu",
           "wr": 51.6
         },
         {
-          "c": "Amumu",
-          "wr": 51.5
+          "c": "Swain",
+          "wr": 51.6
         }
       ]
     },
@@ -8727,23 +8718,23 @@
       "shards": "Ability Haste · Move Speed · Tenacity",
       "counters": [
         {
+          "c": "Elise",
+          "wr": 52.2
+        },
+        {
+          "c": "Senna",
+          "wr": 51.8
+        },
+        {
           "c": "Nami",
           "wr": 51.6
         },
         {
+          "c": "Taric",
+          "wr": 51.5
+        },
+        {
           "c": "Neeko",
-          "wr": 51.5
-        },
-        {
-          "c": "Senna",
-          "wr": 51.5
-        },
-        {
-          "c": "Galio",
-          "wr": 51.5
-        },
-        {
-          "c": "Elise",
           "wr": 51.3
         },
         {
@@ -8769,7 +8760,7 @@
         3865,
         2003
       ],
-      "skill": "Q > E > W",
+      "skill": "Q > W > E",
       "shards": "Ability Haste · Move Speed · Tenacity",
       "lanes": {
         "support": {
@@ -8789,7 +8780,7 @@
             3865,
             2003
           ],
-          "skill": "Q > E > W",
+          "skill": "Q > W > E",
           "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "top": {
@@ -8814,7 +8805,7 @@
         "middle": {
           "summoners": "Flash + Exhaust",
           "keystone": "Summon Aery",
-          "runes": "Summon Aery · Axiom Arcanist · Transcendence · Scorch · Triumph · Cut Down",
+          "runes": "Summon Aery · Axiom Arcanist · Transcendence · Scorch · Legend: Haste · Cut Down",
           "core": [
             2503,
             3116,
@@ -8855,27 +8846,27 @@
       "counters": [
         {
           "c": "Senna",
-          "wr": 56.7
+          "wr": 56.5
         },
         {
           "c": "Zilean",
           "wr": 56.2
         },
         {
-          "c": "Zyra",
-          "wr": 55.5
-        },
-        {
           "c": "Camille",
-          "wr": 55.5
+          "wr": 55.7
         },
         {
-          "c": "Renata Glasc",
+          "c": "Nami",
           "wr": 55.4
         },
         {
-          "c": "Janna",
-          "wr": 55.3
+          "c": "Karma",
+          "wr": 55.2
+        },
+        {
+          "c": "Zyra",
+          "wr": 55.2
         }
       ]
     },
@@ -8895,7 +8886,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Health Scaling",
+      "shards": "Adaptive · Adaptive · Health",
       "lanes": {
         "middle": {
           "summoners": "Flash + Ignite",
@@ -8913,7 +8904,7 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health Scaling"
+          "shards": "Adaptive · Adaptive · Health"
         },
         "jungle": {
           "summoners": "Flash + Smite",
@@ -8936,27 +8927,27 @@
       "counters": [
         {
           "c": "Riven",
-          "wr": 57.9
+          "wr": 57.7
         },
         {
           "c": "Gwen",
-          "wr": 55.9
+          "wr": 56.4
         },
         {
-          "c": "Aurelion Sol",
+          "c": "Taliyah",
           "wr": 55.4
         },
         {
           "c": "Vex",
-          "wr": 55.3
+          "wr": 55.4
         },
         {
-          "c": "Taliyah",
+          "c": "Swain",
+          "wr": 55.2
+        },
+        {
+          "c": "Aurelion Sol",
           "wr": 55.1
-        },
-        {
-          "c": "Ziggs",
-          "wr": 54.8
         }
       ]
     },
@@ -9000,8 +8991,8 @@
         },
         "bottom": {
           "summoners": "Flash + Ghost",
-          "keystone": "First Strike",
-          "runes": "First Strike · Cash Back · Triple Tonic · Jack Of All Trades · Legend: Haste · Cut Down",
+          "keystone": "Arcane Comet",
+          "runes": "Arcane Comet · Manaflow Band · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
           "core": [
             6655,
             4646,
@@ -9026,23 +9017,23 @@
         },
         {
           "c": "Gwen",
-          "wr": 57.1
-        },
-        {
-          "c": "Aurelion Sol",
-          "wr": 56.6
+          "wr": 57.9
         },
         {
           "c": "Fizz",
           "wr": 56.6
         },
         {
-          "c": "Swain",
-          "wr": 55.9
+          "c": "Aurelion Sol",
+          "wr": 56.2
         },
         {
           "c": "Locke",
-          "wr": 55.8
+          "wr": 56.1
+        },
+        {
+          "c": "Swain",
+          "wr": 55.9
         }
       ]
     },
@@ -9054,8 +9045,7 @@
         3869,
         3084,
         2510,
-        2502,
-        3065
+        2502
       ],
       "boots": 3009,
       "starting": "World Atlas + Health Potion",
@@ -9074,8 +9064,7 @@
             3869,
             3084,
             2510,
-            2502,
-            3065
+            2502
           ],
           "boots": 3009,
           "starting": "World Atlas + Health Potion",
@@ -9093,8 +9082,7 @@
           "core": [
             3084,
             2510,
-            4633,
-            6665
+            4633
           ],
           "boots": 3047,
           "starting": "Doran's Ring + Health Potion",
@@ -9109,15 +9097,15 @@
       "counters": [
         {
           "c": "Braum",
-          "wr": 57.5
+          "wr": 57.4
         },
         {
           "c": "Rakan",
-          "wr": 57.3
+          "wr": 57.1
         },
         {
           "c": "Senna",
-          "wr": 55.7
+          "wr": 56.1
         },
         {
           "c": "Morgana",
@@ -9128,8 +9116,8 @@
           "wr": 54
         },
         {
-          "c": "Zyra",
-          "wr": 53.7
+          "c": "Galio",
+          "wr": 54
         }
       ]
     },
@@ -9189,9 +9177,9 @@
           "shards": "Adaptive · Adaptive · Health"
         },
         "bottom": {
-          "summoners": "Flash + Barrier",
-          "keystone": "Stormraider's Surge",
-          "runes": "Stormraider's Surge · Manaflow Band · Celerity · Scorch · Cash Back · Triple Tonic",
+          "summoners": "Flash + Cleanse",
+          "keystone": "Summon Aery",
+          "runes": "Summon Aery · Manaflow Band · Transcendence · Scorch · Legend: Haste · Coup de Grace",
           "core": [
             2503,
             4645,
@@ -9212,11 +9200,11 @@
       "counters": [
         {
           "c": "Rammus",
-          "wr": 56.1
+          "wr": 56.3
         },
         {
           "c": "Dr. Mundo",
-          "wr": 54
+          "wr": 54.3
         },
         {
           "c": "Evelynn",
@@ -9224,15 +9212,15 @@
         },
         {
           "c": "Locke",
-          "wr": 53.6
+          "wr": 53.1
         },
         {
           "c": "Master Yi",
-          "wr": 53.2
+          "wr": 52.9
         },
         {
           "c": "Lillia",
-          "wr": 53.1
+          "wr": 52.8
         }
       ]
     },
@@ -9298,27 +9286,27 @@
       "counters": [
         {
           "c": "Rek'Sai",
-          "wr": 54.4
+          "wr": 54.3
         },
         {
           "c": "Amumu",
-          "wr": 53.5
-        },
-        {
-          "c": "Nidalee",
-          "wr": 53.3
-        },
-        {
-          "c": "Sion",
-          "wr": 53.2
+          "wr": 53.4
         },
         {
           "c": "Rammus",
-          "wr": 52.8
+          "wr": 53.4
         },
         {
-          "c": "Zyra",
-          "wr": 52.4
+          "c": "Sion",
+          "wr": 53.3
+        },
+        {
+          "c": "Nidalee",
+          "wr": 53.2
+        },
+        {
+          "c": "Quinn",
+          "wr": 52.5
         }
       ]
     },
@@ -9329,9 +9317,8 @@
       "core": [
         3876,
         3190,
-        3110,
-        3119,
-        3050
+        3050,
+        2524
       ],
       "boots": 3111,
       "starting": "World Atlas + Health Potion",
@@ -9340,23 +9327,23 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Move Speed · Health",
+      "shards": "Ability Haste · Move Speed · Health",
       "counters": [
         {
           "c": "Swain",
-          "wr": 56.8
-        },
-        {
-          "c": "Senna",
-          "wr": 52.7
-        },
-        {
-          "c": "Lulu",
-          "wr": 52.4
+          "wr": 57.5
         },
         {
           "c": "Zilean",
-          "wr": 52.3
+          "wr": 52.4
+        },
+        {
+          "c": "Senna",
+          "wr": 52.2
+        },
+        {
+          "c": "Lulu",
+          "wr": 51.7
         },
         {
           "c": "Vel'Koz",
@@ -9364,7 +9351,7 @@
         },
         {
           "c": "Janna",
-          "wr": 50.1
+          "wr": 50.6
         }
       ]
     },
@@ -9378,7 +9365,7 @@
         3089,
         4645
       ],
-      "boots": 3008,
+      "boots": 3047,
       "starting": "Dark Seal + Refillable Potion",
       "startingIds": [
         1082,
@@ -9397,7 +9384,7 @@
             3089,
             4645
           ],
-          "boots": 3008,
+          "boots": 3047,
           "starting": "Dark Seal + Refillable Potion",
           "startingIds": [
             1082,
@@ -9417,9 +9404,10 @@
             3135,
             4645
           ],
-          "starting": "Mosstomper Seedling",
+          "starting": "Mosstomper Seedling + Health Potion",
           "startingIds": [
-            1103
+            1103,
+            2003
           ],
           "skill": "E > W > Q",
           "shards": "Attack Speed · Adaptive · Health Scaling"
@@ -9428,26 +9416,26 @@
       "counters": [
         {
           "c": "Zed",
-          "wr": 55.1
+          "wr": 54.8
         },
         {
           "c": "Sion",
-          "wr": 54.9
+          "wr": 54.8
         },
         {
           "c": "Anivia",
-          "wr": 54.3
+          "wr": 54.8
         },
         {
           "c": "Akali",
-          "wr": 53.9
-        },
-        {
-          "c": "Ryze",
-          "wr": 53.5
+          "wr": 54.2
         },
         {
           "c": "Yasuo",
+          "wr": 53.6
+        },
+        {
+          "c": "Irelia",
           "wr": 53.5
         }
       ]
@@ -9469,19 +9457,19 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Attack Speed · Move Speed · Health",
+      "shards": "Ability Haste · Move Speed · Health",
       "counters": [
         {
           "c": "Taric",
-          "wr": 53.5
+          "wr": 53.6
         },
         {
           "c": "Neeko",
-          "wr": 53.1
+          "wr": 53.2
         },
         {
           "c": "Rell",
-          "wr": 52.8
+          "wr": 52.7
         },
         {
           "c": "Alistar",
@@ -9489,7 +9477,7 @@
         },
         {
           "c": "Vel'Koz",
-          "wr": 51.5
+          "wr": 51.6
         },
         {
           "c": "Braum",
@@ -9498,14 +9486,13 @@
       ]
     },
     "Tristana": {
-      "summoners": "Flash + Barrier",
+      "summoners": "Flash + Cleanse",
       "keystone": "Lethal Tempo",
       "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Cash Back · Triple Tonic",
       "core": [
         3032,
         3031,
         3072,
-        2523,
         3036
       ],
       "boots": 3006,
@@ -9518,14 +9505,13 @@
       "shards": "Attack Speed · Adaptive · Health",
       "lanes": {
         "bottom": {
-          "summoners": "Flash + Barrier",
+          "summoners": "Flash + Cleanse",
           "keystone": "Lethal Tempo",
           "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Cash Back · Triple Tonic",
           "core": [
             3032,
             3031,
             3072,
-            2523,
             3036
           ],
           "boots": 3006,
@@ -9555,40 +9541,40 @@
             2003
           ],
           "skill": "E > Q > W",
-          "shards": "Attack Speed · Adaptive · Health Scaling"
+          "shards": "Attack Speed · Adaptive · Health"
         }
       },
       "counters": [
         {
           "c": "Vladimir",
-          "wr": 56.2
-        },
-        {
-          "c": "Vel'Koz",
-          "wr": 54.8
+          "wr": 56.6
         },
         {
           "c": "Xerath",
+          "wr": 55.2
+        },
+        {
+          "c": "Vel'Koz",
           "wr": 54.6
         },
         {
           "c": "Karthus",
-          "wr": 54.3
+          "wr": 54
         },
         {
           "c": "Hwei",
-          "wr": 53.7
+          "wr": 53.8
         },
         {
-          "c": "Sivir",
-          "wr": 53.2
+          "c": "Mel",
+          "wr": 53.8
         }
       ]
     },
     "Trundle": {
       "summoners": "Flash + Ignite",
       "keystone": "Lethal Tempo",
-      "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Cut Down · Second Wind · Overgrowth",
+      "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Cut Down · Bone Plating · Overgrowth",
       "core": [
         3074,
         3078,
@@ -9596,18 +9582,18 @@
         6333
       ],
       "boots": 3047,
-      "starting": "Doran's Blade + Health Potion",
+      "starting": "Doran's Bow + Health Potion",
       "startingIds": [
-        1055,
+        1086,
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Adaptive · Move Speed · Tenacity",
+      "shards": "Attack Speed · Move Speed · Tenacity",
       "lanes": {
         "top": {
           "summoners": "Flash + Ignite",
           "keystone": "Lethal Tempo",
-          "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Cut Down · Second Wind · Overgrowth",
+          "runes": "Lethal Tempo · Triumph · Legend: Alacrity · Cut Down · Bone Plating · Overgrowth",
           "core": [
             3074,
             3078,
@@ -9615,13 +9601,13 @@
             6333
           ],
           "boots": 3047,
-          "starting": "Doran's Blade + Health Potion",
+          "starting": "Doran's Bow + Health Potion",
           "startingIds": [
-            1055,
+            1086,
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Adaptive · Move Speed · Tenacity"
+          "shards": "Attack Speed · Move Speed · Tenacity"
         },
         "jungle": {
           "summoners": "Flash + Smite",
@@ -9647,27 +9633,27 @@
       "counters": [
         {
           "c": "Gragas",
-          "wr": 57.8
-        },
-        {
-          "c": "Teemo",
-          "wr": 56.4
-        },
-        {
-          "c": "Jax",
-          "wr": 56.2
-        },
-        {
-          "c": "Singed",
-          "wr": 56
+          "wr": 58
         },
         {
           "c": "Kayle",
+          "wr": 56.5
+        },
+        {
+          "c": "Teemo",
+          "wr": 56.2
+        },
+        {
+          "c": "Jax",
+          "wr": 56
+        },
+        {
+          "c": "Kennen",
           "wr": 55.9
         },
         {
           "c": "Vayne",
-          "wr": 55.8
+          "wr": 55.6
         }
       ]
     },
@@ -9735,34 +9721,34 @@
       "counters": [
         {
           "c": "Poppy",
-          "wr": 56.7
+          "wr": 56.8
         },
         {
           "c": "Quinn",
-          "wr": 56.6
+          "wr": 56.1
         },
         {
           "c": "Malphite",
-          "wr": 55.8
-        },
-        {
-          "c": "Warwick",
           "wr": 55.6
         },
         {
           "c": "Gragas",
-          "wr": 55.6
+          "wr": 55.5
+        },
+        {
+          "c": "Anivia",
+          "wr": 54.8
         },
         {
           "c": "Vayne",
-          "wr": 54.6
+          "wr": 54.8
         }
       ]
     },
     "Twisted Fate": {
       "summoners": "Flash + Ignite",
       "keystone": "Arcane Comet",
-      "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Demolish · Second Wind",
+      "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Triple Tonic · Jack Of All Trades",
       "core": [
         6657,
         3100,
@@ -9779,26 +9765,26 @@
       "counters": [
         {
           "c": "Gwen",
-          "wr": 60.1
+          "wr": 59.9
         },
         {
           "c": "Naafiri",
-          "wr": 54.7
-        },
-        {
-          "c": "Jayce",
-          "wr": 53.5
+          "wr": 54.5
         },
         {
           "c": "Riven",
-          "wr": 53.4
-        },
-        {
-          "c": "Kog'Maw",
-          "wr": 53.1
+          "wr": 53.5
         },
         {
           "c": "Vel'Koz",
+          "wr": 53.2
+        },
+        {
+          "c": "Jayce",
+          "wr": 53
+        },
+        {
+          "c": "Swain",
           "wr": 53
         }
       ]
@@ -9806,7 +9792,7 @@
     "Twitch": {
       "summoners": "Flash + Barrier",
       "keystone": "Press the Attack",
-      "runes": "Press the Attack · Triumph · Legend: Alacrity · Coup de Grace · Absolute Focus · Gathering Storm",
+      "runes": "Press the Attack · Triumph · Legend: Alacrity · Coup de Grace · Sudden Impact · Treasure Hunter",
       "core": [
         6676,
         2512,
@@ -9825,19 +9811,19 @@
       "counters": [
         {
           "c": "Katarina",
-          "wr": 58.7
+          "wr": 58.3
         },
         {
           "c": "Syndra",
-          "wr": 58.2
+          "wr": 57.9
         },
         {
           "c": "Yasuo",
-          "wr": 55.6
+          "wr": 55.8
         },
         {
           "c": "Aurelion Sol",
-          "wr": 54
+          "wr": 54.1
         },
         {
           "c": "Viktor",
@@ -9845,14 +9831,14 @@
         },
         {
           "c": "Vel'Koz",
-          "wr": 53
+          "wr": 53.2
         }
       ]
     },
     "Udyr": {
       "summoners": "Flash + Smite",
-      "keystone": "Press the Attack",
-      "runes": "Press the Attack · Triumph · Legend: Haste · Coup de Grace · Magical Footwear · Approach Velocity",
+      "keystone": "Stormraider's Surge",
+      "runes": "Stormraider's Surge · Nimbus Cloak · Celerity · Waterwalking · Triumph · Legend: Haste",
       "core": [
         3161,
         3073,
@@ -9871,8 +9857,8 @@
       "lanes": {
         "jungle": {
           "summoners": "Flash + Smite",
-          "keystone": "Press the Attack",
-          "runes": "Press the Attack · Triumph · Legend: Haste · Coup de Grace · Magical Footwear · Approach Velocity",
+          "keystone": "Stormraider's Surge",
+          "runes": "Stormraider's Surge · Nimbus Cloak · Celerity · Waterwalking · Triumph · Legend: Haste",
           "core": [
             3161,
             3073,
@@ -9905,40 +9891,40 @@
           "startingIds": [
             1056
           ],
-          "shards": "Adaptive · Adaptive · Tenacity"
+          "shards": "Adaptive · Health Scaling · Tenacity"
         }
       },
       "counters": [
         {
           "c": "Ivern",
-          "wr": 55.8
-        },
-        {
-          "c": "Sejuani",
-          "wr": 54.4
-        },
-        {
-          "c": "Rek'Sai",
-          "wr": 54
+          "wr": 55.9
         },
         {
           "c": "Elise",
-          "wr": 53.7
+          "wr": 54.6
         },
         {
-          "c": "Kha'Zix",
-          "wr": 52.7
+          "c": "Sejuani",
+          "wr": 54.2
         },
         {
-          "c": "Sion",
-          "wr": 52.4
+          "c": "Rek'Sai",
+          "wr": 53.9
+        },
+        {
+          "c": "Zac",
+          "wr": 53.1
+        },
+        {
+          "c": "Jarvan IV",
+          "wr": 52.6
         }
       ]
     },
     "Urgot": {
       "summoners": "Flash + Ghost",
       "keystone": "Press the Attack",
-      "runes": "Press the Attack · Absorb Life · Legend: Bloodline · Cut Down · Magical Footwear · Triple Tonic",
+      "runes": "Press the Attack · Absorb Life · Legend: Bloodline · Cut Down · Magical Footwear · Cosmic Insight",
       "core": [
         3071,
         3053,
@@ -9957,27 +9943,27 @@
       "counters": [
         {
           "c": "Illaoi",
-          "wr": 54.9
-        },
-        {
-          "c": "Kayle",
-          "wr": 53.8
+          "wr": 54.3
         },
         {
           "c": "Olaf",
-          "wr": 53.6
+          "wr": 53.9
+        },
+        {
+          "c": "Kayle",
+          "wr": 53.5
         },
         {
           "c": "Trundle",
-          "wr": 53.4
+          "wr": 53
         },
         {
           "c": "Malphite",
-          "wr": 53.3
+          "wr": 52.8
         },
         {
           "c": "Shen",
-          "wr": 51.9
+          "wr": 51.8
         }
       ]
     },
@@ -9990,12 +9976,12 @@
         3124,
         3085,
         3053,
-        3036
+        3026
       ],
       "boots": 3008,
-      "starting": "Doran's Helm + Health Potion",
+      "starting": "Doran's Bow + Health Potion",
       "startingIds": [
-        1120,
+        1086,
         2003
       ],
       "skill": "Q > W > E",
@@ -10010,12 +9996,12 @@
             3124,
             3085,
             3053,
-            3036
+            3026
           ],
           "boots": 3008,
-          "starting": "Doran's Helm + Health Potion",
+          "starting": "Doran's Bow + Health Potion",
           "startingIds": [
-            1120,
+            1086,
             2003
           ],
           "skill": "Q > W > E",
@@ -10032,24 +10018,24 @@
             3053,
             3036
           ],
-          "boots": 3008,
+          "boots": 3047,
           "starting": "Doran's Helm + Health Potion",
           "startingIds": [
             1120,
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Attack Speed · Adaptive · Tenacity"
+          "shards": "Attack Speed · Health Scaling · Tenacity"
         }
       },
       "counters": [
         {
           "c": "Aurelion Sol",
-          "wr": 58.5
+          "wr": 59.8
         },
         {
           "c": "Vel'Koz",
-          "wr": 56.9
+          "wr": 57.4
         },
         {
           "c": "Xerath",
@@ -10057,15 +10043,15 @@
         },
         {
           "c": "Karthus",
-          "wr": 54.7
+          "wr": 54.8
         },
         {
           "c": "Lux",
-          "wr": 54.3
+          "wr": 54.1
         },
         {
           "c": "Yasuo",
-          "wr": 54.2
+          "wr": 54.1
         }
       ]
     },
@@ -10118,12 +10104,12 @@
             3095,
             2512,
             3302,
-            3143
+            3031
           ],
           "boots": 3006,
-          "starting": "Doran's Bow + Health Potion",
+          "starting": "Doran's Blade + Health Potion",
           "startingIds": [
-            1086,
+            1055,
             2003
           ],
           "skill": "W > Q > E",
@@ -10133,19 +10119,15 @@
       "counters": [
         {
           "c": "Aurelion Sol",
-          "wr": 58.6
+          "wr": 58.5
         },
         {
-          "c": "Hwei",
+          "c": "Taliyah",
           "wr": 55.4
         },
         {
           "c": "Aphelios",
-          "wr": 54.8
-        },
-        {
-          "c": "Taliyah",
-          "wr": 54.5
+          "wr": 55
         },
         {
           "c": "Vladimir",
@@ -10153,7 +10135,11 @@
         },
         {
           "c": "Swain",
-          "wr": 54.2
+          "wr": 54.1
+        },
+        {
+          "c": "Hwei",
+          "wr": 54
         }
       ]
     },
@@ -10164,8 +10150,8 @@
       "core": [
         6655,
         4646,
-        3137,
-        3157
+        3089,
+        3137
       ],
       "boots": 3020,
       "starting": "Doran's Ring + Health Potion",
@@ -10183,8 +10169,8 @@
           "core": [
             6655,
             4646,
-            3137,
-            3157
+            3089,
+            3137
           ],
           "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
@@ -10213,17 +10199,21 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Ability Haste · Move Speed · Tenacity"
+          "shards": "Attack Speed · Move Speed · Tenacity"
         }
       },
       "counters": [
         {
-          "c": "Vel'Koz",
-          "wr": 56.7
+          "c": "Gwen",
+          "wr": 62.1
         },
         {
           "c": "Xerath",
-          "wr": 56.4
+          "wr": 56.7
+        },
+        {
+          "c": "Vel'Koz",
+          "wr": 56.2
         },
         {
           "c": "Locke",
@@ -10231,22 +10221,18 @@
         },
         {
           "c": "Riven",
-          "wr": 55
+          "wr": 56.1
         },
         {
           "c": "Zoe",
-          "wr": 54.4
-        },
-        {
-          "c": "Zed",
-          "wr": 53.7
+          "wr": 54.3
         }
       ]
     },
     "Vel'Koz": {
       "summoners": "Flash + Exhaust",
       "keystone": "Dark Harvest",
-      "runes": "Dark Harvest · Cheap Shot · Deep Ward · Ultimate Hunter · Legend: Haste · Cut Down",
+      "runes": "Dark Harvest · Cheap Shot · Deep Ward · Ultimate Hunter · Biscuit Delivery · Cosmic Insight",
       "core": [
         3871,
         2065,
@@ -10261,12 +10247,12 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Adaptive · Move Speed · Tenacity",
+      "shards": "Ability Haste · Move Speed · Tenacity",
       "lanes": {
         "support": {
           "summoners": "Flash + Exhaust",
           "keystone": "Dark Harvest",
-          "runes": "Dark Harvest · Cheap Shot · Deep Ward · Ultimate Hunter · Legend: Haste · Cut Down",
+          "runes": "Dark Harvest · Cheap Shot · Deep Ward · Ultimate Hunter · Biscuit Delivery · Cosmic Insight",
           "core": [
             3871,
             2065,
@@ -10281,7 +10267,7 @@
             2003
           ],
           "skill": "Q > W > E",
-          "shards": "Adaptive · Move Speed · Tenacity"
+          "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "middle": {
           "summoners": "Flash + Barrier",
@@ -10302,7 +10288,7 @@
           "shards": "Ability Haste · Move Speed · Tenacity"
         },
         "bottom": {
-          "summoners": "Flash + Ghost",
+          "summoners": "Flash + Exhaust",
           "keystone": "Arcane Comet",
           "runes": "Arcane Comet · Manaflow Band · Transcendence · Gathering Storm · Magical Footwear · Cosmic Insight",
           "core": [
@@ -10317,41 +10303,41 @@
             1056,
             2003
           ],
-          "skill": "Q > W > E",
+          "skill": "W > Q > E",
           "shards": "Ability Haste · Adaptive · Health"
         }
       },
       "counters": [
         {
           "c": "Poppy",
-          "wr": 57.1
+          "wr": 56.9
         },
         {
           "c": "Rell",
-          "wr": 54.3
+          "wr": 53.6
         },
         {
           "c": "Pyke",
           "wr": 53.4
         },
         {
-          "c": "Leona",
+          "c": "Maokai",
           "wr": 52.5
         },
         {
-          "c": "Soraka",
-          "wr": 52.3
+          "c": "Leona",
+          "wr": 52.2
         },
         {
-          "c": "Maokai",
-          "wr": 52.2
+          "c": "Soraka",
+          "wr": 52
         }
       ]
     },
     "Vex": {
       "summoners": "Flash + Ignite",
       "keystone": "Stormraider's Surge",
-      "runes": "Stormraider's Surge · Manaflow Band · Transcendence · Scorch · Legend: Haste · Cut Down",
+      "runes": "Stormraider's Surge · Manaflow Band · Transcendence · Scorch · Presence of Mind · Cut Down",
       "core": [
         6655,
         4646,
@@ -10364,31 +10350,31 @@
         2003
       ],
       "skill": "Q > W > E",
-      "shards": "Adaptive · Move Speed · Health Scaling",
+      "shards": "Attack Speed · Move Speed · Health Scaling",
       "counters": [
         {
           "c": "Mel",
-          "wr": 57
+          "wr": 57.2
         },
         {
           "c": "Vel'Koz",
-          "wr": 55.9
+          "wr": 56.6
         },
         {
           "c": "Vladimir",
-          "wr": 55
+          "wr": 54.7
         },
         {
           "c": "Veigar",
-          "wr": 54.1
+          "wr": 54.4
         },
         {
           "c": "Lux",
-          "wr": 54
+          "wr": 53.9
         },
         {
           "c": "Annie",
-          "wr": 52.9
+          "wr": 53.8
         }
       ]
     },
@@ -10407,32 +10393,32 @@
       "startingIds": [
         1103
       ],
-      "skill": "Q > W > E",
+      "skill": "Q > E > W",
       "shards": "Attack Speed · Adaptive · Health Scaling",
       "counters": [
         {
           "c": "Ivern",
-          "wr": 59.7
+          "wr": 60.2
         },
         {
           "c": "Zyra",
-          "wr": 57.4
+          "wr": 57.7
         },
         {
           "c": "Taliyah",
-          "wr": 55.6
-        },
-        {
-          "c": "Rek'Sai",
-          "wr": 53.9
-        },
-        {
-          "c": "Wukong",
-          "wr": 53.9
+          "wr": 55.5
         },
         {
           "c": "Udyr",
-          "wr": 53.9
+          "wr": 54.2
+        },
+        {
+          "c": "Rek'Sai",
+          "wr": 54.1
+        },
+        {
+          "c": "Fiddlesticks",
+          "wr": 54
         }
       ]
     },
@@ -10457,7 +10443,7 @@
       "counters": [
         {
           "c": "Rammus",
-          "wr": 58.2
+          "wr": 57.8
         },
         {
           "c": "Nidalee",
@@ -10465,24 +10451,24 @@
         },
         {
           "c": "Rek'Sai",
-          "wr": 55.6
-        },
-        {
-          "c": "Skarner",
-          "wr": 54
+          "wr": 55.8
         },
         {
           "c": "Bel'Veth",
           "wr": 53.8
         },
         {
-          "c": "Gragas",
-          "wr": 53.7
+          "c": "Nunu & Willump",
+          "wr": 53.6
+        },
+        {
+          "c": "Skarner",
+          "wr": 53.6
         }
       ]
     },
     "Viktor": {
-      "summoners": "Flash + Ghost",
+      "summoners": "Flash + Ignite",
       "keystone": "Deathfire Touch",
       "runes": "Deathfire Touch · Manaflow Band · Celerity · Scorch · Legend: Haste · Cut Down",
       "core": [
@@ -10500,7 +10486,7 @@
       "shards": "Adaptive · Move Speed · Health Scaling",
       "lanes": {
         "middle": {
-          "summoners": "Flash + Ghost",
+          "summoners": "Flash + Ignite",
           "keystone": "Deathfire Touch",
           "runes": "Deathfire Touch · Manaflow Band · Celerity · Scorch · Legend: Haste · Cut Down",
           "core": [
@@ -10525,9 +10511,9 @@
             2503,
             3100,
             3089,
-            4645
+            3041
           ],
-          "boots": 3009,
+          "boots": 3020,
           "starting": "Doran's Ring + Health Potion",
           "startingIds": [
             1056,
@@ -10539,35 +10525,35 @@
       },
       "counters": [
         {
-          "c": "Ziggs",
-          "wr": 56.3
-        },
-        {
           "c": "Aurelion Sol",
-          "wr": 56.1
-        },
-        {
-          "c": "Fizz",
-          "wr": 55.9
+          "wr": 56.2
         },
         {
           "c": "Talon",
-          "wr": 55.5
+          "wr": 55.9
+        },
+        {
+          "c": "Fizz",
+          "wr": 55.8
+        },
+        {
+          "c": "Ziggs",
+          "wr": 55.4
         },
         {
           "c": "Gwen",
-          "wr": 55
+          "wr": 54.8
         },
         {
-          "c": "Gragas",
-          "wr": 54.1
+          "c": "Garen",
+          "wr": 54.5
         }
       ]
     },
     "Vladimir": {
       "summoners": "Flash + Ignite",
-      "keystone": "Stormraider's Surge",
-      "runes": "Stormraider's Surge · Nimbus Cloak · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
+      "keystone": "Deathfire Touch",
+      "runes": "Deathfire Touch · Nimbus Cloak · Transcendence · Gathering Storm · Legend: Haste · Last Stand",
       "core": [
         4646,
         3041,
@@ -10585,8 +10571,8 @@
       "lanes": {
         "middle": {
           "summoners": "Flash + Ignite",
-          "keystone": "Stormraider's Surge",
-          "runes": "Stormraider's Surge · Nimbus Cloak · Transcendence · Gathering Storm · Legend: Haste · Cut Down",
+          "keystone": "Deathfire Touch",
+          "runes": "Deathfire Touch · Nimbus Cloak · Transcendence · Gathering Storm · Legend: Haste · Last Stand",
           "core": [
             4646,
             3041,
@@ -10605,7 +10591,7 @@
         "top": {
           "summoners": "Flash + Ignite",
           "keystone": "Summon Aery",
-          "runes": "Summon Aery · Nimbus Cloak · Transcendence · Scorch · Legend: Haste · Cut Down",
+          "runes": "Summon Aery · Nimbus Cloak · Transcendence · Gathering Storm · Legend: Haste · Last Stand",
           "core": [
             4646,
             3089,
@@ -10638,32 +10624,32 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Health"
+          "shards": "Adaptive · Adaptive · Tenacity"
         }
       },
       "counters": [
         {
           "c": "Kog'Maw",
-          "wr": 57.8
-        },
-        {
-          "c": "Taliyah",
-          "wr": 54.8
+          "wr": 57.3
         },
         {
           "c": "Aurora",
-          "wr": 54.7
-        },
-        {
-          "c": "Cho'Gath",
           "wr": 54.6
         },
         {
-          "c": "Vel'Koz",
-          "wr": 53.6
+          "c": "Taliyah",
+          "wr": 54.3
         },
         {
-          "c": "Malzahar",
+          "c": "Vel'Koz",
+          "wr": 53.7
+        },
+        {
+          "c": "Cho'Gath",
+          "wr": 53.2
+        },
+        {
+          "c": "Anivia",
           "wr": 52.9
         }
       ]
@@ -10680,9 +10666,9 @@
         3089
       ],
       "boots": 3047,
-      "starting": "Doran's Helm + Health Potion",
+      "starting": "Doran's Blade + Health Potion",
       "startingIds": [
-        1120,
+        1055,
         2003
       ],
       "skill": "Q > W > E",
@@ -10700,9 +10686,9 @@
             3089
           ],
           "boots": 3047,
-          "starting": "Doran's Helm + Health Potion",
+          "starting": "Doran's Blade + Health Potion",
           "startingIds": [
-            1120,
+            1055,
             2003
           ],
           "skill": "Q > W > E",
@@ -10715,10 +10701,11 @@
           "core": [
             2510,
             6675,
-            3065,
+            3742,
             2502,
             3041
           ],
+          "boots": 3111,
           "starting": "Mosstomper Seedling",
           "startingIds": [
             1103
@@ -10730,27 +10717,27 @@
       "counters": [
         {
           "c": "Quinn",
-          "wr": 60
+          "wr": 60.5
         },
         {
           "c": "Kayle",
-          "wr": 59.1
-        },
-        {
-          "c": "Akali",
-          "wr": 57.3
+          "wr": 58.9
         },
         {
           "c": "Kled",
+          "wr": 57.5
+        },
+        {
+          "c": "Akali",
           "wr": 57.2
         },
         {
           "c": "Jax",
-          "wr": 56.4
+          "wr": 56.2
         },
         {
           "c": "Singed",
-          "wr": 55.9
+          "wr": 56.1
         }
       ]
     },
@@ -10762,7 +10749,7 @@
         6631,
         3153,
         3053,
-        3065
+        6333
       ],
       "boots": 3111,
       "starting": "Scorchclaw Pup + Health Potion",
@@ -10770,7 +10757,7 @@
         1101,
         2003
       ],
-      "skill": "Q > W > E",
+      "skill": "W > Q > E",
       "shards": "Attack Speed · Adaptive · Health",
       "lanes": {
         "jungle": {
@@ -10781,7 +10768,7 @@
             6631,
             3153,
             3053,
-            3065
+            6333
           ],
           "boots": 3111,
           "starting": "Scorchclaw Pup + Health Potion",
@@ -10789,7 +10776,7 @@
             1101,
             2003
           ],
-          "skill": "Q > W > E",
+          "skill": "W > Q > E",
           "shards": "Attack Speed · Adaptive · Health"
         },
         "top": {
@@ -10814,28 +10801,28 @@
       },
       "counters": [
         {
-          "c": "Evelynn",
-          "wr": 58.6
+          "c": "Sion",
+          "wr": 58.3
         },
         {
-          "c": "Sion",
-          "wr": 58.2
+          "c": "Evelynn",
+          "wr": 57.9
         },
         {
           "c": "Rek'Sai",
-          "wr": 56.4
+          "wr": 56.9
         },
         {
           "c": "Zaahen",
-          "wr": 54.7
+          "wr": 54.3
         },
         {
           "c": "Lillia",
-          "wr": 53.4
+          "wr": 53
         },
         {
           "c": "Shaco",
-          "wr": 53.1
+          "wr": 52.9
         }
       ]
     },
@@ -10849,9 +10836,10 @@
         6333,
         3026
       ],
-      "starting": "Mosstomper Seedling",
+      "starting": "Scorchclaw Pup + Health Potion",
       "startingIds": [
-        1103
+        1101,
+        2003
       ],
       "skill": "E > Q > W",
       "shards": "Adaptive · Adaptive · Tenacity",
@@ -10866,9 +10854,10 @@
             6333,
             3026
           ],
-          "starting": "Mosstomper Seedling",
+          "starting": "Scorchclaw Pup + Health Potion",
           "startingIds": [
-            1103
+            1101,
+            2003
           ],
           "skill": "E > Q > W",
           "shards": "Adaptive · Adaptive · Tenacity"
@@ -10876,7 +10865,7 @@
         "top": {
           "summoners": "Flash + Exhaust",
           "keystone": "Conqueror",
-          "runes": "Conqueror · Triumph · Legend: Haste · Last Stand · Demolish · Overgrowth",
+          "runes": "Conqueror · Triumph · Legend: Haste · Last Stand · Bone Plating · Overgrowth",
           "core": [
             3078,
             3071,
@@ -10897,11 +10886,11 @@
       "counters": [
         {
           "c": "Gwen",
-          "wr": 55.8
+          "wr": 55.6
         },
         {
           "c": "Ivern",
-          "wr": 55.8
+          "wr": 55.5
         },
         {
           "c": "Sion",
@@ -10912,12 +10901,12 @@
           "wr": 54.2
         },
         {
-          "c": "Lillia",
+          "c": "Shyvana",
           "wr": 54
         },
         {
-          "c": "Shyvana",
-          "wr": 54
+          "c": "Lillia",
+          "wr": 53.9
         }
       ]
     },
@@ -10928,7 +10917,7 @@
       "core": [
         3032,
         6675,
-        3072,
+        3031,
         3026,
         3036
       ],
@@ -10939,11 +10928,11 @@
         2003
       ],
       "skill": "E > W > Q",
-      "shards": "Attack Speed · Adaptive · Health",
+      "shards": "Adaptive · Adaptive · Health",
       "counters": [
         {
           "c": "Hwei",
-          "wr": 57.5
+          "wr": 57.2
         },
         {
           "c": "Veigar",
@@ -10951,26 +10940,26 @@
         },
         {
           "c": "Ziggs",
-          "wr": 55.1
+          "wr": 55
         },
         {
           "c": "Swain",
-          "wr": 54.6
-        },
-        {
-          "c": "Karthus",
           "wr": 54.5
         },
         {
           "c": "Taliyah",
-          "wr": 54.2
+          "wr": 54.5
+        },
+        {
+          "c": "Karthus",
+          "wr": 54.1
         }
       ]
     },
     "Xerath": {
       "summoners": "Flash + Ghost",
       "keystone": "Arcane Comet",
-      "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Gathering Storm · Presence of Mind · Cut Down",
+      "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Gathering Storm · Presence of Mind · Coup de Grace",
       "core": [
         6655,
         3041,
@@ -10989,7 +10978,7 @@
         "middle": {
           "summoners": "Flash + Ghost",
           "keystone": "Arcane Comet",
-          "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Gathering Storm · Presence of Mind · Cut Down",
+          "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Gathering Storm · Presence of Mind · Coup de Grace",
           "core": [
             6655,
             3041,
@@ -11010,8 +10999,8 @@
           "keystone": "Arcane Comet",
           "runes": "Arcane Comet · Manaflow Band · Absolute Focus · Scorch · Cash Back · Triple Tonic",
           "core": [
-            2503,
-            4645,
+            6655,
+            4628,
             3041
           ],
           "boots": 3020,
@@ -11026,7 +11015,7 @@
         "support": {
           "summoners": "Flash + Heal",
           "keystone": "Dark Harvest",
-          "runes": "Dark Harvest · Cheap Shot · Sixth Sense · Ultimate Hunter · Presence of Mind · Cut Down",
+          "runes": "Dark Harvest · Cheap Shot · Sixth Sense · Ultimate Hunter · Manaflow Band · Scorch",
           "core": [
             3871,
             6655,
@@ -11045,28 +11034,28 @@
       },
       "counters": [
         {
+          "c": "Gwen",
+          "wr": 60.1
+        },
+        {
           "c": "Irelia",
-          "wr": 57.7
+          "wr": 57.9
         },
         {
           "c": "Naafiri",
-          "wr": 55.9
-        },
-        {
-          "c": "Talon",
-          "wr": 55.7
+          "wr": 56.2
         },
         {
           "c": "Katarina",
-          "wr": 55.7
+          "wr": 56
         },
         {
           "c": "Riven",
-          "wr": 55.3
+          "wr": 55.7
         },
         {
-          "c": "Ekko",
-          "wr": 54.1
+          "c": "Talon",
+          "wr": 55.6
         }
       ]
     },
@@ -11113,8 +11102,7 @@
           "core": [
             3146,
             3089,
-            3041,
-            3115
+            3041
           ],
           "boots": 3158,
           "starting": "Doran's Ring + Health Potion",
@@ -11133,23 +11121,23 @@
         },
         {
           "c": "Lillia",
-          "wr": 55.3
+          "wr": 55.4
         },
         {
           "c": "Aatrox",
-          "wr": 55.2
+          "wr": 55.3
         },
         {
           "c": "Rek'Sai",
           "wr": 55
         },
         {
-          "c": "Sion",
-          "wr": 54.9
-        },
-        {
           "c": "Amumu",
           "wr": 54.7
+        },
+        {
+          "c": "Sion",
+          "wr": 54.4
         }
       ]
     },
@@ -11198,7 +11186,7 @@
           "keystone": "Lethal Tempo",
           "runes": "Lethal Tempo · Triumph · Legend: Bloodline · Cut Down · Shield Bash · Bone Plating",
           "core": [
-            3153,
+            3095,
             6673,
             3072,
             3026
@@ -11234,27 +11222,27 @@
       },
       "counters": [
         {
-          "c": "Garen",
-          "wr": 57.3
-        },
-        {
           "c": "Riven",
-          "wr": 56.9
+          "wr": 56.7
         },
         {
           "c": "Aurelion Sol",
-          "wr": 56.8
+          "wr": 56.5
+        },
+        {
+          "c": "Garen",
+          "wr": 56.2
         },
         {
           "c": "Annie",
-          "wr": 55.4
+          "wr": 55.5
         },
         {
           "c": "Taliyah",
-          "wr": 53.7
+          "wr": 53.8
         },
         {
-          "c": "Yone",
+          "c": "Anivia",
           "wr": 53.7
         }
       ]
@@ -11320,38 +11308,39 @@
       "counters": [
         {
           "c": "Vex",
-          "wr": 56.1
-        },
-        {
-          "c": "Ahri",
-          "wr": 53.5
+          "wr": 56.2
         },
         {
           "c": "Annie",
-          "wr": 53.4
+          "wr": 53.6
+        },
+        {
+          "c": "Ahri",
+          "wr": 53.6
+        },
+        {
+          "c": "Riven",
+          "wr": 53.3
         },
         {
           "c": "Akali",
           "wr": 53.1
         },
         {
-          "c": "Pantheon",
-          "wr": 53.1
-        },
-        {
-          "c": "Riven",
-          "wr": 53.1
+          "c": "Zoe",
+          "wr": 52.8
         }
       ]
     },
     "Yorick": {
       "summoners": "Flash + Ignite",
       "keystone": "Grasp of the Undying",
-      "runes": "Grasp of the Undying · Demolish · Second Wind · Unflinching · Biscuit Delivery · Approach Velocity",
+      "runes": "Grasp of the Undying · Demolish · Second Wind · Unflinching · Magical Footwear · Approach Velocity",
       "core": [
         3078,
         3161,
         3181,
+        3053,
         3065
       ],
       "boots": 3111,
@@ -11364,28 +11353,28 @@
       "shards": "Ability Haste · Health Scaling · Health",
       "counters": [
         {
-          "c": "Anivia",
+          "c": "Singed",
           "wr": 57.6
         },
         {
-          "c": "Warwick",
-          "wr": 57.5
+          "c": "Shen",
+          "wr": 57.3
         },
         {
-          "c": "Singed",
-          "wr": 57.5
+          "c": "Anivia",
+          "wr": 57.1
+        },
+        {
+          "c": "Warwick",
+          "wr": 56.9
         },
         {
           "c": "Irelia",
-          "wr": 56.8
+          "wr": 56.6
         },
         {
           "c": "Trundle",
-          "wr": 56.8
-        },
-        {
-          "c": "Shen",
-          "wr": 56.7
+          "wr": 56.1
         }
       ]
     },
@@ -11398,7 +11387,7 @@
         3085,
         3031,
         2523,
-        3139
+        3026
       ],
       "boots": 3008,
       "starting": "Doran's Blade + Health Potion",
@@ -11411,7 +11400,7 @@
       "counters": [
         {
           "c": "Karthus",
-          "wr": 58.3
+          "wr": 58.9
         },
         {
           "c": "Viktor",
@@ -11419,19 +11408,19 @@
         },
         {
           "c": "Vel'Koz",
-          "wr": 55.1
-        },
-        {
-          "c": "Lux",
-          "wr": 55
-        },
-        {
-          "c": "Xerath",
-          "wr": 54.6
+          "wr": 54.9
         },
         {
           "c": "Syndra",
-          "wr": 54.5
+          "wr": 54.4
+        },
+        {
+          "c": "Xerath",
+          "wr": 54.4
+        },
+        {
+          "c": "Lux",
+          "wr": 54.2
         }
       ]
     },
@@ -11455,27 +11444,27 @@
       "counters": [
         {
           "c": "Elise",
-          "wr": 60
+          "wr": 59.7
         },
         {
           "c": "Braum",
-          "wr": 58.6
+          "wr": 58.8
+        },
+        {
+          "c": "Taric",
+          "wr": 58.2
         },
         {
           "c": "Galio",
           "wr": 57.8
         },
         {
-          "c": "Taric",
-          "wr": 57.5
-        },
-        {
           "c": "Alistar",
-          "wr": 57.3
+          "wr": 57.4
         },
         {
-          "c": "Amumu",
-          "wr": 56.9
+          "c": "Leona",
+          "wr": 56.7
         }
       ]
     },
@@ -11487,7 +11476,6 @@
         3078,
         6631,
         2517,
-        6333,
         3053
       ],
       "boots": 3111,
@@ -11497,7 +11485,7 @@
         2003
       ],
       "skill": "Q > E > W",
-      "shards": "Adaptive · Adaptive · Tenacity",
+      "shards": "Attack Speed · Adaptive · Tenacity",
       "lanes": {
         "top": {
           "summoners": "Flash + Ignite",
@@ -11507,7 +11495,6 @@
             3078,
             6631,
             2517,
-            6333,
             3053
           ],
           "boots": 3111,
@@ -11517,12 +11504,12 @@
             2003
           ],
           "skill": "Q > E > W",
-          "shards": "Adaptive · Adaptive · Tenacity"
+          "shards": "Attack Speed · Adaptive · Tenacity"
         },
         "jungle": {
           "summoners": "Flash + Smite",
           "keystone": "Conqueror",
-          "runes": "Conqueror · Triumph · Legend: Alacrity · Cut Down · Triple Tonic · Approach Velocity",
+          "runes": "Conqueror · Triumph · Legend: Alacrity · Cut Down · Magical Footwear · Approach Velocity",
           "core": [
             3078,
             6631,
@@ -11541,28 +11528,28 @@
       },
       "counters": [
         {
+          "c": "Lissandra",
+          "wr": 64.7
+        },
+        {
           "c": "Heimerdinger",
-          "wr": 58.6
+          "wr": 58.7
         },
         {
           "c": "Teemo",
-          "wr": 57.1
+          "wr": 57.6
         },
         {
           "c": "Ryze",
-          "wr": 56
+          "wr": 56.7
         },
         {
           "c": "Vayne",
-          "wr": 54.5
+          "wr": 54.9
         },
         {
           "c": "Poppy",
-          "wr": 54.2
-        },
-        {
-          "c": "Camille",
-          "wr": 54.1
+          "wr": 54.3
         }
       ]
     },
@@ -11607,8 +11594,7 @@
           "core": [
             3068,
             3065,
-            4633,
-            2502
+            4633
           ],
           "boots": 3158,
           "starting": "Doran's Shield + Health Potion",
@@ -11616,7 +11602,7 @@
             1054,
             2003
           ],
-          "skill": "E > W > Q",
+          "skill": "W > E > Q",
           "shards": "Ability Haste · Health Scaling · Health"
         }
       },
@@ -11626,29 +11612,29 @@
           "wr": 55.2
         },
         {
-          "c": "Rek'Sai",
-          "wr": 54
-        },
-        {
           "c": "Evelynn",
-          "wr": 53.8
+          "wr": 54.1
         },
         {
-          "c": "Nunu & Willump",
-          "wr": 53.4
+          "c": "Rek'Sai",
+          "wr": 53.7
         },
         {
           "c": "Zaahen",
+          "wr": 53.5
+        },
+        {
+          "c": "Aatrox",
           "wr": 52.8
         },
         {
-          "c": "Skarner",
-          "wr": 52.5
+          "c": "Nunu & Willump",
+          "wr": 52.8
         }
       ]
     },
     "Zed": {
-      "summoners": "Flash + Teleport",
+      "summoners": "Flash + Ignite",
       "keystone": "First Strike",
       "runes": "First Strike · Cash Back · Triple Tonic · Jack Of All Trades · Legend: Haste · Cut Down",
       "core": [
@@ -11668,7 +11654,7 @@
       "shards": "Ability Haste · Adaptive · Health",
       "lanes": {
         "middle": {
-          "summoners": "Flash + Teleport",
+          "summoners": "Flash + Ignite",
           "keystone": "First Strike",
           "runes": "First Strike · Cash Back · Triple Tonic · Jack Of All Trades · Legend: Haste · Cut Down",
           "core": [
@@ -11728,27 +11714,27 @@
       "counters": [
         {
           "c": "Riven",
-          "wr": 59.8
+          "wr": 60.6
         },
         {
           "c": "Garen",
-          "wr": 56.7
+          "wr": 55.7
         },
         {
           "c": "Katarina",
-          "wr": 54.4
-        },
-        {
-          "c": "Qiyana",
-          "wr": 54.2
-        },
-        {
-          "c": "Gwen",
-          "wr": 53.9
+          "wr": 54.5
         },
         {
           "c": "Pantheon",
-          "wr": 53.9
+          "wr": 54
+        },
+        {
+          "c": "Qiyana",
+          "wr": 54
+        },
+        {
+          "c": "Gwen",
+          "wr": 53.4
         }
       ]
     },
@@ -11773,27 +11759,27 @@
       "counters": [
         {
           "c": "Katarina",
-          "wr": 55.9
-        },
-        {
-          "c": "Veigar",
-          "wr": 52.5
+          "wr": 56.5
         },
         {
           "c": "Kog'Maw",
+          "wr": 52.2
+        },
+        {
+          "c": "Veigar",
+          "wr": 51.9
+        },
+        {
+          "c": "Viktor",
           "wr": 51.8
         },
         {
           "c": "Yasuo",
-          "wr": 51.7
+          "wr": 51.8
         },
         {
-          "c": "Viktor",
-          "wr": 51.6
-        },
-        {
-          "c": "Tristana",
-          "wr": 51.1
+          "c": "Draven",
+          "wr": 51.2
         }
       ]
     },
@@ -11861,27 +11847,27 @@
       "counters": [
         {
           "c": "Swain",
-          "wr": 58.7
+          "wr": 57.9
         },
         {
           "c": "Nilah",
-          "wr": 57.3
+          "wr": 56.5
         },
         {
           "c": "Zeri",
-          "wr": 54.1
-        },
-        {
-          "c": "Hwei",
           "wr": 54
         },
         {
           "c": "Katarina",
-          "wr": 53.8
+          "wr": 53.9
+        },
+        {
+          "c": "Hwei",
+          "wr": 53.7
         },
         {
           "c": "Karthus",
-          "wr": 52.8
+          "wr": 53.7
         }
       ]
     },
@@ -11893,8 +11879,7 @@
         3876,
         2524,
         3222,
-        3109,
-        4005
+        3109
       ],
       "boots": 3158,
       "starting": "World Atlas + Health Potion",
@@ -11910,24 +11895,24 @@
           "wr": 52.3
         },
         {
-          "c": "Pantheon",
-          "wr": 52.2
-        },
-        {
           "c": "Tahm Kench",
           "wr": 52.1
         },
         {
-          "c": "Elise",
-          "wr": 52.1
+          "c": "Pantheon",
+          "wr": 51.7
         },
         {
-          "c": "Renata Glasc",
-          "wr": 50.9
+          "c": "Elise",
+          "wr": 51.7
         },
         {
           "c": "Neeko",
-          "wr": 50.9
+          "wr": 51.6
+        },
+        {
+          "c": "Zyra",
+          "wr": 50.6
         }
       ]
     },
@@ -11991,27 +11976,27 @@
       "counters": [
         {
           "c": "Naafiri",
-          "wr": 59
+          "wr": 58.6
         },
         {
           "c": "Annie",
-          "wr": 56.1
-        },
-        {
-          "c": "Malzahar",
-          "wr": 55.5
+          "wr": 56
         },
         {
           "c": "Riven",
-          "wr": 55.4
+          "wr": 55.5
+        },
+        {
+          "c": "Malzahar",
+          "wr": 55.3
         },
         {
           "c": "Vel'Koz",
-          "wr": 54.6
+          "wr": 54.7
         },
         {
           "c": "Gwen",
-          "wr": 54.1
+          "wr": 54.5
         }
       ]
     },
@@ -12052,15 +12037,15 @@
           "shards": "Ability Haste · Move Speed · Health"
         },
         "support": {
-          "summoners": "Flash + Exhaust",
+          "summoners": "Flash + Heal",
           "keystone": "Arcane Comet",
-          "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Legend: Haste · Cut Down",
+          "runes": "Arcane Comet · Manaflow Band · Transcendence · Scorch · Legend: Haste · Coup de Grace",
           "core": [
             3871,
             6653,
             4645,
-            8010,
-            4005
+            4005,
+            3157
           ],
           "boots": 3158,
           "starting": "World Atlas + Health Potion",
@@ -12075,7 +12060,7 @@
       "counters": [
         {
           "c": "Udyr",
-          "wr": 56.1
+          "wr": 55.4
         },
         {
           "c": "Shyvana",
@@ -12086,16 +12071,16 @@
           "wr": 53.2
         },
         {
-          "c": "Xin Zhao",
-          "wr": 52.6
+          "c": "Ambessa",
+          "wr": 52.8
         },
         {
-          "c": "Ambessa",
-          "wr": 52.3
+          "c": "Xin Zhao",
+          "wr": 52.4
         },
         {
           "c": "Evelynn",
-          "wr": 51.2
+          "wr": 51.1
         }
       ]
     }
